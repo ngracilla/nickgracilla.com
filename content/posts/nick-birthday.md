@@ -41,11 +41,11 @@ Let us know if you can make it below. We’ll be in touch regarding places to st
 
 <form name="RSVP" netlify>
 	<p>
-		<input type="radio" name="RSVP" checked="true"  /> <label>I'm sorry to miss this</label>
+		<input type="radio" name="RSVP" checked="true" value="no"  /> <label>I'm sorry to miss this</label>
 	</p>
 
 	<p>
-		<input type="radio" name="RSVP" value="maybe" /> <label>There's a chance I can make it!</label>
+		<input type="radio" name="RSVP" value="yes" /> <label>There's a chance I can make it!</label>
 	</p>
 
 
