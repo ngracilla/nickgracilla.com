@@ -1,3 +1,17 @@
-baseURL = "http://example.org/"
+baseURL = "/"
 languageCode = "en-us"
-title = "My New Hugo Site"
+title = "Holbox 2020 // Nick's Party"
+theme = "hello-friend"
+paginate = 5
+
+[params]
+  # "light" or "dark"
+  defaultTheme = "light"
+
+  # if you set this to 0, only submenu trigger will be visible
+  showMenuItems = 2
+  # Enable to show reading time in minutes for posts
+  showReadingTime = false
+[params.Logo]
+  logoText = "Holbox 2020 Birthday Party"
+# $.Site.Params.Logo.logoText
