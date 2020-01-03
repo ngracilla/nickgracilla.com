@@ -8,7 +8,7 @@ description = "Nick and Pietro visited Holbox in 2017 and loved it. Since my bir
 
 > <h2>Anni, amori e bicchieri di vino, nun se contano mai. — Years, lovers, and glasses of wine: <i>these things must not be counted</i>.</h2>
 
-Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over the Christmas/New Year’s holidays when folks are often traveling, I thought we’d gather and celebrate my “uncountable” collection of years properly.
+Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over the Christmas/New Year’s holidays when folks are often traveling, I thought we’d gather and celebrate my “uncountable” collection of years properly, over **Carnaval weekend, February 21-23**.
 
 
 ## What’s Holbox?
@@ -38,12 +38,34 @@ No gifts, no cakes, no strippers. The essentials are in place — electricity, p
 ## What should I do next?
 Let us know if you can make it below. We’ll be in touch regarding places to stay as we know more.
 
-Name
-Email
-Phone
 
-I think I can make it
-	Number in party
-	Estimated arrival, departure dates
+<form name="RSVP" netlify>
+	<p>
+		<input type="radio" name="RSVP" checked="true"  /> <label>I'm sorry to miss this</label>
+	</p>
 
-I’m sorry to miss this
+	<p>
+		<input type="radio" name="RSVP" value="maybe" /> <label>There's a chance I can make it!</label>
+	</p>
+
+
+
+  <p>
+    <label style="width:4em; display: inline-block;">Name: </label><input type="text" name="name" style="width:20em" />
+  </p>
+  <p>
+    <label style="width:4em; display: inline-block;">Email: </label><input type="email" name="email" style="width:20em" />
+  </p>
+	<p>
+    <label style="width:4em; display: inline-block;">Phone:</label><input type="text" name="phone" style="width:20em" />
+  </p>
+
+	<p>
+    <label style="display:block;">Notes to Nick and Pietro — number in party, estimated dates, questions, best wishes:</label>
+		<textarea name="notes" style="width:90%; height:10em;"></textarea>
+  </p>
+
+  <p>
+    <button type="submit">Send</button>
+  </p>
+</form>
