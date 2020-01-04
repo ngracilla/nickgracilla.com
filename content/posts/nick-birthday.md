@@ -39,17 +39,14 @@ No gifts, no cakes, no strippers. The essentials are in place — electricity, p
 Let us know if you can make it below. We’ll be in touch regarding places to stay as we know more.
 
 
-<form name="RSVP" netlify>
+<form name="RSVP" action="/nick-birthday-thanks/" netlify>
 	<p>
-		<input type="radio" name="RSVP" checked="true" value="no"  /> <label>I'm sorry to miss this</label>
+		<input type="radio" name="RSVP" checked="true" value="yes" /> <label>There's a chance I can make it!</label>
 	</p>
 
 	<p>
-		<input type="radio" name="RSVP" value="yes" /> <label>There's a chance I can make it!</label>
+		<input type="radio" name="RSVP"  value="no"  /> <label>I'm sorry to miss this</label>
 	</p>
-
-
-
   <p>
     <label style="width:4em; display: inline-block;">Name: </label><input type="text" name="name" style="width:20em" />
   </p>
