@@ -6,7 +6,7 @@ cover = "img/beachfront.jpg"
 description = "Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over the Christmas/New Year’s holidays when folks are often traveling, I thought we’d gather and celebrate my “uncountable” collection of years properly."
 +++
 
-> **Anni, amori e bicchieri di vino, nun se contano mai. — Years, lovers, and glasses of wine: <i>these things must not be counted**.
+> **Anni, amori e bicchieri di vino, nun se contano mai. — Years, lovers, and glasses of wine: these things must not be counted**.
 
 Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over the Christmas/New Year’s holidays when folks are often traveling, I thought we’d gather and celebrate my “uncountable” collection of years properly, over **Carnaval weekend, February 21-23**.
 
