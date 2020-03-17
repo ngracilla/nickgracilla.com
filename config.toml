@@ -1,6 +1,6 @@
 baseURL = "/"
 languageCode = "en-us"
-title = "Holbox 2020 // Nick's Party"
+title = "Nick Gracilla's Blog"
 theme = "hello-friend"
 paginate = 5
 
@@ -13,5 +13,17 @@ paginate = 5
   # Enable to show reading time in minutes for posts
   showReadingTime = false
 [params.Logo]
-  logoText = "Holbox 2020 Birthday Party"
+  logoText = "Nick's Commonplace Book"
 # $.Site.Params.Logo.logoText
+
+
+[languages]
+    [languages.en.menu]
+      [[languages.en.menu.main]]
+        identifier = "about"
+        name = "About"
+        url = "/about"
+#      [[languages.en.menu.main]]
+#        identifier = "showcase"
+#        name = "Showcase"
+#        url = "/showcase"
