@@ -4,7 +4,7 @@ cover = "/uploads/ipa-chart.png"
 date = 2020-06-14T05:00:00Z
 description = ""
 draft = true
-title = "Six video resources for Italian diction training and learning the IPA"
+title = "Six video resources for Italian diction training"
 
 +++
 ### The International Phonetic Association's IPA charts
@@ -13,7 +13,7 @@ title = "Six video resources for Italian diction training and learning the IPA"
 
 ### Artifexian’s Conlanguing videos
 
-Creating a constructed language—a conlang—involves understanding sounds, lexicon, grammar, alphabet, handwriting, and usage. These well-produced and entertaining videos do a great job explaining the bigger picture of the IPA. 
+Creating a constructed language—a _conlang_—requires a deep understanding of phonetics, lexicon, grammar, alphabet, handwriting, and usage. Artifexian's created a series of well-produced and entertaining videos that do a great job explaining the bigger picture of the IPA, well past the sounds of the Italian language — they will help 
 
 [https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l](https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l "https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l")
 
