@@ -1,20 +1,21 @@
 +++
 author = ""
-cover = ""
+cover = "/uploads/ipa-chart.png"
 date = 2020-06-14T05:00:00Z
 description = ""
 draft = true
 title = "Six video resources for Italian diction training and learning the IPA"
 
 +++
+### The International Phonetic Association's IPA charts
+
+[https://www.internationalphoneticassociation.org/content/full-ipa-chart](https://www.internationalphoneticassociation.org/content/full-ipa-chart "https://www.internationalphoneticassociation.org/content/full-ipa-chart")
 
 ### Artifexian’s Conlanguing videos
 
-[https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l](https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l "https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l")
-
 Creating a constructed language—a conlang—involves understanding sounds, lexicon, grammar, alphabet, handwriting, and usage. These well-produced and entertaining videos do a great job explaining the bigger picture of the IPA. 
 
- 
+[https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l](https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l "https://www.youtube.com/playlist?list=PLduA6tsl3gygfiWmGAhhHb4-HAqP6I63l")
 
 ### Musincanto’s Videocorso di pronuncia italiana per stranieri
 
