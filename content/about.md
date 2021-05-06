@@ -1,11 +1,15 @@
 +++
-title = "About"
-date = "2020-03-15"
 author = "Nick"
-+++
+date = 2021-05-06T05:00:00Z
+title = "About"
 
++++
 ## Hi.
 
-I'm Nick Gracilla. I run a web development firm, Neoteric Design. And on the side, I always seem to have a project or dozen in the works. I setup this blog as a spot to share writing, progress, ideas, challenges, and more. 
+I'm Nick Gracilla, and this is my personal blog. 
 
-If you find it interesting, feel free to drop me a note. I'm @nickgracilla on Twitter. 
+I run the web development firm Neoteric Design, based in Chicago. And on the side, I have various creative projects in the works. 
+
+This blog is a spot to share my writing, progress, ideas, challenges, and more. 
+
+If you find it interesting, feel free to drop me a note. I'm @nickgracilla on Twitter.
