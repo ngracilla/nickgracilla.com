@@ -1,5 +1,5 @@
 +++
-author = ""
+author = "Nick Gracilla"
 cover = ""
 date = 2020-07-07T05:00:00Z
 description = ""
