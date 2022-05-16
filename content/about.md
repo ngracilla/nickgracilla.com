@@ -3,8 +3,6 @@ title = "About me"
 +++
 ## Hi.
 
-I'm Nick Gracilla, and this is my personal blog.
+I'm Nick Gracilla, and this is my work portfolio.
 
-This blog is a spot to share my writing, progress, ideas, challenges, and more.
-
-If you find it interesting, feel free to drop me a note. I'm [@nickgracilla](https://twitter.com/nickgracilla) on Twitter.
+I'll build this out shortly. In the meantime, I'm [@nickgracilla](https://twitter.com/nickgracilla) on Twitter.

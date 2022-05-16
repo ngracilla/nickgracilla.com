@@ -3,10 +3,14 @@ title: "home page"
 framed: true
 ---
 
-# Hi.
+# Hello.
 
-I'm Nick Gracilla. I ran a web development firm, Neoteric Design, for 20+ years. In 2022, I closed Neoteric to explore new opportunities as a technical consultant and agile product manager. I'm available for hire.
+I'm Nick. I'm a product developer, technical consultant, and writer.
 
-On the technical site, I write about [static sites](/tags/static-sites), [DevOps](/tags/dev-ops), and more.
+I ran a web development firm, Neoteric Design, for 20+ years, where I focused on building digital products for my clients and fostering my development team's culture. In 2022, I closed Neoteric to explore new opportunities. I'm available for hire.
 
-On the personal side, I write [book reviews](/tags/book-reviews) of books I've read, and maintain some [language learning](/tags/language-learning) resources.
+This is my blog. On the technical site, I write about user experience, [static sites](/tags/static-sites), [DevOps](/tags/devops), and more.
+
+On the personal side, I write [book reviews](/tags/book-reviews) of books I've read, maintain some [language learning](/tags/language-learning) resources, write about personal knowledge management, and work to stay fit.
+
+You can find me on Twitter [@nickgracilla](https://www.twitter.com/nickgracilla).
