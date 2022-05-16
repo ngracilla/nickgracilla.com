@@ -1,8 +1,5 @@
 +++
-author = "Nick"
-date = 2021-05-06T05:00:00Z
-title = "About"
-
+title = "About me"
 +++
 ## Hi.
 
