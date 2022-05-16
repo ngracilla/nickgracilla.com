@@ -5,6 +5,7 @@ date = 2020-05-22T00:00:00Z
 description = "I've used — and maybe misused — Ulysses as my primary writing app for years. I finally have an organizational system to support what I want it to do."
 draft = false
 title = "How I built a Kanban writing status system inside Ulysses"
+tags = ["PKM"]
 
 +++
 ## The challenge: where’s that draft?

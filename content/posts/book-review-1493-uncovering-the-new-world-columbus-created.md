@@ -4,7 +4,7 @@ cover = "/uploads/9862761.jpg"
 date = 2020-06-24T05:00:00Z
 description = "A rollercoaster recounting of the impact of what is now called the Columbian Exchange: globalization V1.0"
 draft = false
-title = "Book review: 1493: Uncovering the New World Columbus Created"
+title = "1493: Uncovering the New World Columbus Created"
 tags = ["Book reviews"]
 +++
 _1493: Uncovering the New World Columbus Created_, by Charles C. Mann
