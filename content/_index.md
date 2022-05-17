@@ -1,5 +1,6 @@
 ---
-title: "home page"
+title: "Nick Gracilla: Consultant, Product Manager, nice guy"
+description: "Nick's blog, projects, and resume website"
 framed: true
 ---
 

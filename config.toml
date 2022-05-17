@@ -1,4 +1,4 @@
-baseURL = "/"
+baseURL = "https://www.nickgracilla.com/"
 languageCode = "en-us"
 title = "Nick Gracilla"
 paginate = 5
@@ -9,6 +9,8 @@ paginate = 5
 
 
 [params]
+  description = "Writing, projects, and resume for Nick Gracilla"
+  Subtitle = "tech consultant, product developer"
   # "light" or "dark"
   defaultTheme = "light"
   WrittenBy = "By"
