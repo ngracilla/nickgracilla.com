@@ -9,6 +9,11 @@
       </title>
     {{ end }}
     {{ partial "head.html" . }}
+    {{ if $.Site.GoogleAnalytics }}
+      {{ template "_internal/google_analytics.html" . }}
+    {{ else }}
+    No analytics
+    {{ end }}
   </head>
   <body class="{{ if ne $.Site.Params.defaultTheme "light" -}} dark-theme {{- end -}}">
     <div class="container">
@@ -23,8 +28,5 @@
       {{ end }}
     </div>
 
-    {{ if $.Site.GoogleAnalytics }}
-      {{ template "_internal/google_analytics.html" . }}
-    {{ end }}
   </body>
 </html>
