@@ -14,7 +14,7 @@ overline = "Modern web development"
 seo_title = ""
 slug = ""
 tags = ["Product development"]
-title = "Component-driven development is all the rage. What are they?"
+title = "Component-driven development is transforming the web"
 url_features = false
 
 +++
