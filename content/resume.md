@@ -18,7 +18,7 @@ Chicago, IL 60640, USA • nick.gracilla@gmail.com
 -   **Designed** client payment applications that handled > $50M+ revenue over hundreds of thousands of transactions
 -   **Led** team of 3-7 developers; established onboarding, values, and team culture, leading to multiple long-term 7- to 9- year employee stints
 -   **Established** SDLC and DevOps culture, from vision through feature specification, development, testing, and CI/CD deployment
--   **Lead** growth of company IP with toolkits for rapid development of portals, payments, and custom websites
+-   **Fostered** growth of company IP with toolkits for rapid development of portals, payments, and custom websites
 
 
 
