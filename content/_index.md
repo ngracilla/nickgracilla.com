@@ -9,7 +9,7 @@ framed: true
 I'm Nick. I'm a product manager, technology consultant, and writer. [Here's my resume](/resume); I'd love to chat.
 {{< image src="img/nick-headshot.jpg" style="float:right; margin:20px; border-radius:8px;" >}}
 
-I ran a web development firm, Neoteric Design, for 20+ years, where I focused on building digital products for my clients and fostering my software team's culture. In 2022, I closed Neoteric to explore new opportunities.
+I ran the user-centered web development firm Neoteric Design for 20+ years; I built digital products for my clients and cultivated my team's culture of quality, sustainability, and expertise. In 2022, I closed Neoteric to explore new opportunities.
 
 This is my blog. On the technical site, I write about [user experience](/tags/user-experience/), [static sites](/tags/static-sites), [DevOps](/tags/devops), and more.
 
