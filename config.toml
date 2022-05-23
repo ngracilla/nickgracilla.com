@@ -10,8 +10,8 @@ GoogleAnalytics = "G-NX96MDXPSM"
 
 
 [params]
-  description = "Writing, projects, and resume for Nick Gracilla"
-  Subtitle = "tech consultant, product developer"
+  description = "Nick Gracilla's blog, resume, and projects"
+  Subtitle = "product manager and technology consultant"
   # "light" or "dark"
   defaultTheme = "light"
   WrittenBy = "By"
