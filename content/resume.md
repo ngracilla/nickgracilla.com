@@ -13,12 +13,14 @@ Chicago, IL 60640, USA • nick.gracilla@gmail.com
 
 2000–03/2022: Founder and Principal, Neoteric Design
 
--   **Founded** user-centered web development firm with deep expertise in Rails web applications, portals, payments, and content management systems
--   **Delivered** >300 projects with 3-75k/month views across business, education, and cultural markets: e.g. Argonne National labs, UChicago, EXPO CHICAGO
--   **Designed** client payment applications that handled > $50M+ revenue over hundreds of thousands of transactions
--   **Led** team of 3-7 developers; established onboarding, values, and team culture, leading to multiple long-term 7- to 9- year employee stints
--   **Established** SDLC and DevOps culture, from vision through feature specification, development, testing, and CI/CD deployment
--   **Fostered** growth of company IP with toolkits for rapid development of portals, payments, and custom websites
+> Owner and lead consultant of user-centered web development firm with deep expertise in web apps, portals, payments, and content management systems
+
+- Delivered +300 projects with 3–75k/month views across business, education, and cultural markets: e.g. Argonne National labs, UChicago, EXPO CHICAGO
+- Designed client payment applications that handled $50M+ revenue over hundreds of thousands of transactions
+- Led team of 3-7 developers; established onboarding, values, and team culture, leading to multiple long-term 7- to 9- year employee stints
+- Established SDLC and DevOps culture, from vision through feature specification, development, testing, and CI/CD deployment
+- Fostered growth of company IP with rapid development toolkits for portals, payments, and custom websites
+
 
 
 
