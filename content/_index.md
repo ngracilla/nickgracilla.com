@@ -1,5 +1,5 @@
 ---
-title: "Nick Gracilla: Consultant, Product Manager, nice guy"
+title: "Nick Gracilla: Consultant, Product Manager, Writer"
 description: "Nick's blog, projects, and resume website"
 framed: true
 ---
