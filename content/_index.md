@@ -11,7 +11,7 @@ I'm Nick. I'm a product manager, technology consultant, and writer. [Here's my r
 
 I ran the user-centered web development firm Neoteric Design for 20+ years; I built digital products for my clients while fostering my team's culture of quality, sustainability, and expertise. In 2022, I closed Neoteric to explore new opportunities.
 
-This is my blog. On the technical site, I write about [user experience](/tags/user-experience/), [static sites](/tags/static-sites), [DevOps](/tags/devops), and more.
+This is my blog. On the technical site, I write about product management, [user experience](/tags/user-experience/), [static sites](/tags/static-sites), [DevOps](/tags/devops), and more.
 
 On the personal side, I write [book reviews](/tags/book-reviews), maintain some [language learning](/tags/language-learning) resources, and write about personal knowledge management. I'm passionate about fitness and cooking, and am developing and testing recipes for home cooks.
 
