@@ -1,0 +1,27 @@
++++
+title = "Notion: two ways to automatically add a date stamp to tasks marked as done"
+description = "Using formulas and an override, you can easily record the date a task was completed."
+date = 2022-05-31T11:02:08-05:00
+author = "Nick Gracilla"
+tags = ["PKM"]
+draft =  false
++++
+Notion, the wildly flexible no-code platform for writing notes and building workflow tools, is often configured as a to-do list. But there's no obvious way to check off a task as "done" and save the date it was done.
+
+Why bother to save the date when you complete a task? You'll need to know `Date Completed` to build progress reports or retrospectives. Out of the box, Notion can't do this. But, there's a workaround. Here are two approaches.
+
+### Option 1: Use a `Date Completed` field
+
+Use a date field instead of a checkbox to mark a task as completed. `Date Completed` can be empty, meaning not completed, or have a timestamp of the date it was done. To mark a task as done, enter the date and time. You can also create a new Formula field `Done`, that adds a checkbox and makes reports easy: `empty(prop("Date Completed")) ? false : true`.
+
+This works, but it's a poor user experience. Entering a date and time isn't fun and is counterintuitive. 
+
+### Option 2: Use `Last Edited` with a date override
+
+`Last Edited` is a built-in field that saves the timestamp when a record is changed. Perfect! We can save `Last Edited` to a new formula field, `Date Completed`, when the user checks `Done`: `prop("Done") ? prop("Last Edited") : fromTimestamp(toNumber(""))`. Note that, since the formula returns a date, we need a tricky way to say "no date" when `Done` isn't checked. 
+
+While this works for most cases, it will record any later updates as a new `Date Completed`, which isn't correct. To get around this, use a `Date Completed Override` to correct the record if you edit it later. So our `Date Completed` formula becomes: 
+
+`prop("Done") ? if(empty(prop("Date Completed Override")), prop("Last Edited"), prop("Date Completed Override")) : fromTimestamp(toNumber(""))`
+
+That's it: an easy checkbox to mark tasks as complete, that saves the moment and allow for editing, later. Let me know if you have questions about this approach; I'm @nickgracilla on Twitter.
