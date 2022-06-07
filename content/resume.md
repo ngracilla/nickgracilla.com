@@ -2,46 +2,43 @@
 title = "Resume"
 +++
 ## Nicholas Gracilla
-Chicago, IL 60640, USA • nick.gracilla@gmail.com
+Chicago, IL 60640, USA • nick.gracilla@gmail.com • (312) 375-2510
 
 ## Profile
 
-20+ year technology consultant, founder of development firm Neoteric Design. Humanities-trained critical thinker with a computer science background, I bridge communications between engineers, stakeholders, and markets. I mentor and cultivate team cultures of quality, collaboration, and get-it-done.
-
+I am a 20+ year technology consultant and founder of a web development firm. As a humanities-trained critical thinker with a computer science background, I bridge communications between engineers, stakeholders, and markets. I mentor and cultivate team cultures of quality, collaboration, and get-it-done.
 
 ## Experience
 
-2000–03/2022: Founder and Principal, Neoteric Design
+01/2000–03/2022: Founder and Principal, Neoteric Design
 
-> Owner and lead consultant of user-centered web development firm with deep expertise in web apps, portals, payments, and content management systems
+_Owner and lead consultant of user-centered web development firm with deep expertise in web apps, portals, payments, and content management systems_
 
-- Delivered +300 projects with 3–75k/month views across business, education, and cultural markets: e.g. Argonne National labs, UChicago, EXPO CHICAGO
-- Designed client payment applications that handled $50M+ revenue over hundreds of thousands of transactions
-- Led team of 3-7 developers; established onboarding, values, and team culture, leading to multiple long-term 7- to 9- year employee stints
-- Established SDLC and DevOps culture, from vision through feature specification, development, testing, and CI/CD deployment
-- Fostered growth of company IP with rapid development toolkits for portals, payments, and custom websites
-
-
+-   **Delivered** +300 projects with 3–75k/month views in business, education, and cultural markets: e.g., Argonne National Lab, UChicago, EXPO CHICAGO, and many others
+-   **Designed** web payment applications that handled $25M+ revenue over hundreds of thousands of transactions
+-   **Led** team of 3-7 developers; established onboarding, values, and team culture, leading to multiple long-term employee stints
+-   **Established** SDLC and DevOps culture, from vision through feature specification, development, testing, and deployment
+-   **Fostered** growth of company intellectual property through rapid development toolkits for portals, payments, and custom websites
 
 
 01/2021–12/2021: Technology Consultant, Ntiva
 
-- Led technology assessments and recommendations for business, manufacturing firms that founded 1-year, 3-year implementation plans
-- Assessed application UX, information systems across marketing, sales, and engineering, which led to innovative architectures and customer growth
+-   Led technology assessments and recommendations for business and manufacturing firms that founded 1-year, 3-year implementation plans
+-   Assessed application UX and information systems across marketing, sales, and engineering, which led to innovative architectures and customer growth
 
 ## Skills
 
-- Product Management: business, technology requirements, specifications, prioritization, team leadership
+- Product Management: requirements, story specification, prioritization, team leadership
 - User Experience: journey mapping, wireframing, prototyping, usability/accessibility, design systems
 - Engineering Management: mentoring, recruiting, engineering culture, agile project management
 - Software Development: HTML/CSS, Ruby, Hugo, RSpec, SQL, Git, CI/CD, Heroku, AWS, Google Analytics 4
 
 ## Education
 
-1993—1997: **Northwestern University**, *Masters of Arts*
+1993–1997: **Northwestern University**, *Masters of Arts*
 
-Ph.D. doctoral candidate, Philosophy of Language
+Ph.D. candidate, Philosophy of Language
 
-1988–1992: **Denison University**, *BA, Mathematics/Computer Science, Philosophy*
+1988–1992: **Denison University**, *Bachelor of Arts*
 
-Magna Cum Laude, honors theses in AI, neural networks, and genetic algorithms
+Manga Cum Laude in Computer Science and Philosophy; honor theses in artificial intelligence, neural networks, and genetic algorithms

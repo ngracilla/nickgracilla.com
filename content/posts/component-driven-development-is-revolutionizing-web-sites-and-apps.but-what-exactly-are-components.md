@@ -10,10 +10,9 @@ featured_image = ""
 highlight = false
 image_caption = ""
 noindex = false
-overline = "Modern web development"
 seo_title = ""
 slug = ""
-tags = ["Product development"]
+tags = ["Product management"]
 title = "Component-driven development is transforming the web"
 url_features = false
 

@@ -3,7 +3,6 @@ advanced_seo = true
 aliases = []
 author = "Nicholas Gracilla"
 canonical = ""
-categories = ["Product Development"]
 date = 2021-03-30T14:01:24Z
 description = "Edge cases embody what a software system can and cannot do—and what it can't do well and for whom. Improve your business by exploring them well."
 featured_image = "/v1617113931/edge-sorano-italy.jpg"
@@ -13,7 +12,7 @@ noindex = false
 overline = "Application Design"
 seo_title = ""
 slug = ""
-tags = ["Product development"]
+tags = ["Product management"]
 title = "Edge cases are opportunities to excel"
 url_features = false
 

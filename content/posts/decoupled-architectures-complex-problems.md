@@ -13,7 +13,7 @@ noindex = false
 overline = "Strategy"
 seo_title = ""
 slug = ""
-tags = ["Static sites", "Product development"]
+tags = ["Static sites", "Product management"]
 title = "How decoupled architectures help manage complex business problems"
 url_features = false
 

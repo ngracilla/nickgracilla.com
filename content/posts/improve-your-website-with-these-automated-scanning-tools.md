@@ -7,7 +7,7 @@ highlight = false
 name = "featured_image"
 omit_header_text = true
 featured_image = "ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/gear_2.jpg"
-tags = ["Product development"]
+tags = ["Product management"]
 title = "Improve your website with these automated scanning tools"
 overline = "Quality Control"
 +++

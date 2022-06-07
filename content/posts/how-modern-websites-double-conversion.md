@@ -13,7 +13,7 @@ noindex = false
 overline = "Performance"
 seo_title = ""
 slug = ""
-tags = ["Product development"]
+tags = ["Product management"]
 title = "Speed: how modern websites double conversions"
 url_features = false
 

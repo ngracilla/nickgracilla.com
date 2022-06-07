@@ -3,7 +3,7 @@ title = "Guidelines for Voice-First Apps"
 description = "Four ideas, learned through experience, on how to build better voice-first apps."
 date = 2022-05-24T09:23:49-05:00
 author = "Nick Gracilla"
-tags = ["Product development", "User experience"]
+tags = ["Product management", "User experience"]
 draft =  false
 +++
 Smart devices are everywhere — and interacting with them via voice is becoming common. Here are 4 guidelines for designing great voice-first apps.

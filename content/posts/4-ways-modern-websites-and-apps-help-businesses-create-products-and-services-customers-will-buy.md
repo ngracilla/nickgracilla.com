@@ -2,7 +2,7 @@
 aliases = []
 author = "Nick Gracilla"
 canonical = ""
-tags = ["Product development"]
+tags = ["Product management"]
 date = 2022-03-23T16:08:39Z
 description = "Modern websites help businesses and startups learn from the marketplace. They help companies make a sustained impact, through cycles of continuous innovation."
 draft = false
