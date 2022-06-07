@@ -1,7 +1,6 @@
 +++
 author = "Nick Gracilla"
 canonical = "https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/"
-categories = []
 date = 2020-04-19T05:00:00Z
 description = ""
 mermaid = false

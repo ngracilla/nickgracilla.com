@@ -3,7 +3,6 @@ advanced_seo = true
 aliases = []
 author = "Nicholas Gracilla"
 canonical = ""
-categories = ["Business Technology"]
 date = 2021-10-09T19:46:19Z
 description = "More than 200 million customer records were stolen in the largest data breach in history. What's worse, the hack could have been avoided."
 featured_image = "/v1635433663/IMG_5673.jpg"

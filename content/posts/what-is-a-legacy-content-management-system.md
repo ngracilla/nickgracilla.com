@@ -3,7 +3,6 @@ advanced_seo = false
 aliases = []
 author = "Nicholas Gracilla"
 canonical = ""
-categories = ["Business Technology"]
 date = 2022-02-08T04:41:07Z
 description = "The application architecture of legacy CMSes creates challenges."
 featured_image = "/v1644295325/IMG_5111_2.jpg"

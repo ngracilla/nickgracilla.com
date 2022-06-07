@@ -3,7 +3,6 @@ advanced_seo = true
 aliases = []
 author = "Nicholas Gracilla"
 canonical = ""
-categories = ["Business Technology"]
 date = 2021-10-10T19:46:19Z
 description = "What if there were a magic wand that could increase double your site conversions? There is: it's called performance, and it's typically ignored. Here's how to change that."
 featured_image = "/v1635433192/IMG_1982.jpg"

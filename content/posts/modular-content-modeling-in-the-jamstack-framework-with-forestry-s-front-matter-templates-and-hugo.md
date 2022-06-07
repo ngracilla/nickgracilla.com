@@ -2,7 +2,6 @@
 author = "Nick Gracilla"
 
 canonical = "https://www.neotericdesign.com/articles/2020/01/modular-content-modeling-in-the-jamstack-framework-with-forestrys-front-matter-templates-and-hugo/"
-categories = []
 date = 2020-01-20T06:00:00Z
 description = "Front Matter Templates make it straightforward to develop modular content models that govern both content structure and content behaviors. FMT sub-components enable an Atomic Design approach to modeling, ensuring consistency while reducing effort."
 mermaid = false

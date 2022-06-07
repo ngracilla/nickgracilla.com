@@ -3,7 +3,6 @@ advanced_seo = true
 aliases = []
 author = "Nicholas Gracilla"
 canonical = ""
-categories = ["Business Technology"]
 date = 2021-10-11T19:46:19Z
 description = "If you hang around technology folks long enough, you'll eventually hear about headless, which makes me think of chickens. In fact, it's an architecture design pattern that helps businesses handle new problems."
 featured_image = "/v1635433362/DSC_0144.jpg"
