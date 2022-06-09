@@ -12,14 +12,13 @@ I am a 20+ year technology consultant and founder of a web development firm. As 
 
 01/2000–03/2022: Founder and Principal, Neoteric Design
 
-_Owner and lead consultant of user-centered web development firm with deep expertise in web apps, portals, payments, and content management systems_
+_Owner and lead consultant of user-centered development firm with deep expertise in web apps, portals, content management systems and research_
 
--   **Delivered** +300 projects with 3–75k/month views in business, education and cultural markets: e.g., Argonne National Lab, UChicago, EXPO CHICAGO, and many others
--   **Designed** web payment applications that handled $25M+ revenue over hundreds of thousands of transactions
+-   **Delivered** +300 projects with 3–75k/month views and $25M+ revenue for brands across business, research, higher education and cultural markets
+-   **Provided** qualitative research and UX design for startups in the logistics, insurance and coupon markets, leading to multiple acquisitions
 -   **Led** team of 3-7 developers. Established onboarding, values and team culture, leading to multiple long-term employee stints
 -   **Established** SDLC and DevOps culture from vision through feature specification, development, testing and deployment
 -   **Fostered** growth of company intellectual property through rapid development toolkits for portals, payments and custom websites
-
 
 01/2021–12/2021: Technology Consultant, Ntiva
 
