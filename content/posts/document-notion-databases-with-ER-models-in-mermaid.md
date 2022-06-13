@@ -23,4 +23,8 @@ Demo time! Let's use the quintessential example: Customers place Orders for Prod
 
 **Define formulas as attributes.** You can add formulas as attributes to entities, using _type_ and _name._ So on `Orders`, I create a Notion property called "Rollup Total," and document it as `rollup-sum-Products-price`. That calculates the order total from the sum of the `Products` prices. On Products, I document "Purchased by" as `rollup-Customers-thru-Orders`.
 
+The complete documentation looks like this:
+
+{{< gist nicfits d1680b21e49b820c5b2507504006e5b0 >}}
+
 [Download a copy of this Notion template](https://www.notion.so/Demo-Customers-Orders-Products-33a5b02a1b3f41a6b04623ff5508ecf4) and click on the Colophon to see the documentation diagrams. Let me know if you find this helpful!
