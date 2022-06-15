@@ -27,17 +27,17 @@ _Owner and lead consultant of user-centered development firm with deep expertise
 
 ## Skills
 
-- Product Management: requirements, story specification, prioritization, team leadership
-- User Experience: journey mapping, wireframing, prototyping, usability/accessibility, design systems
-- Engineering Management: mentoring, recruiting, engineering culture, agile project management
-- Software Development: HTML/CSS, Ruby, Hugo, RSpec, SQL, Git, CI/CD, Heroku, AWS, Google Analytics 4
+- **Product Management**: requirements, story specification, prioritization, team leadership
+- **User Experience**: journey mapping, wireframing, prototyping, usability/accessibility, design systems
+- **Engineering Management**: mentoring, recruiting, engineering culture, agile project management
+- **Software Development**: HTML/CSS, Ruby, Hugo, RSpec, SQL, Git, CI/CD, Heroku, AWS, Google Analytics 4
 
 ## Education
 
-1993–1997: **Northwestern University**, *Masters of Arts*
+1993–1997: Northwestern University, *Masters of Arts*
 
 Ph.D. candidate, Philosophy of Language
 
-1988–1992: **Denison University**, *Bachelor of Arts*
+1988–1992: Denison University, *Bachelor of Arts*
 
 Manga Cum Laude in Computer Science and Philosophy; honor theses in artificial intelligence, neural networks and genetic algorithms
