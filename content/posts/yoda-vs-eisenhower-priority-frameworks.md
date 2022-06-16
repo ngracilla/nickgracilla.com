@@ -6,11 +6,11 @@ author = "Nick Gracilla"
 tags = ["PKM", "Product management"]
 draft =  false
 +++
-If you're feeling overwhelmed and underwater with too many tasks on your to-do list, try a priority framework to surface what you should do next. These frameworks weigh value differently, and help clarify what _and_ why.
+If you're feeling overwhelmed and underwater with too many tasks on your to-do list, try a priority framework to surface what you should do next. These frameworks weigh value differently, and help clarify what *and* why.
 
 ### Yoda's to-do list: "Do or do not, there is no try."
 
-In the famous scene, Luke fails to lift his X-Wing from the swamp, saying, "it's impossible" and "I don't believe it" when Yoda does it. _"That, is why you fail,"_ the little green Jedi snaps.
+In the famous scene, Luke fails to lift his X-Wing from the swamp, saying, "it's impossible" and "I don't believe it" when Yoda does it. *"That, is why you fail,"* the little green Jedi snaps.
 
 Yoda's priority system is binary. Do it — with full faith, without knowing the outcome — or don't even put it on your list. Marie Kondo's "Spark Joy" is similar: keep it, or thank it and let it go.
 
