@@ -6,7 +6,7 @@ framed: true
 
 # Hello.
 
-I'm Nick. I'm a product manager, technology consultant, and writer. [Here's my resume](/resume).
+I'm Nick. I'm a product manager, technology consultant, and writer. [Here's my resume](/resume); I am available for consulting and for hire.
 {{< image src="img/nick-headshot.jpg" style="float:right; margin:20px; border-radius:8px;" >}}
 
 I ran the user-centered web development firm Neoteric Design for 20+ years; I built digital products for my clients while fostering my team's culture of quality, sustainability, and expertise. In 2022, I closed Neoteric to explore new opportunities.
