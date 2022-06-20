@@ -1,5 +1,5 @@
 +++
-title = "Document Notion Databases With ER Models in Mermaid"
+title = "Document Notion databases With ER models in Mermaid"
 description = "Clarify complex Notion apps with diagrams featuring 'just enough' ER notation to get it done."
 date = 2022-06-10T12:36:28-05:00
 author = "Nick Gracilla"
