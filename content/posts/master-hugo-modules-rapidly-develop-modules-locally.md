@@ -6,7 +6,7 @@ description = "With a simple configuration change, it's easy to develop modules 
 mermaid = false
 slug = ""
 tags = ["Static sites"]
-title = "Master Hugo Modules: Rapidly Develop Modules Locally"
+title = "Master Hugo modules: rapidly develop modules locally"
 toc = true
 
 +++
