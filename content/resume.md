@@ -1,7 +1,6 @@
 +++
 title = "Resume"
 +++
-
 ## Nicholas Gracilla
 Chicago IL 60640 USA • nick.gracilla@gmail.com • (312) 375-2510
 
@@ -17,13 +16,13 @@ _Owner and lead consultant of user-centered development firm with deep expertise
 
 -   **Delivered** +300 projects with 3–75k monthly views and $25M+ revenue for brands across business, research, higher education and cultural markets
 -   **Provided** qualitative research and UX design for startups in the logistics, insurance and coupon markets, leading to multiple acquisitions
--   **Managed** teams of 3-7 developers. Established onboarding, values and team culture, leading to multiple long-term employee stints
+-   **Managed** teams of 3-7 developers. Established onboarding, values and inclusive team culture, leading to multiple long-term employee stints and low turnover
 -   **Developed** standardized process for Neoteric's agile software development and delivery, from vision and specification through testing and DevOps deployment
 -   **Fostered** growth of Neoteric's intellectual property through rapid development toolkits for portals, payments and custom websites
 
 01/2021–12/2021: Technology Consultant, Ntiva
 
--   Led assessment and strategy for business and manufacturing firms that founded short and mid-term implementation roadmaps
+-   Led assessment and strategy for business and manufacturing firms that established consensus-building product roadmaps
 -   Assessed application UX and information systems across marketing, sales and engineering, which led to innovative architectures and customer growth
 
 ## Skills
@@ -31,7 +30,7 @@ _Owner and lead consultant of user-centered development firm with deep expertise
 - **Product Management**: customer life cycle, user story specification, prioritization, leadership
 - **User Experience**: journey mapping, wireframing, prototyping, usability/accessibility, design systems
 - **Engineering Management**: SLDC, team processes, onboarding, mentoring, KPIs, 1:1s, happiness
-- **Software Development**: Ruby, Swift, SQL, RSpec, Hugo, HTML/CSS, CI/CD, Heroku, AWS
+- **Software Development**: Swift, Ruby, SQL, RSpec, Hugo, HTML/CSS, CI/CD, Heroku, AWS
 
 ## Education
 
