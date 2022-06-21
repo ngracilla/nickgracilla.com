@@ -6,7 +6,7 @@ Chicago IL 60640 USA • nick.gracilla@gmail.com • (312) 375-2510
 
 ## Profile
 
-I am a +20 year technology consultant and founder of a web development firm. As a humanities-trained critical thinker with a computer science background, I bridge communications between engineers, stakeholders and markets. I mentor and cultivate team cultures of quality, collaboration and get-it-done.
+Interdisciplinary web consultancy founder and principal consultant with +20 years experience managing digital products, stakeholders, and engineers. Recognized for incisive strategies, effective execution and empathetic communication. I mentor and cultivate team cultures of quality and adaptability, delivering value and advocating for customer experience.
 
 ## Experience
 
