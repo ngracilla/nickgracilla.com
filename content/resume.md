@@ -1,6 +1,7 @@
 +++
 title = "Resume"
 +++
+
 ## Nicholas Gracilla
 Chicago IL 60640 USA • nick.gracilla@gmail.com • (312) 375-2510
 
@@ -12,7 +13,7 @@ Interdisciplinary web consultancy founder and principal consultant with +20 year
 
 01/2000–03/2022: Founder and Principal, Neoteric Design
 
-_Owner and lead consultant of user-centered development firm with deep expertise in web applications, portals, content management systems and research_
+_Owner and principal consultant of user-centered development firm with deep expertise in web applications, portals, content management systems and research_
 
 -   **Delivered** +300 projects with 3–75k monthly views and $25M+ revenue for brands across business, research, higher education and cultural markets
 -   **Provided** qualitative research and UX design for startups in the logistics, insurance and coupon markets, leading to multiple acquisitions
