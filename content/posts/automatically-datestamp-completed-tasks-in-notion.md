@@ -20,7 +20,7 @@ This works, but it's a poor user experience. Entering a date and time isn't fun 
 
 `Last Edited` is a built-in field that saves the timestamp when a record is changed. Perfect! We can save `Last Edited` to a new formula field, `Date Completed`, when the user checks `Done`: `prop("Done") ? prop("Last Edited") : fromTimestamp(toNumber(""))`. Note that, since the formula returns a date, we need a tricky way to say "no date" when `Done` isn't checked. 
 
-While this works for most cases, it will record any later updates as a new `Date Completed`, which isn't correct. To get around this, use a `Date Completed Override` to correct the record if you edit it later. So our `Date Completed` formula becomes: 
+While this works for most cases, if the record is changed later, it will update `Date Completed` to that new edit date and time, which isn't correct. To work around this, let's add another date property, `Date Completed Override`. You'll use this to set the correct date — override the `Last Edited` date — only if you edit the record later. So our `Date Completed` formula becomes:
 
 `prop("Done") ? if(empty(prop("Date Completed Override")), prop("Last Edited"), prop("Date Completed Override")) : fromTimestamp(toNumber(""))`
 
