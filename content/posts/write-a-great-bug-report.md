@@ -1,5 +1,5 @@
 +++
-title = "How to write a great bug report"
+title = "Write a great bug report"
 description = "A great bug report can be as short as a tweet."
 date = 2022-06-20T15:01:54-05:00
 author = "Nick Gracilla"
