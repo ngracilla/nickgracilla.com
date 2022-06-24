@@ -30,7 +30,7 @@ _Owner and principal consultant of user-centered development firm with deep expe
 
 - **Product Management**: customer life cycle, user story specification, prioritization, leadership
 - **User Experience**: journey mapping, wireframing, prototyping, usability/accessibility, design systems
-- **Engineering Management**: SLDC, team processes, onboarding, mentoring, KPIs, 1:1s, happiness
+- **Engineering Management**: SDLC, team processes, onboarding, mentoring, KPIs, 1:1s, happiness
 - **Software Development**: Swift, Ruby, SQL, RSpec, Hugo, HTML/CSS, CI/CD, Heroku, AWS
 
 ## Education
