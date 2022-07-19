@@ -7,6 +7,9 @@ tags = ["book reviews"]
 draft =  false
 +++
 
+*The Clean Coder: A Code of Conduct for Professional Programmers*, by Robert C. Martin. Prentice Hall Pearson Education, 2011.
+***
+
 Software developers face many challenges that are human and not technical: collaborating; making commitments; learning to negotiate with others, to say 'yes' or 'no' and have it received and understood correctly; building collaborative teams that thrive.
 
 Software developers face some internal challenges, too: learning to work with discipline and craft, avoiding and handling stress and burnout; managing uncertainty; fostering focus; overcoming writer's block; and self-management.
