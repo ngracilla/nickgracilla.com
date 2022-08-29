@@ -4,7 +4,7 @@ description = "About me, Nick Gracilla, my story, motiviations, and goals."
 +++
 ## Hello there.
 
-I'm Nick. I'm a product manager, technology consultant, and writer. [Here's my resume](/resume); I am available for consulting and for hire.
+I'm Nick. I'm a technology consultant and writer.
 
 {{< image src="/img/nick-headshot.jpg" style="float:right; margin:20px; border-radius:8px;" >}}
 
