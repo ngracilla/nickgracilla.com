@@ -6,14 +6,12 @@ framed: true
 
 # Hello.
 
-I'm Nick. I'm a technology consultant and a writer.
-
 {{< image src="/img/nick-headshot.jpg" style="float:right; margin:20px; border-radius:8px;" >}}
 
-I ran the user-centered web development firm Neoteric Design for 20+ years; I built digital products for my clients while fostering my team's culture of quality, sustainability, and expertise. In 2022, I closed Neoteric to explore new opportunities.
+I'm Nick. I'm an occasional writer, and passionate traveler, baker, cook, and fitness fan. I work as a technology consultant.
 
-This is my blog. On the technical side I write about [product management](/tags/product-management/), [user experience](/tags/user-experience/), [static sites](/tags/static-sites) and more.
+This is my blog. On the technical side I write about agile, [product management](/tags/product-management/), [user experience](/tags/user-experience/), [static sites](/tags/static-sites) and more.
 
-On the personal side I write [book reviews](/tags/book-reviews), maintain some [language learning](/tags/language-learning) resources and write about personal knowledge management. I'm passionate about fitness, travel, and cooking.
+On the personal side I write [book reviews](/tags/book-reviews), maintain some [language learning](/tags/language-learning) resources and think about personal knowledge management.
 
-Find me on Twitter [@nickgracilla](https://www.twitter.com/nickgracilla).
+Find me on Twitter [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).
