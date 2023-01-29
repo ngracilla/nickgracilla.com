@@ -1,10 +1,13 @@
 {
   "$schema": "https://frontmatter.codes/frontmatter.schema.json",
+  "frontMatter.preview.host": "http://localhost:1313/",
+  "frontMatter.templates.prefix": "",
+  "frontMatter.taxonomy.frontMatterType": "TOML",
   "frontMatter.taxonomy.contentTypes": [
     {
       "name": "default",
       "pageBundle": false,
-      "previewPath": null,
+      "previewPath": "/posts/",
       "fields": [
         {
           "title": "Title",
@@ -17,7 +20,7 @@
           "type": "string"
         },
         {
-          "title": "Publishing date",
+          "title": "Date published",
           "name": "date",
           "type": "datetime",
           "default": "{{now}}",
@@ -47,52 +50,6 @@
           "title": "author",
           "name": "author",
           "type": "string"
-        },
-        {
-          "title": "aliases",
-          "name": "aliases",
-          "type": "fields",
-          "fields": []
-        },
-        {
-          "title": "canonical",
-          "name": "canonical",
-          "type": "string"
-        },
-        {
-          "title": "featured_image",
-          "name": "featured_image",
-          "type": "string"
-        },
-        {
-          "title": "highlight",
-          "name": "highlight",
-          "type": "datetime"
-        },
-        {
-          "title": "image_caption",
-          "name": "image_caption",
-          "type": "string"
-        },
-        {
-          "title": "noindex",
-          "name": "noindex",
-          "type": "datetime"
-        },
-        {
-          "title": "overline",
-          "name": "overline",
-          "type": "string"
-        },
-        {
-          "title": "seo_title",
-          "name": "seo_title",
-          "type": "string"
-        },
-        {
-          "title": "url_features",
-          "name": "url_features",
-          "type": "datetime"
         }
       ]
     }
@@ -101,11 +58,8 @@
   "frontMatter.content.publicFolder": "static",
   "frontMatter.content.pageFolders": [
     {
-      "title": "archetypes",
-      "path": "[[workspace]]/archetypes"
-    },
-    {
-      "path": "[[workspace]]/content/posts"
+      "path": "[[workspace]]/content/posts",
+      "title": "posts"
     }
   ],
   "frontMatter.taxonomy.tags": [
