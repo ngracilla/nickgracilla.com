@@ -1,10 +1,10 @@
 +++
 title = "Indelible City"
 description = "We have no choice but to reinvent ourselves."
-date = 2022-07-19T10:22:48-05:00
+date = 2022-07-19T15:22:48.000Z
 author = "Nick Gracilla"
-tags = ["book reviews"]
-draft =  false
+tags = [ "Book reviews" ]
+draft = false
 +++
 
 *Indelible City*, by Luisa Lim. Riverhead Books, New York, 2022.

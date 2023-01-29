@@ -1,18 +1,10 @@
 +++
 author = "Nick Gracilla"
-
-canonical = "https://www.neotericdesign.com/articles/2020/01/modular-content-modeling-in-the-jamstack-framework-with-forestrys-front-matter-templates-and-hugo/"
 date = 2020-01-20T06:00:00Z
 description = "Front Matter Templates make it straightforward to develop modular content models that govern both content structure and content behaviors. FMT sub-components enable an Atomic Design approach to modeling, ensuring consistency while reducing effort."
 mermaid = false
-slug = ""
 tags = ["Static sites"]
 title = "Modular content modeling in the JAMstack framework with Forestry's Front Matter Templates and Hugo"
-toc = true
-url-features = true
-use-cover-image = false
-
-
 +++
 The modern [JAMstack](https://www.neotericdesign.com/jamstack) site and app architecture offers huge business advantages—speed, improved security, and robust reliability among them. For developers, too, it’s a breath of fresh air, providing a modular and flexible approach to work. It allows us to use the services, platforms, and methodologies that are most appropriate for the project at hand.
 

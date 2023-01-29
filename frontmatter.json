@@ -24,12 +24,12 @@
           "isPublishDate": true
         },
         {
-          "title": "Content preview",
-          "name": "preview",
+          "title": "Cover image",
+          "name": "cover",
           "type": "image"
         },
         {
-          "title": "Is in draft",
+          "title": "Draft?",
           "name": "draft",
           "type": "draft"
         },
@@ -47,6 +47,52 @@
           "title": "author",
           "name": "author",
           "type": "string"
+        },
+        {
+          "title": "aliases",
+          "name": "aliases",
+          "type": "fields",
+          "fields": []
+        },
+        {
+          "title": "canonical",
+          "name": "canonical",
+          "type": "string"
+        },
+        {
+          "title": "featured_image",
+          "name": "featured_image",
+          "type": "string"
+        },
+        {
+          "title": "highlight",
+          "name": "highlight",
+          "type": "datetime"
+        },
+        {
+          "title": "image_caption",
+          "name": "image_caption",
+          "type": "string"
+        },
+        {
+          "title": "noindex",
+          "name": "noindex",
+          "type": "datetime"
+        },
+        {
+          "title": "overline",
+          "name": "overline",
+          "type": "string"
+        },
+        {
+          "title": "seo_title",
+          "name": "seo_title",
+          "type": "string"
+        },
+        {
+          "title": "url_features",
+          "name": "url_features",
+          "type": "datetime"
         }
       ]
     }
@@ -70,8 +116,7 @@
     "Product management",
     "Security",
     "Static sites",
-    "User experience",
-    "book reviews"
+    "User experience"
   ],
   "frontMatter.taxonomy.categories": []
 }

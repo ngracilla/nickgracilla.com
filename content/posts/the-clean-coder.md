@@ -1,10 +1,10 @@
 +++
 title = "The Clean Coder"
 description = "Martin's book is both a code of conduct for professional developers and a history of computing technology."
-date = 2022-07-19T09:04:13-05:00
+date = 2022-07-19T14:04:13.000Z
 author = "Nick Gracilla"
-tags = ["book reviews"]
-draft =  false
+tags = [ "Book reviews" ]
+draft = false
 +++
 
 *The Clean Coder: A Code of Conduct for Professional Programmers*, by Robert C. Martin. Prentice Hall Pearson Education, 2011.
