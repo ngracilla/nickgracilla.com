@@ -41,6 +41,6 @@ Front Matter needs to know where your assets are stored. Define this using the `
 
 ### Clear the cache and reload the Dashboard
 
-{{< image src="/img/frontmatter-article-image.png" style="width:40%; float:left; margin:20px; border-radius:8px;" >}} This one caught me up a bit: Front Matter uses a cache to handle Dashboard images efficiently. After these configuration changes, you'll need to clear the cache and reload to see you images. In VS Code, run the command `Front Matter: Clear cache`.  That should be everything you need to see your article images load in the Dashboard.
+{{< image src="/img/frontmatter-article-image.png" style="width:40%; float:left; margin:20px; border-radius:8px;" >}} This one caught me up a bit: Front Matter uses a cache to handle Dashboard images efficiently. After these configuration changes, you'll need to clear the cache and reload to see your images. In VS Code, run the command `Front Matter: Clear cache`.  That should be everything you need to see your article images load in the Dashboard.
 
 Questions? Comments? Send me a note on [Mastadon](https://techhub.social/@nickgracilla) or [Twitter](https://twitter.com/nickgracilla).
