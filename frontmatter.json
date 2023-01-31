@@ -29,7 +29,8 @@
         {
           "title": "Cover image",
           "name": "cover",
-          "type": "image"
+          "type": "image",
+          "isPreviewImage": true
         },
         {
           "title": "Draft?",
