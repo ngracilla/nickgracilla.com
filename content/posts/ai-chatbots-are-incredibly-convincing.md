@@ -2,7 +2,7 @@
 title = "AI chatbots are incredibly convincing — even when they're wrong"
 description = "ChatAIs are designed to be convincing and to respond in human-like prose. So what happens when they are wrong?"
 date = "2023-04-07T20:50:56.037Z"
-cover = ""
+cover = "/img/train-gears-gracilla-2023.JPG"
 draft = false
 tags = ""
 categories = ""
