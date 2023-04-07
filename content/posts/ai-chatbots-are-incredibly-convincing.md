@@ -58,4 +58,4 @@ Despite these challenges, Italian is a beautiful and rewarding language to learn
 
 - "[On the Origin of Hallucinations in Conversational Models: Is it the Datasets or the Models](https://aclanthology.org/2022.naacl-main.387.pdf)?", Dziri, Milton, et. al.
 
-> Our study reveals that the standard benchmarks consist of >60% hallucinated responses, leading to models that not only hallucinate but even amplify halluci- nations. Our findings raise important questions on the quality of existing datasets and models trained using them.
+> Our study reveals that the standard benchmarks consist of >60% hallucinated responses, leading to models that not only hallucinate but even amplify hallucinations. Our findings raise important questions on the quality of existing datasets and models trained using them.
