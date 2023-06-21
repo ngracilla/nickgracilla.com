@@ -11,15 +11,20 @@ Interdisciplinary web consultancy founder and principal consultant with +20 year
 
 ## Experience
 
-09/2022-present: Consultant, SEI
+#### 09/2022-present: Consultant, [SEI](https://www.sei.com)
 
 SEI is a national business and technology consulting firm of seasoned professionals with a flat management structure, 100% employee ownership, and a local consulting model.
 
-Key Skills: Agile Product Owner · Stakeholder Management · Solution Implementation  · Project Management
+*Key Skills: Product Owner · Stakeholder Management · Solution Implementation  · Project Management  · Agile Coach*
+
+**Global Professional Services Firm, Implementation Product Owner**
+
+Nick managed the implementation of an endpoint privilege management initiative, overseeing its progression from a proof of concept to a phase 1 rollout to 4,500 users. He ran design workshops, negotiated objectives and measurable key results, and developed flexible deployment strategies. Collaborating closely with security, IT, UX, change management, and data analytics teams, Nick built consensus, fostered alignment, and managed stakeholders. He identified MVPs for solution design and delivery, ensuring project progress and creating a framework for ongoing implementation. As a coach, he introduced the team to enterprise agile, leading quarterly planning sessions and onboarding members to agile ways of working.
+
 
 ---
 
-01/2000–03/2022: Founder and Principal, Neoteric Design
+#### 01/2000–03/2022: Founder and Principal, Neoteric Design
 
 _Owner and principal consultant of user-centered development firm with deep expertise in web applications, portals, content management systems and research_
 
@@ -31,7 +36,7 @@ _Owner and principal consultant of user-centered development firm with deep expe
 
 ---
 
-01/2021–12/2021: Technology Consultant, Ntiva
+#### 01/2021–12/2021: Technology Consultant, Ntiva
 
 -   Led assessment and strategy for business and manufacturing firms that established consensus-building product roadmaps
 -   Assessed application UX and information systems across marketing, sales and engineering, which led to innovative architectures and customer growth
