@@ -4,7 +4,7 @@ description = "About me, Nick Gracilla, my story, motiviations, and goals."
 +++
 ## Hello there.
 
-I'm Nick. I'm an occasional writer, and passionate traveler, baker, cook, and fitness fan. I work as a technology consultant.
+I'm Nick. I work as a management and technology consultant. I'm also a writer, a passionate baker and cook, fitness fan, and traveler.
 
 {{< image src="/img/nick-headshot.jpg" style="float:right; margin:20px; border-radius:8px;" >}}
 

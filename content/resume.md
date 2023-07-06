@@ -6,8 +6,9 @@ title = "Resume"
 Chicago IL 60640 USA • Twitter: [@nickgracilla](https://twitter.com/nickgracilla)
 
 ## Profile
+I’m a management and technology consultant with over 20 years of expertise in project management, product development, user experience, and team leadership. I have worked in multiple industries, including professional services, research institutions, manufacturing, higher education, and startups.
 
-Interdisciplinary web consultancy founder and principal consultant with +20 years experience managing digital products, stakeholders, and engineers. Recognized for incisive strategies, effective execution and empathetic communication. I mentor and cultivate team cultures of quality and adaptability, delivering value and advocating for customer experience.
+As a humanities-trained critical thinker with a computer science background, I demonstrate exceptionally empathetic communication skills and engage effectively with executives, stakeholders, and engineers. I am passionate about coaching teams to be healthy, happy, and productive.
 
 ## Experience
 
@@ -17,9 +18,9 @@ SEI is a national business and technology consulting firm of seasoned profession
 
 *Key Skills: Product Owner · Stakeholder Management · Solution Implementation  · Project Management  · Agile Coach*
 
-**Global Professional Services Firm, Implementation Product Owner**
+**Global Professional Services Firm, Security Product Implementation Product Owner**
 
-Nick managed the implementation of an endpoint privilege management initiative, overseeing its progression from a proof of concept to a phase 1 rollout to 4,500 users. He ran design workshops, negotiated objectives and measurable key results, and developed flexible deployment strategies. Collaborating closely with security, IT, UX, change management, and data analytics teams, Nick built consensus, fostered alignment, and managed stakeholders. He identified MVPs for solution design and delivery, ensuring project progress and creating a framework for ongoing implementation. As a coach, he introduced the team to enterprise agile, leading quarterly planning sessions and onboarding members to agile ways of working.
+Nick managed the implementation of a security initiative for endpoint privilege management, overseeing its progression from a proof of concept to a phase 1 rollout to 4,500 users. He ran design workshops, negotiated objectives and measurable key results, and developed flexible deployment strategies. Collaborating closely with teams across IT, data analytics, security, UX, and change management, Nick built consensus, fostered alignment, and managed stakeholders. He identified MVPs for solution design and delivery, ensured project progress and created a framework for ongoing implementation. As a coach, he introduced the team to enterprise agile, leading quarterly planning sessions and onboarding members to agile ways of working.
 
 
 ---
