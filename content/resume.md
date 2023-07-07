@@ -3,25 +3,26 @@ title = "Resume"
 +++
 
 ## Nicholas Gracilla
-Chicago IL 60640 USA • Twitter: [@nickgracilla](https://twitter.com/nickgracilla)
+Chicago, IL 60640 USA
 
 ## Profile
-I’m a management and technology consultant with over 20 years of expertise in project management, product development, user experience, and team leadership. I have worked in multiple industries, including professional services, research institutions, manufacturing, higher education, and startups.
+I’m a management and technology consultant with over 20 years of expertise in project management, product development, user experience, and agile team leadership. I have worked in multiple industries, including professional services, research institutions, manufacturing, higher education, and startups.
 
-As a humanities-trained critical thinker with a computer science background, I demonstrate exceptionally empathetic communication skills and engage effectively with executives, stakeholders, and engineers. I am passionate about coaching teams to be healthy, happy, and productive.
+As a humanities-trained critical thinker with a software engineering background, I demonstrate exceptionally empathetic communication skills. I engage effectively with executives, stakeholders, and engineers. I am passionate about coaching teams to be healthy, happy, and productive.
 
 ## Experience
 
-#### 09/2022-present: Consultant, [SEI](https://www.sei.com)
+### 09/2022-present: Consultant, [SEI](https://www.sei.com)
 
-SEI is a national business and technology consulting firm of seasoned professionals with a flat management structure, 100% employee ownership, and a local consulting model.
+SEI is a business and technology consulting firm. We're a collaborative team of seasoned problem solvers, approaching every project as leaders in our fields and partners in execution. We support critical client needs in the areas of Data & Analytics, Technology Enablement, Information Security, Strategy & Operations, and Concept to Delivery.
 
-*Key Skills: Product Owner · Stakeholder Management · Solution Implementation  · Project Management  · Agile Coach*
+We're nimble, humble, and driven, offering the quality of local services with the strength of nationwide resources. A 100% employee-owned business, SEI operates offices in Atlanta, Boston, Charlotte, Chicago, Cincinnati, Dallas, Miami, Nashville, New York City, Phoenix, Philadelphia, Seattle, and Washington, D.C.
 
-**Global Professional Services Firm, Security Product Implementation Product Owner**
+#### Global Professional Services Firm, Security Product Implementation Product Owner
 
 Nick managed the implementation of a security initiative for endpoint privilege management, overseeing its progression from a proof of concept to a phase 1 rollout to 4,500 users. He ran design workshops, negotiated objectives and measurable key results, and developed flexible deployment strategies. Collaborating closely with teams across IT, data analytics, security, UX, and change management, Nick built consensus, fostered alignment, and managed stakeholders. He identified MVPs for solution design and delivery, ensured project progress and created a framework for ongoing implementation. As a coach, he introduced the team to enterprise agile, leading quarterly planning sessions and onboarding members to agile ways of working.
 
+*Key Skills: Project Management · Solution Implementation · IT Security Operations · Product Owner · Stakeholder Management · Agile Coach*
 
 ---
 
