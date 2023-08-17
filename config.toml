@@ -10,7 +10,7 @@ paginate = 5
 
 [params]
   description = "Nick Gracilla's blog, resume, and projects"
-  Subtitle = "technology consultant, product owner, agile coach"
+  Subtitle = "an aging tech geek's old-school blog"
   # "light" or "dark"
   defaultTheme = "light"
   WrittenBy = "By"
