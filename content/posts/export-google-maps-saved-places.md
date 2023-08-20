@@ -1,6 +1,6 @@
 +++
 title = "Export Google Maps Saved Places Lists"
-description = ""
+description = "Google makes it hard, but you can export your Saved Places."
 date = "2023-08-20T15:32:10.345Z"
 cover = "/img/takeout-google-maps-saved-places.png"
 draft = false
