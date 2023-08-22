@@ -57,3 +57,7 @@ I'm a massive fan of [Obsidian.md](https://obsidian.md), a private, flexible, op
 - Support my memory of past trips taken
 
 There are likely a dozen more use cases. Over the next few posts, I'll document my migration from Google Maps to Obsidian using a plugin, [Map View](https://github.com/esm7/obsidian-map-view). Let's get to it!
+
+***
+
+Questions? Comments? Find me on Twitter/X [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).

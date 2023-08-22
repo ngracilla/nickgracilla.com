@@ -52,3 +52,7 @@ This Takeout includes labeled places, if you use that feature — I like it for
 The confusingly named [Google My Maps](https://www.google.com/maps/about/mymaps/) is Google's efforts enable its customers to create custom maps. You can export these maps, layers, and more through this Takeout option.
 
 ![](/img/takeout-maps-my-maps.png)
+
+***
+
+Questions? Comments? Find me on Twitter/X [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).
