@@ -28,6 +28,6 @@ I have started to noodle with the Ukelele, but struggle with note taking. All my
 
 A travel notes blog of things experienced, and things to experience next time.
 
-### "Hey Siri: Log my water"
+### Hey Siri: Log my water
 
-A voice-first Siri shortcut designed for Apple Watch, that logs water intake to the Health app: [check out out](https://water.nickgracilla.com)
+A voice-first Siri shortcut designed for Apple Watch, that logs water intake to the Health app: [check it out](https://water.nickgracilla.com)
