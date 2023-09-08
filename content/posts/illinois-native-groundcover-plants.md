@@ -30,7 +30,7 @@ Finally, Charlottee Adelman and Bernard Schwartz' book [The Midwestern Native Ga
 
 ### The Guide to the Chicago Landscape Ordinance
 
-Aaaaw... it hasn't been updated since August 2000, and it's signed by Mary Daley. At this point it's both a critical reference as well as an archival document. Read the [Guide to the Chicago Landscape Ordinance](https://www.chicago.gov/content/dam/city/depts/zlup/Code_Enforcement/ChicagoLandscapeOrdinanceGuide.pdf) to get a sense of the city's vision for parkways. It does offer input on acceptable and unacceptable tree species still in use today — messy female ginkos, conifers, and thorny trees are out.
+Aaaaw... it hasn't been updated since August 2000, and it's signed by Mayor Daley. At this point it's both a critical reference as well as an archival document. Read the [Guide to the Chicago Landscape Ordinance](https://www.chicago.gov/content/dam/city/depts/zlup/Code_Enforcement/ChicagoLandscapeOrdinanceGuide.pdf) to get a sense of the city's vision for parkways. It does offer input on acceptable and unacceptable tree species still in use today — messy female ginkos, conifers, and thorny trees are out.
 
 #### Groundcover plantings
 
