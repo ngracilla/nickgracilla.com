@@ -22,7 +22,7 @@ Microsoft OneNote isn't my note-taking or *KMS* (Knowledge Management System) o
 
 \[\[GRC - Governance, Risk, & Compliance]]
 
-My convention is to define the acronym in the note title and to create the new note alphabetically. Glancing at my index, I can quickly find and remember a new term. Moreover, if I need additional details, links, or context, I can add them to the newly created note. Sort your section alphabetically, and OneNote will automatically create a sensible list for you.
+My convention is to define the acronym in the note title, creating the new note alphabetically in the index. Glancing at my index, I can quickly find and remember a new term. Moreover, if I need additional details, links, or context, I can add them to the newly created note. Sort your section alphabetically, and OneNote will automatically create a sensible list for you.
 
 ![](/img/OneNote%20lexicon%20example.png)
 
