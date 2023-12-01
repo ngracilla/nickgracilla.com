@@ -2,7 +2,7 @@
 title = "My home automation journey: the vision"
 description = "Could I build a reliable, open home automation system?"
 date = "2023-12-01T14:08:25.572Z"
-cover = ""
+cover = "/img/Lake%20Superior%20Railroad%20Museum.jpg"
 draft = false
 tags = [ ]
 categories = [ ]
