@@ -1,6 +1,6 @@
 ---
-title: "Nick Gracilla: technology consultant, writer, and bon vivant"
-description: "Nick's blog, resume, and projects website"
+title: "Nick Gracilla: consultant, writer, and bon vivant"
+description: "Nick's blog, projects, and resume website"
 framed: true
 ---
 
