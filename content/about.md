@@ -1,6 +1,5 @@
 +++
-title = "About me"
-description = "About me, Nick Gracilla, my story, motiviations, and goals."
+title = "About"
 +++
 ## Hello there.
 
