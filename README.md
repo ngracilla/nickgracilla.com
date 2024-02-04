@@ -1,3 +1,6 @@
 # www.nickgracilla.com
 
-- 2023-01-29: completed implementation of frontmatter CMS
+- hosting: netlify.com (sso with gitlab/nick.gracilla@gmail.com)
+- repo: https://gitlab.com/nkg-projects/www.nickgracilla.com
+- DNS: Netlify DNS
+- domain name registrar: name.com
