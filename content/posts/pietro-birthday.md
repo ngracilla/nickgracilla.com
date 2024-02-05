@@ -1,5 +1,5 @@
 +++
-title = "Pietro's 50th Birthday Party in Tuscany"
+title = "Pietro's Birthday Party in Tuscany"
 description = ""
 date = "2024-02-05T19:14:23.454Z"
 cover = "/img/pietro-tuscany.jpeg"
