@@ -13,7 +13,8 @@ author = ""
 
 
 
-Our vision: gather close friends and celebrate Pietro's 50th in his home town area of Tuscany. For the Americans, The [Etruscan Coast](https://www.visittuscany.com/en/areas/etruscan-coast-area/) and [Val di Cecina](https://www.visittuscany.com/en/areas/valdelsa-valdicecina/) are relatively unexplored, filled with beaches, hikes, woods, and many medieval towns awarded the prestigious [Orange Flag by the Touring Club](https://www.visittuscany.com/en/ideas/tuscanys-orange-flags/).  For the Italians, it's a chance to meet Pietro's American friends. But above all, this is *your vacation.* Here's how we think it might work.
+
+Our vision: gather close friends and celebrate Pietro's 50th in his home town area of Tuscany. For the Americans, The [Etruscan Coast](https://www.visittuscany.com/en/areas/etruscan-coast-area/) and [Val di Cecina](https://www.visittuscany.com/en/areas/valdelsa-valdicecina/) are relatively unexplored regions, filled with beaches, hikes, woods, and many medieval towns awarded the prestigious [Orange Flag by the Touring Club](https://www.visittuscany.com/en/ideas/tuscanys-orange-flags/).  For the Italians, it's a chance to meet Pietro's American friends. But above all, this is *your vacation.* Here's how we think it might work.
 
 We have some suggestions for day trips  — we think these slow travel experiences will surface something unique that highlights the best of the region. You're under no obligation to attend any of them, except for one: Pietro's 50th birthday party, at Bar Betti, with all of us, his Italian friends, and his parents who will come by, too.
 
@@ -46,7 +47,7 @@ Web: https://www.villaricrio.com
 
 ### The Birthday Party
 
-Bar Betti, Pietro's home town bar and enoteca, is hosting The Birthday Party. Bar Betti is a wine buyer's destination, spot for morning cappuccino, afternoon spritz, and evening drinks. Dinner will be catered, there will be music, and we'll have transit options to and from The Villa so no one has to drive.
+Bar Betti, Pietro's home town bar and enoteca, is hosting The Birthday Party. Bar Betti is a wine buyer's destination, spot for morning cappuccino, afternoon spritz, and evening drinks. Dinner will be catered, there will be music, and we'll have transit options to and from The Villa so no one has to drive.  We're expecting around 70 people.
 
 When: Saturday, March 16th, cocktail hour until late
 
