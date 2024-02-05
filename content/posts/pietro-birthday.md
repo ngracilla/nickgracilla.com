@@ -11,6 +11,8 @@ author = ""
 +++
 
 
+
+
 Our vision: gather close friends and celebrate Pietro's 50th in his home town area of Tuscany. For the Americans, The [Etruscan Coast](https://www.visittuscany.com/en/areas/etruscan-coast-area/) and [Val di Cecina](https://www.visittuscany.com/en/areas/valdelsa-valdicecina/) are relatively unexplored, filled with beaches, hikes, woods, and many medieval towns awarded the prestigious [Orange Flag by the Touring Club](https://www.visittuscany.com/en/ideas/tuscanys-orange-flags/).  For the Italians, it's a chance to meet Pietro's American friends. But above all, this is *your vacation.* Here's how we think it might work.
 
 We have some suggestions for day trips  — we think these slow travel experiences will surface something unique that highlights the best of the region. You're under no obligation to attend any of them, except for one: Pietro's 50th birthday party, at Bar Betti, with all of us, his Italian friends, and his parents who will come by, too.
@@ -52,7 +54,7 @@ Map: [Caffé Enoteca Betti](https://maps.app.goo.gl/CmfJbi5t6t5Er6DD8)
 
 ### Casale Marittimo
 
-Casale Marittimo is a charming village, 6 minutes away by car or 4.5k away by country walk. There are a few bars and restaurants, a bakery,  great views to the sea, and cute shops. This will be your favorite sunset spot!
+Casale Marittimo will be "our town" for groceries, cafes, bars and hanging out. It's a charming village, 6 minutes away by car or 4.5k away by country walk. There are a few bars and restaurants, a bakery,  great views to the sea, and cute shops. This will be your favorite sunset spot!
 
 Map: [Google Map](https://maps.app.goo.gl/GuJUtEni4cVuoTwz5)
 
@@ -147,7 +149,7 @@ We have a [Google Map List](https://maps.app.goo.gl/Gh2UvnUwfVtLfJtT8) of all th
 
 ### Playlists
 
-Ready to get in the spirit?  Try my Playlists:
+Ready to get in the spirit?  Try my playlists:
 
 - [Italia 1950s](https://open.spotify.com/playlist/0FwSYi38VLZTTCJGC7bILl?si=b78a438e07934885)
 - [Italian Road Trip: oceans to mountains](https://open.spotify.com/playlist/1GvXtECPPuHWzHsWQSsUrR?si=eb616340f7ae4ad0)
