@@ -137,6 +137,9 @@ Looking for something else, or a date-day for yourself?  There are many unique s
 
 # Resources
 
+### Costs
+
+We'll be covering the Villa and The Birthday Party.
 
 ### The Weather
 With luck, should be in the 60s and sunny.
