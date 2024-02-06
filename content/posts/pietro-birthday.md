@@ -101,7 +101,7 @@ Web: [Visit Tuscany](https://www.visittuscany.com/en/attractions/the-bagni-di-pi
 
 ### Bolgheri
 
-{{< image src="/img/bolgheri.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for it's cypress-lined avenue.  We might have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish.
+{{< image src="/img/bolgheri.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for its cypress-lined avenue.  We might have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish.
 
 Map: [Google Map](https://maps.app.goo.gl/qB8T9nAB7UGwDFLd8)
 
