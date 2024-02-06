@@ -11,7 +11,7 @@ author = ""
 +++
 
 
-
+*This is a work-in-progress, and has some [Next Actions](#next-actions) for you to take. Thanks!*
 
 
 Our vision: gather close friends and celebrate Pietro's 50th in his home town area of Tuscany. For the Americans, The [Etruscan Coast](https://www.visittuscany.com/en/areas/etruscan-coast-area/) and [Val di Cecina](https://www.visittuscany.com/en/areas/valdelsa-valdicecina/) are relatively unexplored regions, filled with beaches, hikes, woods, and many medieval towns awarded the prestigious [Orange Flag by the Touring Club](https://www.visittuscany.com/en/ideas/tuscanys-orange-flags/).  For the Italians, it's a chance to meet Pietro's American friends. But above all, this is *your vacation.* Here's how we think it might work.
@@ -45,11 +45,13 @@ Map: [Google Map](https://maps.app.goo.gl/4v9c6w4wCCQTWtXv5)
 
 Web: https://www.villaricrio.com
 
+Address: Via della Camminata, 2, 56040 Guardistallo PI, Italy
+
 ### The Birthday Party
 
 Bar Betti, Pietro's home town bar and enoteca, is hosting The Birthday Party. Bar Betti is a wine buyer's destination, spot for morning cappuccino, afternoon spritz, and evening drinks. Dinner will be catered, there will be music, and we'll have transit options to and from The Villa so no one has to drive.  We're expecting around 70 people.
 
-When: Saturday, March 16th, cocktail hour until late
+When: Saturday, March 16th, 8pm. Maybe, we get sunset cocktails in Casale beforehand? Or at the Villa?
 
 Map: [Caffé Enoteca Betti](https://maps.app.goo.gl/CmfJbi5t6t5Er6DD8)
 
@@ -77,7 +79,7 @@ Map: [Google Map](https://maps.app.goo.gl/4gcxT3DShMZpoV928)
 
 ### Locanda Le Giunche
 
-Directly across the street from The Villa is Le Giunche, a locanda with a restaurant,  aperitifs, and a shop.
+Across the street from The Villa is Le Giunche, a locanda with a restaurant,  aperitifs, and a shop.
 
 Location: [Google Map](https://maps.app.goo.gl/baWZcAg2PhX3janXA)
 
@@ -93,13 +95,13 @@ Web: [Visit Tuscany](https://www.visittuscany.com/en/towns-and-villages/lucca/);
 
 ### San Giuliano Terme
 
-This spa town in the outskirts of Pisa is known for its thermal baths, which date back to Roman times. The Terme di San Giuliano was once the Grad Duke of Tuscany Franceso Stefano of Lorena's summer residence, and has welcomed kings, princes, and Mary Shelley, who (legend has it) conceived of Frankenstein here. It's an old-school spa and resort where you can enjoy treatments, thermal waters, pools and more.
+This spa town in the outskirts of Pisa is known for its thermal baths, which date back to Roman times. The Terme di San Giuliano was once the Grad Duke of Tuscany Franceso Stefano of Lorena's summer residence, and has welcomed kings, princes, and Mary Shelley, who (legend has it) conceived of Frankenstein here. It's an old-school spa and resort where you can enjoy treatments, thermal waters, pools and more. Pack your swimsuit!
 
 Web: [Visit Tuscany](https://www.visittuscany.com/en/attractions/the-bagni-di-pisa-hot-springs/), [Bagni di Pisa](https://www.bagnidipisa.com)
 
 ### Bolgheri
 
-Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for it's cypress-lined avenue.  We might eat at Osteria Magona, famous for its Bistecca alla Fiorentina.
+Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for it's cypress-lined avenue.  We might have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish.
 
 Map: [Google Map](https://maps.app.goo.gl/qB8T9nAB7UGwDFLd8)
 
@@ -108,7 +110,7 @@ Web: [Wine Enthusiast](https://www.wineenthusiast.com/culture/wine/bolgheri-tusc
 
 ### Cecina
 
-Cecina is "the big town" on the coast. Big grocery stories, a famous beach, and the main train line are all here, about 15 minutes by car from The Villa. Along the beaches are many hidden gems for seafood restaurants.
+Cecina is "the big town" on the coast. Big grocery stores, beaches and pine forests, and the main train line are all here, about 15 minutes by car from The Villa. Along the beach walkway are many seafront restaurants featuring top notch local fish dishes.
 
 Map: [Google Map](https://maps.app.goo.gl/wEfAAPkeptrDJSHs9)
 
@@ -116,36 +118,40 @@ Map: [Google Map](https://maps.app.goo.gl/wEfAAPkeptrDJSHs9)
 
 We're still planning this, and would love your feedback.  What would you choose?
 
-- San Gimignano: famous hill town, encircled by 13th century walls and filled with medieval towers
-- Chianti: amongst the most famous and beautiful wine regions, filled with vineyards and [castles](https://www.visittuscany.com/en/itineraries/castles-chianti/)
-- Florence: made-in-Italy shoe shopping, street food, and museums
-- Siena: home of the famous horse race, historic contrade districts, and a giant central square
+- *Go Small at...* **San Gimignano**: famous hill town, encircled by 13th century walls and filled with medieval towers
+- *Hit the Open Wine Roads in...* **Chianti**: amongst the most famous, beautiful, and expensive wine regions, filled with vineyards, classic Tuscan views, and [castles](https://www.visittuscany.com/en/itineraries/castles-chianti/)
+- *Big city shopping in...* **Florence**: made-in-Italy shoe shopping, bustling markets, street food, and museums
+- *Medieval architecture and UNESCO ranked...* **Siena**: home of the famous horse races, historic contrade districts, museums, and a giant central square
 
-***
 
 ## Side trip ideas
 
-Looking for something else, or a date-day for yourself?  There are many unique suggestions we have:
+Looking for something else, or a date-night getaway?  There are many unique suggestions we have:
 
 - The town of Saline di Volterra is famous for its [salt factory](https://www.locatellisaline.it/en), of interest to photographers and architects
-- The small towns of Castagneto Carducci, Montecastelli Pisano, and Montecatini
-- A woods hike to the ruined monastery of Abbazia di S. Pietro in Palazzolo
+- A small, local hot spring spa buried in the woods features top quality food and relaxing, indoors and out
+- The small medieval villages of Castagneto Carducci, Montecastelli Pisano, and Montecatini
+- A 3k hike through the woods to the ruined monastery of Abbazia di S. Pietro in Palazzolo
 - Renting an e-bike and exploring the back roads, or the trails
-
 
 ***
 
 # Resources
 
 ### Costs
-
 We'll be covering the Villa and The Birthday Party.
 
 ### The Weather
+
 With luck, should be in the 60s and sunny.
 
 ### What to Wear
+
 For thermal baths and spas, bring a bathing suit. Note that indoor pools in Italy require a *cuffia*, a swim cap, which you can usually buy on location. Nothing formal is required — collared polo shirts are fine for dinners. I'll bring running shoes for workouts and day trips and hiking.
+
+### WhatsApp
+
+Please download [WhatsApp](https://www.whatsapp.com) for group chats, picture sharing, and the like. It's the default messaging app in Europe, and works well across Androids and iPhones. Nick will invite you to a group, "Pietro's Birthday Week."
 
 ### Google Map
 
@@ -158,3 +164,12 @@ Ready to get in the spirit?  Try my playlists:
 - [Italia 1950s](https://open.spotify.com/playlist/0FwSYi38VLZTTCJGC7bILl?si=b78a438e07934885)
 - [Italian Road Trip: oceans to mountains](https://open.spotify.com/playlist/1GvXtECPPuHWzHsWQSsUrR?si=eb616340f7ae4ad0)
 - [Ciao Ciao Radio](https://open.spotify.com/playlist/37i9dQZF1E8OWV8R9s8HSz?si=882b0540879249ee)
+
+
+## NEXT ACTIONS
+
+Here's your homework!
+
+1. Fill out this [Google Sheet](https://docs.google.com/spreadsheets/d/1mDurWUbont3MlzavQQpEYkzEmQX_XHQf4-hMzNBEqts/edit?usp=sharing) to let us know your arrival airport, flight, and car rental info, so we can help coordinate pickups where needed
+2. Let us know your thoughts on [The Day Trip](#the-day-trip)
+3. Download [WhatsApp](https://www.whatsapp.com)
