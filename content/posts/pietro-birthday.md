@@ -39,7 +39,7 @@ The Italian lifestyle is never in a rush. After a leisurely morning, coffee, and
 
 ### The Villa Ricrio
 
-10 km from the sea, sited on a country farm estate of 650 hectares, the Villa Ricrio will be our home base. The property has olive trees, pheasants, wild boars and foxes.  Every bedroom has an en-suite bath; there's a massive kitchen, private chapel, sitting rooms, dining room and fireplaces, hiking trails through the estate with fitness equipment, and a lovely pool (that won't be open yet.)
+{{< image src="/img/villa.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} 10 km from the sea, sited on a country farm estate of 650 hectares, the Villa Ricrio will be our home base. The property has olive trees, pheasants, wild boars and foxes.  Every bedroom has an en-suite bath; there's a massive kitchen, private chapel, sitting rooms, dining room and fireplaces, hiking trails through the estate with fitness equipment, and a lovely pool (that won't be open yet.)
 
 Map: [Google Map](https://maps.app.goo.gl/4v9c6w4wCCQTWtXv5)
 
@@ -57,7 +57,7 @@ Map: [Caffé Enoteca Betti](https://maps.app.goo.gl/CmfJbi5t6t5Er6DD8)
 
 ### Casale Marittimo
 
-Casale Marittimo will be "our town" for groceries, cafes, bars and hanging out. It's a charming village, 6 minutes away by car or 4.5k away by country walk. There are a few bars and restaurants, a bakery,  great views to the sea, and cute shops. This will be your favorite sunset spot!
+{{< image src="/img/casale.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} Casale Marittimo will be "our town" for groceries, cafes, bars and hanging out. It's a charming village, 6 minutes away by car or 4.5k away by country walk. There are a few bars and restaurants, a bakery,  great views to the sea, and cute shops. This will be your favorite sunset spot!
 
 Map: [Google Map](https://maps.app.goo.gl/GuJUtEni4cVuoTwz5)
 
@@ -101,7 +101,7 @@ Web: [Visit Tuscany](https://www.visittuscany.com/en/attractions/the-bagni-di-pi
 
 ### Bolgheri
 
-Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for it's cypress-lined avenue.  We might have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish.
+{{< image src="/img/bolgheri.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for it's cypress-lined avenue.  We might have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish.
 
 Map: [Google Map](https://maps.app.goo.gl/qB8T9nAB7UGwDFLd8)
 
