@@ -165,6 +165,13 @@ Ready to get in the spirit?  Try my playlists:
 - [Italian Road Trip: oceans to mountains](https://open.spotify.com/playlist/1GvXtECPPuHWzHsWQSsUrR?si=eb616340f7ae4ad0)
 - [Ciao Ciao Radio](https://open.spotify.com/playlist/37i9dQZF1E8OWV8R9s8HSz?si=882b0540879249ee)
 
+### Grocery stores
+
+- [Fratelli Rocchi](https://maps.app.goo.gl/SjxuvQh8tbFkZCtv6?g_st=ic): gourmet grocery store, in the restaurant across the street
+- [Panificio Gianfaldoni](https://maps.app.goo.gl/jfj7aitYn4BUEf2s6?g_st=ic): bakery in "our town" of Casale Marrittimo
+- [Sapori di Casale](https://maps.app.goo.gl/HzmAR1AjQHXmFhpg6?g_st=ic): mini mart in Casale Marittimo
+- [SottoZero Pescherie](https://maps.app.goo.gl/Yv4i17dvjMGKfpEj9?g_st=ic): fish market in Cecina
+- [CONAD](https://maps.app.goo.gl/DaCBhScW3pqaMmUs9?g_st=ic): the big, modern, fun supermarket outside of Cecina. Don't miss the separate cafe for a slice of local life, where workers of all kinds come for a hot lunch and a glass of wine.
 
 ## NEXT ACTIONS
 
