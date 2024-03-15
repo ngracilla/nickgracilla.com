@@ -9,10 +9,7 @@ tags = [ ]
 categories = [ ]
 author = ""
 +++
-
-
-*This is a work-in-progress, and has some [Next Actions](#next-actions) for you to take. Thanks!*
-
+*Updated Friday, March 15th. Welcome!*
 
 Our vision: gather close friends and celebrate Pietro's 50th in his home town area of Tuscany. For the Americans, The [Etruscan Coast](https://www.visittuscany.com/en/areas/etruscan-coast-area/) and [Val di Cecina](https://www.visittuscany.com/en/areas/valdelsa-valdicecina/) are relatively unexplored regions, filled with beaches, hikes, woods, and many medieval towns awarded the prestigious [Orange Flag by the Touring Club](https://www.visittuscany.com/en/ideas/tuscanys-orange-flags/).  For the Italians, it's a chance to meet Pietro's American friends. But above all, this is *your vacation.* Here's how we think it might work.
 
@@ -21,16 +18,16 @@ We have some suggestions for day trips  — we think these slow travel experien
 
 ## The Agenda
 
-|  | Day | Evening |
-| ---- | ---- | ---- |
-| Friday | Arrive at [Villa Ricrio](#the-villa-ricrio), relax | Aperitivo and dinner in [Casale Marittimo](#casale-marittimo) |
-| Saturday | [Volterra](#volterra) | [The Birthday Party](#the-birthday-party) 🎉 |
-| Sunday | Afternoon [Querceto Hike](#querceto-hike) | Dinner across the street at [Locanda Le Giunche](#locanda-le-giunche) |
-| Monday | [Lucca + Wine Tasting](#lucca+wine-tasting); [San Giuliano Terme](#san-giuliano-terme) | Dinner in Pisa ("see the tower at night!") |
-| Tuesday | [Bolgheri](#Bolgheri) wine tasting and lunch | Home-cook dinner at the Villa; invite Pietro's parents |
-| Wednesday | Free day | Seafood Dinner in [Cecina](#cecina) |
-| Thursday | [The Day Trip](#the-day-trip): one of San Gimignano, Siena, Chianti, Firenze | tbd |
-| Friday | Check out |  |
+|           | Day                                                                                    | Evening                                                                                            |
+| --------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Friday    | Arrive at [Villa Ricrio](#the-villa-ricrio), relax                                     | Aperitivo and dinner in [Casale Marittimo](#casale-marittimo)                                      |
+| Saturday  | [Volterra](#volterra)                                                                  | [The Birthday Party](#the-birthday-party) 🎉                                                       |
+| Sunday    | Afternoon [Querceto Hike](#querceto-hike)                                              | Dinner across the street at [Locanda Le Giunche](#locanda-le-giunche); or apericena at a local bar |
+| Monday    | [Lucca + Wine Tasting](#lucca+wine-tasting); [San Giuliano Terme](#san-giuliano-terme) | Dinner in Pisa ("see the tower at night!")                                                         |
+| Tuesday   | [Bolgheri](#Bolgheri) wine tasting and lunch                                           | Home-cook dinner at the Villa; invite Pietro's parents                                             |
+| Wednesday | Free day                                                                               | Seafood Dinner in [Cecina](#cecina)                                                                |
+| Thursday  | [The Day Trip](#the-day-trip): San Gimignano                                           | Final supper at a nice place nearby                                                                |
+| Friday    | Check out                                                                              |                                                                                                    |
 
 
 ## Places, Events, and Day Trips
@@ -39,7 +36,7 @@ The Italian lifestyle is never in a rush. After a leisurely morning, coffee, and
 
 ### The Villa Ricrio
 
-{{< image src="/img/villa.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} 10 km from the sea, sited on a country farm estate of 650 hectares, the Villa Ricrio will be our home base. The property has olive trees, pheasants, wild boars and foxes.  Every bedroom has an en-suite bath; there's a massive kitchen, private chapel, sitting rooms, dining room and fireplaces, hiking trails through the estate with fitness equipment, and a lovely pool (that won't be open yet.)
+10 km from the sea, sited on a country farm estate of 650 hectares, the Villa Ricrio will be our home base. The property has olive trees, pheasants, wild boars and foxes.  Every bedroom has an en-suite bath; there's a massive kitchen, private chapel, sitting rooms, dining room and fireplaces, hiking trails through the estate with fitness equipment, and a lovely pool (that won't be open yet.)
 
 Map: [Google Map](https://maps.app.goo.gl/4v9c6w4wCCQTWtXv5)
 
@@ -57,7 +54,7 @@ Map: [Caffé Enoteca Betti](https://maps.app.goo.gl/CmfJbi5t6t5Er6DD8)
 
 ### Casale Marittimo
 
-{{< image src="/img/casale.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} Casale Marittimo will be "our town" for groceries, cafes, bars and hanging out. It's a charming village, 6 minutes away by car or 4.5k away by country walk. There are a few bars and restaurants, a bakery,  great views to the sea, and cute shops. This will be your favorite sunset spot!
+Casale Marittimo will be "our town" for groceries, cafes, bars and hanging out. It's a charming village, 6 minutes away by car or 4.5k away by country walk. There are a few bars and restaurants, a bakery,  great views to the sea, and cute shops. This will be your favorite sunset spot!
 
 Map: [Google Map](https://maps.app.goo.gl/GuJUtEni4cVuoTwz5)
 
@@ -73,7 +70,7 @@ Links: [Visit Tuscany](https://www.visittuscany.com/en/towns-and-villages/volter
 
 ### Querceto Hike
 
-An easy hike on wooded forestry roads leads to Querceto, a tiny medieval village and castle that's part of [Marchese Ginori's country estate](https://www.marchesiginorilisci.it/cantina?lang=en). It's possible to book a [Wine Tasting and Tour](https://www.winetourism.com/winery/marchesi-ginori-lisci/). There is a chance we can get a slow-food guided hike through the estate lands.
+An easy hike on wooded forestry roads leads to Querceto, a tiny medieval village and castle that's part of [Marchese Ginori's country estate](https://www.marchesiginorilisci.it/cantina?lang=en). It's possible to book a [Wine Tasting and Tour](https://www.winetourism.com/winery/marchesi-ginori-lisci/). ~~There is a chance we can get a slow-food guided hike through the estate lands~~ (the restaurant isn't open so no guided hike).
 
 Map: [Google Map](https://maps.app.goo.gl/4gcxT3DShMZpoV928)
 
@@ -87,9 +84,9 @@ Menu: [online link](https://locandalegiunche.it/wp-content/uploads/2023/11/Menu-
 
 Online: https://locandalegiunche.it
 
-### Lucca + Wine Tasting
+### Lucca ~~Wine Tasting~~
 
-Lucca's incredible walls provide the perfect biking paths or walk to view the town, which features one of the best medieval plans and tons of churches. We recently met someone who owns a winery close by, and are working to arrange a visit and wine tasting.
+Lucca's incredible walls provide the perfect biking paths or walk to view the town, which features one of the best medieval plans and tons of churches. ~~We recently met someone who owns a winery close by, and are working to arrange a visit and wine tasting.~~ We weren't able to connect with the vineyard owner, but that's fine as a day at Lucca, the Terme, and Pisa is already alot!
 
 Web: [Visit Tuscany](https://www.visittuscany.com/en/towns-and-villages/lucca/); [spooky walking tour](https://www.visittuscany.com/en/itineraries/walk-secrets-mysteries-lucca/)
 
@@ -99,9 +96,9 @@ This spa town in the outskirts of Pisa is known for its thermal baths, which dat
 
 Web: [Visit Tuscany](https://www.visittuscany.com/en/attractions/the-bagni-di-pisa-hot-springs/), [Bagni di Pisa](https://www.bagnidipisa.com)
 
-### Bolgheri
+### Bolgheri and "Super-Reds" wine tasting
 
-{{< image src="/img/bolgheri.jpeg" position="right" style="float: left; margin-right:20px; width: 250px; border-radius: 8px;" >}} Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for its cypress-lined avenue.  We might have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish.
+Discover the Tuscan "Super-Reds" — world-famous wines from Bolgheri. This village has enotecas featuring Sassicaia, the celebrated wine and brainchild of Marchese Mario Incisa della Rocchetta, who planted Cabernet Sauvignon at his Tenuta San Guido estate in 1944, and Ornellaia,  a mix of CabSauv, 15% Merlot and 5% Cab Franc, aged in barriques. Bolgheri is famous for it's cypress-lined avenue. We will have lunch at Osteria Magona, famous for its Bistecca alla Fiorentina. This would be amongst the best places to try this iconic beef dish. We have arranged a wine tasting through a friend-of-a-friend.
 
 Map: [Google Map](https://maps.app.goo.gl/qB8T9nAB7UGwDFLd8)
 
@@ -116,12 +113,7 @@ Map: [Google Map](https://maps.app.goo.gl/wEfAAPkeptrDJSHs9)
 
 ## The Day Trip
 
-We're still planning this, and would love your feedback.  What would you choose?
-
-- *Go Small at...* **San Gimignano**: famous hill town, encircled by 13th century walls and filled with medieval towers
-- *Hit the Open Wine Roads in...* **Chianti**: amongst the most famous, beautiful, and expensive wine regions, filled with vineyards, classic Tuscan views, and [castles](https://www.visittuscany.com/en/itineraries/castles-chianti/)
-- *Big city shopping in...* **Florence**: made-in-Italy shoe shopping, bustling markets, street food, and museums
-- *Medieval architecture and UNESCO ranked...* **Siena**: home of the famous horse races, historic contrade districts, museums, and a giant central square
+We've settled on *Go Small at...* **San Gimignano**: famous hill town, encircled by 13th century walls and filled with medieval towers. There are other small towns in the area too, like **Monteriggioni**.
 
 
 ## Side trip ideas
@@ -165,18 +157,9 @@ Ready to get in the spirit?  Try my playlists:
 - [Italian Road Trip: oceans to mountains](https://open.spotify.com/playlist/1GvXtECPPuHWzHsWQSsUrR?si=eb616340f7ae4ad0)
 - [Ciao Ciao Radio](https://open.spotify.com/playlist/37i9dQZF1E8OWV8R9s8HSz?si=882b0540879249ee)
 
-### Grocery stores
 
-- [Fratelli Rocchi](https://maps.app.goo.gl/SjxuvQh8tbFkZCtv6?g_st=ic): gourmet grocery store, in the restaurant across the street
-- [Panificio Gianfaldoni](https://maps.app.goo.gl/jfj7aitYn4BUEf2s6?g_st=ic): bakery in "our town" of Casale Marittimo
-- [Sapori di Casale](https://maps.app.goo.gl/HzmAR1AjQHXmFhpg6?g_st=ic): mini mart in Casale Marittimo
-- [SottoZero Pescherie](https://maps.app.goo.gl/Yv4i17dvjMGKfpEj9?g_st=ic): fish market in Cecina
-- [CONAD](https://maps.app.goo.gl/DaCBhScW3pqaMmUs9?g_st=ic): the big, modern, fun supermarket outside of Cecina. Don't miss the separate cafe for a slice of local life, where workers of all kinds come for a hot lunch and a glass of wine.
+## Planning is done, let's party!
 
-## NEXT ACTIONS
-
-Here's your homework!
-
-1. Fill out this [Google Sheet](https://docs.google.com/spreadsheets/d/1mDurWUbont3MlzavQQpEYkzEmQX_XHQf4-hMzNBEqts/edit?usp=sharing) to let us know your arrival airport, flight, and car rental info, so we can help coordinate pickups where needed
-2. Let us know your thoughts on [The Day Trip](#the-day-trip)
-3. Download [WhatsApp](https://www.whatsapp.com)
+1. The [Google Sheet](https://docs.google.com/spreadsheets/d/1mDurWUbont3MlzavQQpEYkzEmQX_XHQf4-hMzNBEqts/edit?usp=sharing) let us know your arrival airport, flight, and car rental info, so we can help coordinate pickups where needed
+2. [WhatsApp](https://www.whatsapp.com) for chat and memes
+3. For iPhone users, Nick will setup a shared album
