@@ -1,4 +1,4 @@
-# www.nickgracilla.com
+# nickgracilla.com
 
 - hosting: netlify.com (sso with gitlab/nick.gracilla@gmail.com)
 - analytics: beamanalytics.io
@@ -8,5 +8,6 @@
 
 ## Hugo app
 
+- theme: github.com/panr/hugo-theme-hello-friend
 - page title defaults at /_index.md
 - config.toml for sitewide title and subtitle, added after page title
