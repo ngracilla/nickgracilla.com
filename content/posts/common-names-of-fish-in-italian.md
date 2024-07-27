@@ -1,5 +1,5 @@
 +++
-title = "common names of fish in Italian"
+title = "Common names of fish in Italian"
 description = "A somewhat comprehensive list of seafood words in Italian."
 date = "2024-02-09T13:30:20.921Z"
 cover = "/img/venice-fish-market.jpeg"
@@ -7,7 +7,7 @@ canonical = "https://intermediateitalian.com/vocabulario/2024-04-13-fish-names/"
 draft = false
 tags = ["Italian"]
 categories = [ ]
-author = ""
+author = "Nick Gracilla"
 +++
 Fish names are always a challenge across languages, even in English. Names change regionally, and can refer to a species, a family, a dish, or new marketing-defined brand names. Asian Carp, that invasive species threatening to wreck massive ecological damage to the Great Lakes, has recently been rebranded as "Copi."  Funded by an effort of the EPA, the hope is to get more folks to eat them up. I'd rather enjoy a "seared Copi with lemon butter" than a carp cake, I suspect.
 
