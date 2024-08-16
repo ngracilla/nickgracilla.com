@@ -9,6 +9,7 @@ author = "Nick Gracilla"
 Sitting in a café this week, I overheard:
 
 > "Have you *done* Venice?"
+>
 > "Oh, yes, I *did* Venice, Florence, and Rome last summer."
 
 Fellow travelers, let's talk about this.
