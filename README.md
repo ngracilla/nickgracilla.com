@@ -14,11 +14,13 @@
 
 ## Hextra migration
 
-Deploy to netlify using branch deploy
+- done Deploy to netlify using branch deploy
 
-Try configure branch deploys
 
-Merge HP with blog: you can redirect, using Netlify?
+- Merge HP with blog: you can redirect, using Netlify?
+use https://www.thenewdynamic.com/article/hugo-module-netlify-redirects/
+
+
 
 Handle images on blog pages
 

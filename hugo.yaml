@@ -12,7 +12,7 @@ hasCJKLanguage: true
 #     ID: G-MEASUREMENT_ID
 
 outputs:
-  home: [HTML]
+  home: [HTML, tnd_redirects_netlify]
   page: [HTML]
   section: [HTML, RSS]
 
@@ -31,6 +31,7 @@ module:
   workspace:
   imports:
     - path: github.com/imfing/hextra
+    - path: github.com/theNewDynamic/hugo-module-tnd-redirects
 
 markup:
   goldmark:
@@ -110,6 +111,13 @@ params:
 
   displayUpdatedDate: true
   dateFormat: "January 2, 2006"
+
+  tnd_redirects:
+    rules:
+    - origin: /
+      target: /posts/
+      force: true
+      code: 302
 
   # Search
   # flexsearch is enabled by default
