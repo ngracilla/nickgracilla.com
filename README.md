@@ -13,15 +13,15 @@
 - config.toml for sitewide title and subtitle, added after page title
 
 ## Hextra migration
+
+Deploy to netlify using branch deploy
+
 Merge HP with blog: you can redirect, using Netlify?
 
-
-Consider icon logo (see shortcodes/Icon documentation)
+Handle images on blog pages
 
 Write a colophon
 
+Consider icon logo (see shortcodes/Icon documentation)
+
 Implement a hidden page feature
-
-Implement beam analytics
-
-    <script src="https://beamanalytics.b-cdn.net/beam.min.js" data-token="31e31c5e-16a3-4ca6-a57d-9b04b54abd16" async></script>
