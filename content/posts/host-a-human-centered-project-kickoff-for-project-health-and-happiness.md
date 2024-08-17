@@ -1,15 +1,17 @@
-+++
-aliases = "/articles/2019/3/host-a-human-centered-project-kickoff-for-project-health-and-happiness"
-author = "Nicholas Gracilla"
-date = 2019-03-05T00:00:00Z
-description = "The primary goal of the project kickoff is to establish a tone of trust for the working team—as well as get out of the way all the initial logistics of today’s collaborative work environment."
-featured_image = "ND-2020/content/articles/host-a-human-centered-project-kickoff-for-project-health-and-happiness/images/kickoff_hero_image.jpg"
-highlight = true
-name = "featured_image"
-tags = ["Product management"]
-title = "Host a human-centered project kickoff for project health and happiness"
-
-+++
+---
+aliases: /articles/2019/3/host-a-human-centered-project-kickoff-for-project-health-and-happiness
+author: Nicholas Gracilla
+date: "2019-03-05T00:00:00Z"
+description: The primary goal of the project kickoff is to establish a tone of trust
+  for the working team—as well as get out of the way all the initial logistics of
+  today’s collaborative work environment.
+featured_image: ND-2020/content/articles/host-a-human-centered-project-kickoff-for-project-health-and-happiness/images/kickoff_hero_image.jpg
+highlight: true
+name: featured_image
+tags:
+- Product management
+title: Host a human-centered project kickoff for project health and happiness
+---
 When a project kickoff starts with a focus on requirements, dates, technical specifications and “deliverables,” I get uneasy. Such a technical jump in may work if a team already knows each other well and has an established process in place—so well they walk each other’s dogs at lunch. So, _really knows each other well_. For everyone else, and for the projects I’ve worked on with the most success, we use a human-centered approach to project kickoffs. After all, everyone wants a smoothly running project. Everyone wants to participate in a meaningful and efficient fashion. We all want to do great work.
 
 However, anyone who has ever worked has experienced challenges and made mistakes at some point. So, how can we create an environment of trust? How can we make errors, yet feel supported by our team? How can we gracefully recover, course correct, move on, and focus on the overall success of the project vision? This is the primary goal of the project kickoff: to establish a tone of trust for the working team, as well as get out of the way all the initial logistics of today’s collaborative work environment. In my experience, it’s the most critical meeting of them all—because if a project doesn’t start properly, it never really gets back on its feet.

@@ -1,13 +1,14 @@
-+++
-title = "AI chatbots are incredibly convincing — even when they're wrong"
-description = "ChatAIs are designed to be convincing and to respond in human-like prose. So what happens when they are wrong?"
-date = "2023-04-07T20:50:56.037Z"
-cover = "/img/train-gears-gracilla-2023.JPG"
-draft = false
-tags = ""
-categories = ""
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: ""
+cover: /img/train-gears-gracilla-2023.JPG
+date: "2023-04-07T20:50:56.037Z"
+description: ChatAIs are designed to be convincing and to respond in human-like prose.
+  So what happens when they are wrong?
+draft: false
+tags: ""
+title: AI chatbots are incredibly convincing — even when they're wrong
+---
 
 "Why is Italian a more difficult language than English?" I asked Google Bard this week. What I received back was well-structured, convincing, and factually wrong.
 

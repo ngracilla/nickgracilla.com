@@ -1,12 +1,15 @@
-+++
-title = "Document Notion databases With ER models in Mermaid"
-description = "Clarify complex Notion apps with diagrams featuring 'just enough' ER notation to get it done."
-date = 2022-06-10T17:36:28.000Z
-author = "Nick Gracilla"
-tags = [ "PKM", "Product management" ]
-draft = false
-cover = "/img/notion-er-diagram.png"
-+++
+---
+author: Nick Gracilla
+cover: /img/notion-er-diagram.png
+date: "2022-06-10T17:36:28Z"
+description: Clarify complex Notion apps with diagrams featuring 'just enough' ER
+  notation to get it done.
+draft: false
+tags:
+- PKM
+- Product management
+title: Document Notion databases With ER models in Mermaid
+---
 
 Everyone's favorite "no-code" tool, Notion, can get surprisingly complex. To understand a template, users have to click on relations, rollups, and formulae, just to get the big picture of how things relate. There's a better way. We can create a visual diagram showing all the tables, relationships, and calculations and maintain it with Notion.
 

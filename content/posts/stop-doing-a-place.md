@@ -1,10 +1,10 @@
-+++
-title = "Let's all agree to stop saying we \"did\" a place"
-description = "My preference going forward shall be \"to visit.\""
-date = "2024-08-16"
-draft = false
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+date: "2024-08-16"
+description: My preference going forward shall be "to visit."
+draft: false
+title: Let's all agree to stop saying we "did" a place
+---
 
 Sitting in a café this week, I overheard:
 

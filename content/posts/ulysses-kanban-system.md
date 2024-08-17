@@ -1,13 +1,14 @@
-+++
-author = "Nick Gracilla"
-cover = "/img/ulysses-kanban-status.png"
-date = 2020-05-22T00:00:00Z
-description = "I've used — and maybe misused — Ulysses as my primary writing app for years. I finally have an organizational system to support what I want it to do."
-draft = false
-title = "How I built a Kanban writing status system inside Ulysses"
-tags = ["PKM"]
-
-+++
+---
+author: Nick Gracilla
+cover: /img/ulysses-kanban-status.png
+date: "2020-05-22T00:00:00Z"
+description: I've used — and maybe misused — Ulysses as my primary writing app for
+  years. I finally have an organizational system to support what I want it to do.
+draft: false
+tags:
+- PKM
+title: How I built a Kanban writing status system inside Ulysses
+---
 ## The challenge: where’s that draft?
 
 [Ulysses](https://www.ulysses.app) allows you to create as many folders and subfolders as you like. For me, over the years, these have flourished like mushrooms in a spring woods. For context, I have a low-thousands count of documents spread across multiple dozens of folders and subfolders. I have some folders dedicated to specific work sprints. Some dedicated to writing initiatives, like NaNoWritMo. I created folders in the context of training programs, consultants, and the like. Some hold client strategy, or contracts, or old meeting notes.

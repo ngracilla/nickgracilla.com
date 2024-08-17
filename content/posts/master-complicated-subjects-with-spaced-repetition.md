@@ -1,11 +1,13 @@
-+++
-title = "Master Complicated Subjects With Spaced Repetition"
-description = "Master concepts, vocabulary, syntax and more, easily, given time."
-date = 2022-06-15T14:48:45-05:00
-author = "Nick Gracilla"
-tags = ["Language learning", "PKM"]
-draft =  false
-+++
+---
+author: Nick Gracilla
+date: "2022-06-15T14:48:45-05:00"
+description: Master concepts, vocabulary, syntax and more, easily, given time.
+draft: false
+tags:
+- Language learning
+- PKM
+title: Master Complicated Subjects With Spaced Repetition
+---
 
 [Spaced repetition](https://en.wikipedia.org/wiki/Spaced_repetition) is a study technique that dramatically improves learning outcomes. It strengthens memory by using flashcards to show new and unlearned information more often than older, already learned topics.
 

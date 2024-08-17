@@ -1,22 +1,22 @@
-+++
-advanced_seo = false
-aliases = []
-author = "Nicholas Gracilla"
-canonical = ""
-date = 2022-02-08T04:41:07Z
-description = "The application architecture of legacy CMSes creates challenges."
-featured_image = "/v1644295325/IMG_5111_2.jpg"
-highlight = true
-image_caption = "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019."
-noindex = false
-overline = "Explain the web"
-seo_title = ""
-slug = ""
-tags = ["Static sites"]
-title = "What is a legacy content management system?"
-url_features = false
-
-+++
+---
+advanced_seo: false
+aliases: []
+author: Nicholas Gracilla
+canonical: ""
+date: "2022-02-08T04:41:07Z"
+description: The application architecture of legacy CMSes creates challenges.
+featured_image: /v1644295325/IMG_5111_2.jpg
+highlight: true
+image_caption: The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019.
+noindex: false
+overline: Explain the web
+seo_title: ""
+slug: ""
+tags:
+- Static sites
+title: What is a legacy content management system?
+url_features: false
+---
 > _Explain it to me like I’m 5 (ELI5) is an article series where I apply the_ [_Feynman Technique_](https://sahilbloom.substack.com/p/the-feynman-technique) _to explain technical topics in web and web application development from first principles: clear, simple, and hype-free._
 
 Today there’s a lot of talk about **_modern ways_** to build websites and apps, in contrast to **_legacy ways_** to build websites. What do we mean when we say a legacy website or legacy CMS?

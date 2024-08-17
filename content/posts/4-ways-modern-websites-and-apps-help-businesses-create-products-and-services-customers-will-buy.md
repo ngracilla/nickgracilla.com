@@ -1,12 +1,13 @@
-+++
-author = "Nick Gracilla"
-tags = ["Product management"]
-date = 2022-03-23T16:08:39Z
-description = "Modern websites help businesses and startups learn from the marketplace. They help companies make a sustained impact, through cycles of continuous innovation."
-draft = false
-title = "4 ways modern sites and apps help businesses find product market fit"
-
-+++
+---
+author: Nick Gracilla
+date: "2022-03-23T16:08:39Z"
+description: Modern websites help businesses and startups learn from the marketplace.
+  They help companies make a sustained impact, through cycles of continuous innovation.
+draft: false
+tags:
+- Product management
+title: 4 ways modern sites and apps help businesses find product market fit
+---
 When businesses or startups need a website, the job usually falls under marketing: grab a plug-and-play template, work on "brand storytelling," apply the latest graphic trends, and launch it. That's what a website is, right?
 
 This idea of "website as digital brochure" has been around for at least 20 years —  and it's encouraged by the vast number of inexpensive, plug-and-play site-building platforms that promote it. After all, 10 years ago, it was a huge success to have a website at all!

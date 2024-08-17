@@ -1,13 +1,13 @@
-+++
-title = "Fostering innovation at work: fresh takeaways inspired from the Italian Renaissance"
-description = "How did the Medicis lead Florence to be the center of innovation?"
-date = "2023-03-04T19:15:17.896Z"
-cover = "/img/florence-rooftops.jpeg"
-draft = false
-tags = ""
-categories = ""
-author = ""
-+++
+---
+author: ""
+categories: ""
+cover: /img/florence-rooftops.jpeg
+date: "2023-03-04T19:15:17.896Z"
+description: How did the Medicis lead Florence to be the center of innovation?
+draft: false
+tags: ""
+title: 'Fostering innovation at work: fresh takeaways inspired from the Italian Renaissance'
+---
 700 years ago, the Medici family led Florence into a burst of prosperity and creativity that sparked the Renaissance. It was a revolution of innovation that swept the globe and established modern western civilization. The Renaissance transformed architecture, engineering, and mathematics. It gave birth to the scientific method, established modern-day bookkeeping, and created the concept of capital. It even transformed how we understand ourselves, from the relgious paradigm of the medieval age to contemporary humanism.
 
 So, entire age of innovation happened under the care of the Medicis in just a few hundred years. How did they do it? Here are four takeaways modern-day businesses can use to innovate at work:

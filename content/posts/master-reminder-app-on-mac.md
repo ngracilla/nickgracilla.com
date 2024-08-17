@@ -1,12 +1,11 @@
-+++
-title = "Master the Reminder app for weekly planning"
-description = "You've always had the power my dear, you just had to learn it for yourself."
-date = "2024-07-27T13:30:20.921Z"
-cover = "/img/reminders app.png"
-
-draft = false
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+cover: /img/reminders app.png
+date: "2024-07-27T13:30:20.921Z"
+description: You've always had the power my dear, you just had to learn it for yourself.
+draft: false
+title: Master the Reminder app for weekly planning
+---
 
 I admit: I'm a productivity geek. I love getting things done; the battle between my morning and evening selves; the interplay between big life goals and the mundane bits of everyday habits. I love tinkering around with productivity systems and have likely tried them all, from paper notebooks to apps. Trying out different systems helps me to understand what works well, for me, what my requirements are, and how I might do better.
 

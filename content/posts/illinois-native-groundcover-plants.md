@@ -1,13 +1,14 @@
-+++
-title = "Native plantings for Chicago urban parkways"
-description = "Once established, native plants thrive without much attention, unlike lawn care that requires fertilizers, mowing, watering, pesticides and worse."
-date = "2023-09-08"
-cover = "/img/Asarum_canadense_4.jpg"
-draft = false
-tags = [ ]
-categories = [ ]
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: []
+cover: /img/Asarum_canadense_4.jpg
+date: "2023-09-08"
+description: Once established, native plants thrive without much attention, unlike
+  lawn care that requires fertilizers, mowing, watering, pesticides and worse.
+draft: false
+tags: []
+title: Native plantings for Chicago urban parkways
+---
 
 Urban parkways: that often neglected strip of greenspace, positioned between street and sidewalk. When I first moved to Chicago I was scolded by a friend "Don't walk there! That's the dogs' toilet!" and he's not wrong. But a parkway can also be much more than that. A new urban greening movement is bringing attention to parkways, rethinking them from hazzard to benefit — or even to beautiful — through native plant landscaping.
 

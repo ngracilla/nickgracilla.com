@@ -1,15 +1,16 @@
-+++
-author = "Nick Gracilla"
-canonical = "https://www.hugofordevelopers.com/articles/master-hugo-modules-rapidly-develop-modules-locally/"
-date = 2020-06-09T05:00:00Z
-description = "With a simple configuration change, it's easy to develop modules locally, without a lot of git pulls and pushes"
-mermaid = false
-slug = ""
-tags = ["Static sites"]
-title = "Master Hugo modules: rapidly develop modules locally"
-toc = true
-
-+++
+---
+author: Nick Gracilla
+canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-rapidly-develop-modules-locally/
+date: "2020-06-09T05:00:00Z"
+description: With a simple configuration change, it's easy to develop modules locally,
+  without a lot of git pulls and pushes
+mermaid: false
+slug: ""
+tags:
+- Static sites
+title: 'Master Hugo modules: rapidly develop modules locally'
+toc: true
+---
 > This is the third of a series of articles on Hugo’s Modules. The first, [Managing Themes as Modules](https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/), introduces modules and how to use them. The second, [Handle Content or Assets as Modules](https://www.hugofordevelopers.com/articles/master-hugo-modules-handle-content-or-assets-as-modules/), discusses handling external content libraries as modules.
 
 At this point in the [Master Hugo Modules](https://www.hugofordevelopers.com/series/master-hugo-modules/) series, you’re ready to start developing your own modules.  But the typical development workflow involves git pushing and pulling on both the module and parent project side: an update requires a push on the module side, and also a pull on the parent project side to localize the module changes. Especially early in the development and testing of a module, this is inefficient and slows down rapid iteration.

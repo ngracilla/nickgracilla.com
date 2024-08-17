@@ -1,22 +1,23 @@
-+++
-advanced_seo = true
-aliases = []
-author = "Nicholas Gracilla"
-canonical = ""
-date = 2021-03-30T14:01:24Z
-description = "Edge cases embody what a software system can and cannot do—and what it can't do well and for whom. Improve your business by exploring them well."
-featured_image = "/v1617113931/edge-sorano-italy.jpg"
-highlight = true
-image_caption = "The edge of town in Sorano, Italy. "
-noindex = false
-overline = "Application Design"
-seo_title = ""
-slug = ""
-tags = ["Product management"]
-title = "Edge cases are opportunities to excel"
-url_features = false
-
-+++
+---
+advanced_seo: true
+aliases: []
+author: Nicholas Gracilla
+canonical: ""
+date: "2021-03-30T14:01:24Z"
+description: Edge cases embody what a software system can and cannot do—and what it
+  can't do well and for whom. Improve your business by exploring them well.
+featured_image: /v1617113931/edge-sorano-italy.jpg
+highlight: true
+image_caption: 'The edge of town in Sorano, Italy. '
+noindex: false
+overline: Application Design
+seo_title: ""
+slug: ""
+tags:
+- Product management
+title: Edge cases are opportunities to excel
+url_features: false
+---
 When I analyze software systems, I often hear, "well, that's an edge case." But edge cases define the shape of software. They embody what it can and cannot do—and what it can't do well and for whom. Here's a great example.
 
 Throughout the pandemic, online courses and mixed live-recorded webinars have flourished. These educational platforms are often a combination of systems: a marketing and communications website, an e-commerce system to handle customer information and payment, and a conference platform to manage authorization, video streaming, and conference-specific features. What's the interface between these systems?  In many cases, a human administrator handles loading registrants to the conference system. At the outset, this seems like a satisfactory solution. At least until a late — but often highly motivated — customer signs up.  Let's take a look at the problem.

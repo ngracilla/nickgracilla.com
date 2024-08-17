@@ -1,6 +1,6 @@
-+++
-title = "Projects"
-+++
+---
+title: Projects
+---
 
 I work on various side projects that interest me.
 

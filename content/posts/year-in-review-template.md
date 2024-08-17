@@ -1,13 +1,14 @@
-+++
-title = "Year in Review Template"
-description = "Growth happens through reflection and change: here's my year-end template to guide my annual retrospective."
-date = "2023-12-16T16:50:59.987Z"
-cover = "img/IMG_5045.jpeg"
-draft = false
-tags = [ ]
-categories = [ ]
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: []
+cover: img/IMG_5045.jpeg
+date: "2023-12-16T16:50:59.987Z"
+description: 'Growth happens through reflection and change: here''s my year-end template
+  to guide my annual retrospective.'
+draft: false
+tags: []
+title: Year in Review Template
+---
 
 This is a personal annual retrospective. It is designed as an exercise, which you might work through over several days or weeks at the end of the year. By doing this work, you'll gain insights that can guide your year to come. Be open, mindful, and gentle — but also honest and rigorous.
 

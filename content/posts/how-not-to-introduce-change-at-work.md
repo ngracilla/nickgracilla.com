@@ -1,13 +1,13 @@
-+++
-title = "How not to introduce change at work"
-description = "Change is hard. Don't be Carmy."
-date = "2023-05-19T20:48:12.659Z"
-cover = "/img/IMG_5510.JPG"
-draft = false
-tags = [ ]
-categories = [ ]
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: []
+cover: /img/IMG_5510.JPG
+date: "2023-05-19T20:48:12.659Z"
+description: Change is hard. Don't be Carmy.
+draft: false
+tags: []
+title: How not to introduce change at work
+---
 
 ***Carmy**: Old school brigade. You run it.*
 

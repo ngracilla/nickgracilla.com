@@ -1,12 +1,14 @@
-+++
-author = "Nick Gracilla"
-cover = "/uploads/9862761.jpg"
-date = 2020-06-24T05:00:00.000Z
-description = "A rollercoaster recounting of the impact of what is now called the Columbian Exchange: globalization V1.0"
-draft = false
-title = "1493: Uncovering the New World Columbus Created"
-tags = [ "Book reviews" ]
-+++
+---
+author: Nick Gracilla
+cover: /uploads/9862761.jpg
+date: "2020-06-24T05:00:00Z"
+description: 'A rollercoaster recounting of the impact of what is now called the Columbian
+  Exchange: globalization V1.0'
+draft: false
+tags:
+- Book reviews
+title: '1493: Uncovering the New World Columbus Created'
+---
 _1493: Uncovering the New World Columbus Created_, by Charles C. Mann
 
 Few could disagree that the speed and breadth of the coronavirus pandemic in 2020 is enabled by global economies and international travel. With economies suffering—and our own wallets—it’s easy to imagine the problems we face are new: globalization has gone too far and runs amuck, the pandemic as an expression of mother nature “fighting back” and “restoring balance.” Many find the situation so unbelievable, they turn to conspiracy theories for comfort and clarity, and a sense of belonging.

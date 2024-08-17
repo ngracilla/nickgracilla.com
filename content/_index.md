@@ -1,3 +1,3 @@
 ---
-title: "Nick's site"
+title: Nick's site
 ---

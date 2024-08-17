@@ -1,13 +1,14 @@
-+++
-title = "How my Google Maps collapsed"
-description = "Google Maps is really an ad network. It should be a temporary stopping point for personal mapping information. It can change or go away at any time."
-date = "2023-08-17T13:11:14.860Z"
-cover = "/img/googlemaps.png"
-draft = false
-tags = [ ]
-categories = [ ]
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: []
+cover: /img/googlemaps.png
+date: "2023-08-17T13:11:14.860Z"
+description: Google Maps is really an ad network. It should be a temporary stopping
+  point for personal mapping information. It can change or go away at any time.
+draft: false
+tags: []
+title: How my Google Maps collapsed
+---
 Google Maps is terrific. 
 
 It provides unrivaled directions over public transit, driving, biking, or walking. It offers route alternatives, given traffic gleaned by other Google Maps users. Its Places information offers overviews, links, and open hours, which has saved me many frustrating hours ("This location may be closed by the time you arrive... are you sure?"). And I value its reviews and photos over any other online reviews — they seem more authentic and believable. And Google Street View!? Whether it's looking at the roof of my house, checking out the AirBnB's pool, or the neighborhood of a hotel I'm considering staying at, it's gold. 

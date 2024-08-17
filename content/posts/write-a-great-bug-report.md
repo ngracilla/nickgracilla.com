@@ -1,11 +1,12 @@
-+++
-title = "Write a great bug report"
-description = "A great bug report can be as short as a tweet."
-date = 2022-06-20T15:01:54-05:00
-author = "Nick Gracilla"
-tags = ["Product management"]
-draft =  false
-+++
+---
+author: Nick Gracilla
+date: "2022-06-20T15:01:54-05:00"
+description: A great bug report can be as short as a tweet.
+draft: false
+tags:
+- Product management
+title: Write a great bug report
+---
 
 > A great bug report can be as short as a tweet. When written well, it can be quickly addressed—and will earn you the love of your dev team.
 

@@ -1,13 +1,13 @@
-+++
-title = "front matter and hugo"
-description = ""
-date = "2023-01-29T22:47:28.981Z"
-cover = ""
-draft = true
-tags = ""
-categories = ""
-author = ""
-+++
+---
+author: ""
+categories: ""
+cover: ""
+date: "2023-01-29T22:47:28.981Z"
+description: ""
+draft: true
+tags: ""
+title: front matter and hugo
+---
 
 ### Preview content in VS Code
 set `"previewPath":

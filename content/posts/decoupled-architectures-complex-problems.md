@@ -1,22 +1,25 @@
-+++
-advanced_seo = true
-aliases = []
-author = "Nicholas Gracilla"
-canonical = ""
-date = 2021-10-11T19:46:19Z
-description = "If you hang around technology folks long enough, you'll eventually hear about headless, which makes me think of chickens. In fact, it's an architecture design pattern that helps businesses handle new problems."
-featured_image = "/v1635433362/DSC_0144.jpg"
-highlight = false
-image_caption = ""
-noindex = false
-overline = "Strategy"
-seo_title = ""
-slug = ""
-tags = ["Static sites", "Product management"]
-title = "How decoupled architectures help manage complex business problems"
-url_features = false
-
-+++
+---
+advanced_seo: true
+aliases: []
+author: Nicholas Gracilla
+canonical: ""
+date: "2021-10-11T19:46:19Z"
+description: If you hang around technology folks long enough, you'll eventually hear
+  about headless, which makes me think of chickens. In fact, it's an architecture
+  design pattern that helps businesses handle new problems.
+featured_image: /v1635433362/DSC_0144.jpg
+highlight: false
+image_caption: ""
+noindex: false
+overline: Strategy
+seo_title: ""
+slug: ""
+tags:
+- Static sites
+- Product management
+title: How decoupled architectures help manage complex business problems
+url_features: false
+---
 A hallmark of modern websites and web applications is a _decoupled architecture,_ sometimes called “headless.” Let's see what that means and unpack the value it brings. 
 
 I often hear this from businesses struggling with their technology systems: "I hate my content management system. What should I use?" They then fall into a research hole, comparing HubSpot to Drupal or whatever. I'll hear things like "our editors are comfortable with WordPress" or "we think this CMS offers the best templates."  

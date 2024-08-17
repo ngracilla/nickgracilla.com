@@ -1,19 +1,20 @@
-+++
-advanced_seo = true
-aliases = []
-author = "Nicholas Gracilla"
-date = 2021-10-09T19:46:19Z
-description = "More than 200 million customer records were stolen in the largest data breach in history. What's worse, the hack could have been avoided."
-highlight = false
-image_caption = ""
-noindex = false
-seo_title = ""
-slug = ""
-tags = ["Security"]
-title = "Equifax paid a $425M settlement for an avoidable hack"
-url_features = false
-
-+++
+---
+advanced_seo: true
+aliases: []
+author: Nicholas Gracilla
+date: "2021-10-09T19:46:19Z"
+description: More than 200 million customer records were stolen in the largest data
+  breach in history. What's worse, the hack could have been avoided.
+highlight: false
+image_caption: ""
+noindex: false
+seo_title: ""
+slug: ""
+tags:
+- Security
+title: Equifax paid a $425M settlement for an avoidable hack
+url_features: false
+---
 In the fall of 2017, Equifax announced they were hacked. It was the most extensive data breach in history. More than 200 million customer records were stolen.  
 
 Equifax agreed to a settlement of $425 million to help people affected by the theft. The breach was entirely preventable if they had been using an essential security practice called dependency scanning.

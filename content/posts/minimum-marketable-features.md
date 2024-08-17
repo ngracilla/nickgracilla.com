@@ -1,13 +1,13 @@
-+++
-title = "Launch in two weeks: thoughts on agile Minimum Marketable Features"
-description = "Deliver value by breaking it down."
-date = "2022-08-19T19:52:29.914Z"
-cover = "/img/carmo convent.JPG"
-draft = false
-tags = [ ]
-categories = [ ]
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: []
+cover: /img/carmo convent.JPG
+date: "2022-08-19T19:52:29.914Z"
+description: Deliver value by breaking it down.
+draft: false
+tags: []
+title: 'Launch in two weeks: thoughts on agile Minimum Marketable Features'
+---
 
 >A Minimum Marketable Feature is a small, self-contained feature that can be developed quickly, and delivers significant value to the user.
 

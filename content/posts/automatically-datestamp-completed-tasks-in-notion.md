@@ -1,11 +1,13 @@
-+++
-title = "Notion: two ways to automatically add a date stamp to tasks marked as done"
-description = "Using formulas and an override, you can easily record the date a task was completed."
-date = 2022-05-31T11:02:08-05:00
-author = "Nick Gracilla"
-tags = ["PKM"]
-draft =  false
-+++
+---
+author: Nick Gracilla
+date: "2022-05-31T11:02:08-05:00"
+description: Using formulas and an override, you can easily record the date a task
+  was completed.
+draft: false
+tags:
+- PKM
+title: 'Notion: two ways to automatically add a date stamp to tasks marked as done'
+---
 Notion, the wildly flexible no-code platform for writing notes and building workflow tools, is often configured as a to-do list. But there's no obvious way to check off a task as "done" and save the date it was done.
 
 Why bother to save the date when you complete a task? You'll need to know `Date Completed` to build progress reports or retrospectives. Out of the box, Notion can't do this. But, there's a workaround. Here are two approaches.

@@ -1,13 +1,14 @@
-+++
-title = "My Father's House"
-description = "The story of the Catholic resistance to Nazism."
-date = "2023-03-29T22:50:59.806Z"
-cover = ""
-draft = false
-tags = ["Book reviews"]
-categories = ""
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: ""
+cover: ""
+date: "2023-03-29T22:50:59.806Z"
+description: The story of the Catholic resistance to Nazism.
+draft: false
+tags:
+- Book reviews
+title: My Father's House
+---
 
 *My Father's House*, by Joseph O'Connor. Europa Editions, New York, 2023.
 

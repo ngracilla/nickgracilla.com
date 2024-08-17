@@ -1,13 +1,13 @@
-+++
-title = "Build a Lexicon of Acronyms, Abbreviations and Terms in Microsoft OneNote"
-description = "OneNote isn't my favorite tool, but it's enough to build a powerful glossary."
-date = "2023-09-22T13:23:11.909Z"
-cover = "/img/Liceo artistico statale paolo toschi.JPG"
-draft = false
-tags = [ ]
-categories = [ ]
-author = "Nick Gracilla"
-+++
+---
+author: Nick Gracilla
+categories: []
+cover: /img/Liceo artistico statale paolo toschi.JPG
+date: "2023-09-22T13:23:11.909Z"
+description: OneNote isn't my favorite tool, but it's enough to build a powerful glossary.
+draft: false
+tags: []
+title: Build a Lexicon of Acronyms, Abbreviations and Terms in Microsoft OneNote
+---
 Whether you're onboarding to a new job, learning a new skill, or studying a technical field like a programming language or anatomy, you've seen them. *Acronyms*. Tenured folks will rattle them off without batting an eye, rapidly flitting from project to process, team to software, division to tools.
 
 It can be intimidating for the newcomer. But abbreviations function as a shorthand. They reduce redundancy, serve as mnemonic units, and, once mastered, convey a lot in just a few words. So take heart! It's easy to master a new domain's abbreviations and technical terms. You need only develop a consistent habit and have a useful note-taking tool. Let's take a look.

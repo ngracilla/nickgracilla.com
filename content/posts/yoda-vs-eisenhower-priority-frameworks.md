@@ -1,11 +1,13 @@
-+++
-title = "Yoda vs Eisenhower: frameworks to set priority on your overloaded task list"
-description = "Even Yoda had a to-do list."
-date = 2022-06-07T09:07:47-05:00
-author = "Nick Gracilla"
-tags = ["PKM", "Product management"]
-draft =  false
-+++
+---
+author: Nick Gracilla
+date: "2022-06-07T09:07:47-05:00"
+description: Even Yoda had a to-do list.
+draft: false
+tags:
+- PKM
+- Product management
+title: 'Yoda vs Eisenhower: frameworks to set priority on your overloaded task list'
+---
 If you're feeling overwhelmed and underwater with too many tasks on your to-do list, try a priority framework to surface what you should do next. These frameworks weigh value differently, and help clarify what *and* why.
 
 ### Yoda's to-do list: "Do or do not, there is no try."

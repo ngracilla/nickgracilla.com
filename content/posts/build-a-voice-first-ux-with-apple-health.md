@@ -1,25 +1,26 @@
-+++
-advanced_seo = true
-aliases = []
-author = "Nicholas Gracilla"
-canonical = ""
-caption = ""
-date = 2021-03-09T15:14:38Z
-description = "When designing a voice-first experience, developers must create guard rails around all the many unexpected edge cases."
-feature_image = "/v1615304317/temp-cover.jpg"
-featured_image = "/v1615304317/temp-cover.jpg"
-highlight = true
-image = "/v1615304317/temp-cover.jpg"
-image_caption = ""
-noindex = false
-overline = "Voice Design"
-seo_title = ""
-slug = ""
-tags = ["User experience"]
-title = "Build a voice-first UX with Shortcuts and Apple Health"
-url_features = false
-
-+++
+---
+advanced_seo: true
+aliases: []
+author: Nicholas Gracilla
+canonical: ""
+caption: ""
+date: "2021-03-09T15:14:38Z"
+description: When designing a voice-first experience, developers must create guard
+  rails around all the many unexpected edge cases.
+feature_image: /v1615304317/temp-cover.jpg
+featured_image: /v1615304317/temp-cover.jpg
+highlight: true
+image: /v1615304317/temp-cover.jpg
+image_caption: ""
+noindex: false
+overline: Voice Design
+seo_title: ""
+slug: ""
+tags:
+- User experience
+title: Build a voice-first UX with Shortcuts and Apple Health
+url_features: false
+---
 (Not interested in voice-first software development?  Skip the development story and [download the Temperature Shortcut app right away](#get-the-shortcut).)
 
 It's winter 2021 — the depths of flu season and the beginnings of the global pandemic recovery. Battling a cold, it made sense to me to record my temperature somewhere, so I'd have my temperature history should I need to talk to a doctor. Apple Health comes to mind: a secure, private, centralized data store for health information from the vast app ecosystem of fitness, wellness, and sleep-focused apps. Apple Health includes everything from mindful meditation minutes to workouts, estimated V02, and heart rate recovery to menstrual cycle tracking. Apple's fanatical attention to security and privacy puts users in control — users grant apps fine-grained access on a metric-by-metric basis. Moreover, the Health app's reporting and graphing are top-notch: it's easy to see data trends over time.

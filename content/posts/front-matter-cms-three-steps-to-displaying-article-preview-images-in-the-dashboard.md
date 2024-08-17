@@ -1,13 +1,13 @@
-+++
-title = "Front Matter CMS: debugging preview images in the dashboard"
-description = "Three steps to debug Front Matter CMS dashboard article dashboard images."
-date = "2023-01-31T04:25:36.856Z"
-draft = false
-tags = ""
-categories = ""
-author = ""
-slug = "front-matter-cms-debugging-preview-images-dashboard"
-+++
+---
+author: ""
+categories: ""
+date: "2023-01-31T04:25:36.856Z"
+description: Three steps to debug Front Matter CMS dashboard article dashboard images.
+draft: false
+slug: front-matter-cms-debugging-preview-images-dashboard
+tags: ""
+title: 'Front Matter CMS: debugging preview images in the dashboard'
+---
 
 
 

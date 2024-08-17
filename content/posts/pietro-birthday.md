@@ -1,14 +1,14 @@
-+++
-title = "Pietro's Birthday Party in Tuscany"
-description = ""
-date = "2024-02-05T19:14:23.454Z"
-cover = "/img/pietro-tuscany.jpeg"
-draft = false
-type = "archive"
-tags = [ ]
-categories = [ ]
-author = ""
-+++
+---
+author: ""
+categories: []
+cover: /img/pietro-tuscany.jpeg
+date: "2024-02-05T19:14:23.454Z"
+description: ""
+draft: false
+tags: []
+title: Pietro's Birthday Party in Tuscany
+type: archive
+---
 *Updated Friday, March 15th. Welcome!*
 
 Our vision: gather close friends and celebrate Pietro's 50th in his home town area of Tuscany. For the Americans, The [Etruscan Coast](https://www.visittuscany.com/en/areas/etruscan-coast-area/) and [Val di Cecina](https://www.visittuscany.com/en/areas/valdelsa-valdicecina/) are relatively unexplored regions, filled with beaches, hikes, woods, and many medieval towns awarded the prestigious [Orange Flag by the Touring Club](https://www.visittuscany.com/en/ideas/tuscanys-orange-flags/).  For the Italians, it's a chance to meet Pietro's American friends. But above all, this is *your vacation.* Here's how we think it might work.

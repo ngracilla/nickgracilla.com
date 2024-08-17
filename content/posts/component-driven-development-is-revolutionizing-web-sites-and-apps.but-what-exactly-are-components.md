@@ -1,22 +1,23 @@
-+++
-advanced_seo = false
-aliases = []
-author = "Nick Gracilla"
-canonical = ""
-date = 2022-03-23T16:06:13Z
-description = "The web is migrating from page-based to component-based development. What are they?"
-draft = false
-featured_image = ""
-highlight = false
-image_caption = ""
-noindex = false
-seo_title = ""
-slug = ""
-tags = ["Product management"]
-title = "Component-driven development is transforming the web"
-url_features = false
-
-+++
+---
+advanced_seo: false
+aliases: []
+author: Nick Gracilla
+canonical: ""
+date: "2022-03-23T16:06:13Z"
+description: The web is migrating from page-based to component-based development.
+  What are they?
+draft: false
+featured_image: ""
+highlight: false
+image_caption: ""
+noindex: false
+seo_title: ""
+slug: ""
+tags:
+- Product management
+title: Component-driven development is transforming the web
+url_features: false
+---
 The web is undergoing a transformation: it was once page-based but is increasingly interactive and component-based. **What, exactly, are components?**
 
 Is an image, or a title a component? No: these are elements on a web page. How about a set of elements, with a complex layout, like a "three-column layout with images," that has responsive behavior for mobile devices? Still no. Call that a content block, or a layout block, perhaps.

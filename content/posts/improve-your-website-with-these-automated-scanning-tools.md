@@ -1,16 +1,18 @@
-+++
-author = "Nicholas Gracilla"
-date = "2019-03-26"
-description = "Everyone—business owners and product managers alike—should use automated site audit tools to validate and improve their websites and web applications."
-draft = false
-highlight = false
-name = "featured_image"
-omit_header_text = true
-featured_image = "ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/gear_2.jpg"
-tags = ["Product management"]
-title = "Improve your website with these automated scanning tools"
-overline = "Quality Control"
-+++
+---
+author: Nicholas Gracilla
+date: "2019-03-26"
+description: Everyone—business owners and product managers alike—should use automated
+  site audit tools to validate and improve their websites and web applications.
+draft: false
+featured_image: ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/gear_2.jpg
+highlight: false
+name: featured_image
+omit_header_text: true
+overline: Quality Control
+tags:
+- Product management
+title: Improve your website with these automated scanning tools
+---
 
 
 Automated scanning tools play a vital role in auditing the quality of a website or web application. At their best, they provide third-party validation on the quality of your site, and are supported by leading expert organizations in the field. At their worst, they are spammy, redundant marketing tools—which sadly seems the norm for search engine optimization audits.
