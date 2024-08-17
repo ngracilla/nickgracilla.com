@@ -74,17 +74,17 @@ menu:
       name: "About"
       pageRef: "/about"
       weight: 2
-    - identifier: hugoDocs
-      name: "Hugo Docs ↗"
-      url: "https://gohugo.io/documentation/"
-      weight: 3
+#    - identifier: hugoDocs
+#      name: "Hugo Docs ↗"
+#      url: "https://gohugo.io/documentation/"
+#      weight: 3
 
 params:
   description: Nick Gracilla's blog, resume, and projects
 
   navbar:
     displayTitle: true
-    displayLogo: true
+    displayLogo: false
     logo:
       path: images/logo.svg
       dark: images/logo-dark.svg
@@ -126,7 +126,7 @@ params:
 
   editURL:
     enable: true
-    base: "https://github.com/imfing/hextra/edit/main/exampleSite/content"
+    base: "https://gitlab.com/nkg-projects/www.nickgracilla.com/-/edit/master/content"
 
   blog:
     list:
