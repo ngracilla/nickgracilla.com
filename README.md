@@ -16,6 +16,8 @@
 
 Deploy to netlify using branch deploy
 
+Try configure branch deploys
+
 Merge HP with blog: you can redirect, using Netlify?
 
 Handle images on blog pages
