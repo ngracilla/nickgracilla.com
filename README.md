@@ -11,3 +11,7 @@
 - theme: github.com/panr/hugo-theme-hello-friend
 - page title defaults at /_index.md
 - config.toml for sitewide title and subtitle, added after page title
+
+## Hextra migration
+
+    <script src="https://beamanalytics.b-cdn.net/beam.min.js" data-token="31e31c5e-16a3-4ca6-a57d-9b04b54abd16" async></script>
