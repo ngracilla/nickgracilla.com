@@ -5,7 +5,9 @@ title = "About"
 
 I'm Nick. I work as a management and technology consultant. I'm a passionate baker and cook, athlete, traveler, and writer.
 
-{{< image src="/img/nick-headshot.jpg" style="float:right; margin:20px; border-radius:8px;" >}}
+{{ <cards> }}
+{{ <card image="/img/nick-headshot.jpg" > }}
+{{ </cards> }}
 
 This is my blog.
 
