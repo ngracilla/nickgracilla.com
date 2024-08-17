@@ -13,9 +13,12 @@
 - config.toml for sitewide title and subtitle, added after page title
 
 ## Hextra migration
-Merge HP with blog
+Merge HP with blog: you can redirect, using Netlify?
 
 
+Consider icon logo (see shortcodes/Icon documentation)
+
+Write a colophon
 
 Implement a hidden page feature
 

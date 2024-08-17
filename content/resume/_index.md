@@ -1,6 +1,8 @@
-+++
-title = "Resume"
-+++
+---
+title: Resume
+date: 2024-08-17T15:17:13-05:00
+toc: false
+---
 
 ## Nicholas Gracilla
 Chicago, IL 60640 USA
@@ -12,7 +14,9 @@ As a humanities-trained critical thinker with a software engineering background,
 
 ## Experience
 
-### 09/2022-present: Consultant, [SEI](https://www.sei.com)
+### Senior Consultant, [SEI](https://www.sei.com)
+
+*09/2022-present*
 
 SEI is a business and technology consulting firm. We're a collaborative team of seasoned problem solvers, approaching every project as leaders in our fields and partners in execution. We support critical client needs in the areas of Data & Analytics, Technology Enablement, Information Security, Strategy & Operations, and Concept to Delivery.
 
@@ -26,7 +30,9 @@ I managed the implementation of a security initiative for endpoint privilege man
 
 ---
 
-#### 01/2000–03/2022: Founder and Principal, Neoteric Design
+#### Founder and Principal, Neoteric Design
+
+*01/2000–03/2022*
 
 _Owner and principal consultant of user-centered development firm with deep expertise in web applications, portals, content management systems and research_
 
@@ -38,7 +44,9 @@ _Owner and principal consultant of user-centered development firm with deep expe
 
 ---
 
-#### 01/2021–12/2021: Technology Consultant, Ntiva
+#### Technology Consultant, Ntiva
+
+*01/2021–12/2021*
 
 -   Led assessment and strategy for business and manufacturing firms that established consensus-building product roadmaps
 -   Assessed application UX and information systems across marketing, sales and engineering, which led to innovative architectures and customer growth
