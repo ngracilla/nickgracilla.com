@@ -14,7 +14,7 @@ linkTitle:
 
 ## Hextra migration: next steps
 
-- Recover header images on blog detail pages
+- consider implementing authors
 - move netlify configurations to toml file
 - run scanner to check for broken images
 - Write out the colophon
@@ -24,3 +24,4 @@ linkTitle:
 - check content for broken images, links
 
 - ✅ Sort mobile navigation sensibly, using weight
+- ✅ Recover header images on blog detail pages
