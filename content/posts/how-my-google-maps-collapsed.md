@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: []
 cover: /img/googlemaps.png
 date: "2023-08-17T13:11:14.860Z"

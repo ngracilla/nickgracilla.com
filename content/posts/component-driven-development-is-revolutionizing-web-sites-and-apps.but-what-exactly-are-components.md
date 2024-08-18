@@ -1,7 +1,9 @@
 ---
 advanced_seo: false
 aliases: []
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: ""
 date: "2022-03-23T16:06:13Z"
 description: The web is migrating from page-based to component-based development.

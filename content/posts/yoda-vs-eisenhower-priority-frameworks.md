@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2022-06-07T09:07:47-05:00"
 description: Even Yoda had a to-do list.
 draft: false

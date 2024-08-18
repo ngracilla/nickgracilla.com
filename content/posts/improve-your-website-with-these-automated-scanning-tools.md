@@ -1,5 +1,7 @@
 ---
-author: Nicholas Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2019-03-26"
 description: Everyone—business owners and product managers alike—should use automated
   site audit tools to validate and improve their websites and web applications.

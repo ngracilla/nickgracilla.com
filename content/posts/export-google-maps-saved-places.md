@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: []
 cover: /img/takeout-google-maps-saved-places.png
 date: "2023-08-20T15:32:10.345Z"

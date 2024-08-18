@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: []
 cover: /img/Liceo artistico statale paolo toschi.JPG
 date: "2023-09-22T13:23:11.909Z"

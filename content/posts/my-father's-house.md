@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: ""
 cover: ""
 date: "2023-03-29T22:50:59.806Z"

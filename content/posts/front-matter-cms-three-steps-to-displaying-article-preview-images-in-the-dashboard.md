@@ -1,5 +1,7 @@
 ---
-author: ""
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: ""
 date: "2023-01-31T04:25:36.856Z"
 description: Three steps to debug Front Matter CMS dashboard article dashboard images.

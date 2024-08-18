@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: []
 cover: /img/Lake%20Superior%20Railroad%20Museum.jpg
 date: "2023-12-01T14:08:25.572Z"

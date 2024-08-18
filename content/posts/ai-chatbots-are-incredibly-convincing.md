@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 categories: ""
 cover: /img/train-gears-gracilla-2023.JPG
 date: "2023-04-07T20:50:56.037Z"

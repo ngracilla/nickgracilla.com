@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2022-05-24T09:23:49-05:00"
 description: Four ideas, learned through experience, on how to build better voice-first
   apps.

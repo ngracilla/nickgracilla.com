@@ -1,7 +1,9 @@
 ---
 advanced_seo: false
 aliases: []
-author: Nicholas Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: ""
 date: "2022-02-08T04:41:07Z"
 description: The application architecture of legacy CMSes creates challenges.

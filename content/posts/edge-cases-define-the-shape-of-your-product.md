@@ -1,7 +1,9 @@
 ---
 advanced_seo: true
 aliases: []
-author: Nicholas Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: ""
 date: "2021-03-30T14:01:24Z"
 description: Edge cases embody what a software system can and cannot do—and what it

@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2022-05-31T11:02:08-05:00"
 description: Using formulas and an override, you can easily record the date a task
   was completed.

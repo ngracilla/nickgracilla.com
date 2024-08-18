@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2022-07-19T14:04:13Z"
 description: Martin's book is both a code of conduct for professional developers and
   a history of computing technology.

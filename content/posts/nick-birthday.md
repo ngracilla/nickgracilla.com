@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 cover: /img/beachfront.jpg
 date: "2020-01-03T00:00:00Z"
 description: Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday

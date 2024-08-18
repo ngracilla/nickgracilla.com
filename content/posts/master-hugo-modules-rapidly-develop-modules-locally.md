@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-rapidly-develop-modules-locally/
 date: "2020-06-09T05:00:00Z"
 description: With a simple configuration change, it's easy to develop modules locally,

@@ -14,7 +14,7 @@ linkTitle:
 
 ## Hextra migration: next steps
 
-- consider implementing authors
+- consider building a proper home page
 - clean up old meta data
 - move netlify configurations to toml file
 - run scanner to check for broken images
@@ -24,6 +24,7 @@ linkTitle:
 - Improve mobile navigation, do not include all files
 - check content for broken images, links
 
+- ✅ Implement authors on blog pages, remove hover link on non-link
 - ✅ Improve your Observatory security scores:
 - ✅ Sort mobile navigation sensibly, using weight
 - ✅ Recover header images on blog detail pages

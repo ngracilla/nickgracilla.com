@@ -1,9 +1,14 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2024-08-16"
 description: My preference going forward shall be "to visit."
 draft: false
 title: Let's all agree to stop saying we "did" a place
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 ---
 
 Sitting in a café this week, I overheard:

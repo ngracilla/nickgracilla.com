@@ -1,7 +1,9 @@
 ---
 advanced_seo: true
 aliases: []
-author: Nicholas Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: ""
 date: "2021-10-10T19:46:19Z"
 description: 'What if there were a magic wand that could increase double your site

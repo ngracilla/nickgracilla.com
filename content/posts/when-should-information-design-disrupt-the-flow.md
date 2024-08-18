@@ -1,7 +1,9 @@
 ---
 advanced_seo: true
 aliases: []
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: ""
 date: "2021-04-02T19:46:19Z"
 description: Normally, we should always present information in easily consumable ways.

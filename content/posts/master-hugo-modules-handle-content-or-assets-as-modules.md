@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-handle-content-or-assets-as-modules/
 date: "2020-05-13T05:00:00Z"
 description: Develop master libraries of reusable, read-only resources shared across

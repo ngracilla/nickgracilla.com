@@ -1,7 +1,9 @@
 ---
 advanced_seo: true
 aliases: []
-author: Nicholas Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2021-10-09T19:46:19Z"
 description: More than 200 million customer records were stolen in the largest data
   breach in history. What's worse, the hack could have been avoided.

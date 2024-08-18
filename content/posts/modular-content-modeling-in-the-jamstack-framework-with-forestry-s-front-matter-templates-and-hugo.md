@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2020-01-20T06:00:00Z"
 description: Front Matter Templates make it straightforward to develop modular content
   models that govern both content structure and content behaviors. FMT sub-components

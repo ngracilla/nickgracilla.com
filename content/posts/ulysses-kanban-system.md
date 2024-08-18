@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 cover: /img/ulysses-kanban-status.png
 date: "2020-05-22T00:00:00Z"
 description: I've used — and maybe misused — Ulysses as my primary writing app for

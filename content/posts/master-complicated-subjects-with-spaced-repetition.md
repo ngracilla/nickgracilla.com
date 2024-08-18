@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2022-06-15T14:48:45-05:00"
 description: Master concepts, vocabulary, syntax and more, easily, given time.
 draft: false

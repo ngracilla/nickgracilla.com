@@ -1,6 +1,8 @@
 ---
 aliases: /articles/2019/3/host-a-human-centered-project-kickoff-for-project-health-and-happiness
-author: Nicholas Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 date: "2019-03-05T00:00:00Z"
 description: The primary goal of the project kickoff is to establish a tone of trust
   for the working team—as well as get out of the way all the initial logistics of

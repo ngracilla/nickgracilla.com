@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 cover: /img/notion-er-diagram.png
 date: "2022-06-10T17:36:28Z"
 description: Clarify complex Notion apps with diagrams featuring 'just enough' ER

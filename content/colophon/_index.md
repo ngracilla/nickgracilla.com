@@ -5,3 +5,7 @@ draft: false
 weight: 10
 ---
 Eventually, this is going to tell the story of the construction of this site.
+
+- Hugo
+- Hextra
+- Front Matter / https://frontmatter.codes/docs

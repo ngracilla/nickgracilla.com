@@ -1,5 +1,7 @@
 ---
-author: Nick Gracilla
+authors:
+  - name: Nick Gracilla
+    image: https://github.com/ngracilla.png
 cover: /uploads/ipa-chart.png
 date: "2020-06-14T05:00:00Z"
 description: ""
