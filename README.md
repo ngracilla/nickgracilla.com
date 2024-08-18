@@ -14,10 +14,9 @@
 
 ## Hextra migration
 
-Handle images on blog pages
+- Handle images on blog pages
 
-Write a colophon
-
-Consider icon logo (see shortcodes/Icon documentation)
-
-Improve hidden pages for XML files
+- Write out the colophon
+- Consider icon logo (see shortcodes/Icon documentation)
+- Improve hidden pages for XML files
+- Improve mobile navigation, do not include all files

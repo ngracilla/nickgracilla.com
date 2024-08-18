@@ -106,7 +106,7 @@ params:
   footer:
     enable: true
     displayCopyright: true
-    displayPoweredBy: true
+    displayPoweredBy: false
     width: normal
 
   displayUpdatedDate: true
@@ -133,7 +133,7 @@ params:
       tokenize: forward
 
   editURL:
-    enable: true
+    enable: false
     base: "https://gitlab.com/nkg-projects/www.nickgracilla.com/-/edit/master/content"
 
   blog:
