@@ -14,6 +14,7 @@ excludeSearch: true // built in
 ## Hextra migration: next steps
 
 - Recover header images on blog detail pages
+- move netlify configurations to toml file
 - run scanner to check for broken images
 - Write out the colophon
 - Consider icon logo (see shortcodes/Icon documentation)
