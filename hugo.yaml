@@ -56,10 +56,6 @@ menu:
       name: Projects
       pageRef: /projects
       weight: 3
-    - identifier: resume
-      name: Resume
-      pageRef: /resume
-      weight: 4
     - name: Search
       weight: 5
       params:
@@ -96,7 +92,7 @@ params:
 
   page:
     # full (100%), wide (90rem), normal (1280px)
-    width: normal
+    width: wide
 
   theme:
     # light | dark | system

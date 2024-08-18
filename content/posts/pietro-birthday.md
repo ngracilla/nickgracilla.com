@@ -7,6 +7,7 @@ categories: []
 cover: /img/pietro-tuscany.jpeg
 draft: false
 unlisted: true
+excludeSearch: true
 ---
 *Updated Friday, March 15th. Welcome!*
 

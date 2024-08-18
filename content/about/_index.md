@@ -5,7 +5,7 @@ title: About
 ---
 ## Hello there.
 
-I'm Nick. I work as a management and technology consultant. I'm a passionate baker and cook, athlete, traveler, and writer.
+I'm Nick. I work as a management and technology consultant (here's my [resume](/resume)). I'm a passionate baker and cook, athlete, traveler, and writer.
 
 {{< cards >}}
   {{< card image="/img/nick-headshot.jpg" title="The author, hiking" >}}
