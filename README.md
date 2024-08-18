@@ -20,4 +20,4 @@ Write a colophon
 
 Consider icon logo (see shortcodes/Icon documentation)
 
-Implement a hidden page feature
+Improve hidden pages for XML files

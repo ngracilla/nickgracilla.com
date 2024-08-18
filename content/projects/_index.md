@@ -1,34 +1,34 @@
 ---
 title: Projects
+date: 2024-08-17T21:19:04-05:00
+draft: false
 ---
 
 I work on various side projects that interest me.
 
 ## Active
 
-### Italian
-
-Oh, Italian. My American tongue struggles with its vowel-filled words and subtle double constants; my aging brain with simple memory.
-
-### Fitness
-
-I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore.
-
 ### Data Analytics
 
 A personal study on data engineering, data analytics, and data visualization.
-
-### ConsultantCRM
-
-I use Obsidian.md for my knowledge management system, and have built a light-weight CRM to help me grow and maintain my professional relationships and business opportunities.
 
 ### Personal GIS
 
 A migration of my extensive Google Maps favorite locations, saved lists, trip research, and more to my own open knowledge management system.
 
-***
+### Fitness
+
+I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore.
+
+### Italian
+
+Oh, Italian. My American tongue struggles with its vowel-filled words and subtle double constants; my aging brain with simple memory.
 
 ## Paused
+
+### ConsultantCRM
+
+I use Obsidian.md for my knowledge management system, and have built a light-weight CRM to help me grow and maintain my professional relationships and business opportunities.
 
 ### 100DaysOfSwiftUI
 
@@ -41,8 +41,6 @@ I have started to noodle with the Ukelele, but struggle with note taking. All my
 ### Recipe ideas for stale sourdough
 
 I bake, rather a lot, of sourdough bread. I get all kinds of bits, ends, and parts of loaves no longer viable for sandwiches, but still a valuable ingredient for something else.
-
-***
 
 ## Completed
 
