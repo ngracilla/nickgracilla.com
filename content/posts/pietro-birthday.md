@@ -1,13 +1,12 @@
 ---
-author: ""
+title: Pietro's Birthday Party in Tuscany
+description: ""
+date: "2024-02-05T19:14:23.454Z"
+tags: []
 categories: []
 cover: /img/pietro-tuscany.jpeg
-date: "2024-02-05T19:14:23.454Z"
-description: ""
 draft: false
-tags: []
-title: Pietro's Birthday Party in Tuscany
-type: archive
+unlisted: true
 ---
 *Updated Friday, March 15th. Welcome!*
 
