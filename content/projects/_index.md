@@ -13,10 +13,6 @@ I work on various side projects that interest me.
 
 A personal study on data engineering, data analytics, and data visualization.
 
-### Personal GIS
-
-A migration of my extensive Google Maps favorite locations, saved lists, trip research, and more to my own open knowledge management system.
-
 ### Fitness
 
 I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore.
@@ -24,6 +20,14 @@ I'm older than I was -- thankfully! -- and maintaining an athletic, healthy life
 ### Italian
 
 Oh, Italian. My American tongue struggles with its vowel-filled words and subtle double constants; my aging brain with simple memory.
+
+### Home Automation
+
+As a friend of mine once noted, "you always did want to talk to your house." It's true! I've been gradually building a robust, cross-platform, user-centric home automation framework. [Read more.](/posts/home-automation-part-1-requirements/).
+
+### Personal GIS
+
+A migration of my extensive Google Maps favorite locations, saved lists, trip research, and more to my own open knowledge management system.
 
 ## Paused
 
@@ -35,7 +39,7 @@ I use Obsidian.md for my knowledge management system, and have built a light-wei
 
 Paul Hudson's excellent introduction to Swift and SwiftUI programming.
 
-### MarkDown for Music
+### Markdown for Music
 
 I have started to noodle with the Ukelele, but struggle with note taking. All my other notes are in markdown; why shouldn't my Ukelele notes, too? I'd love chord patterns and lyric-chord guides.
 
