@@ -15,6 +15,8 @@ linkTitle:
 ## Hextra migration: next steps
 
 - consider building a "connect" block at the end of each blog post
+- consider integrating with canny for feedback
+- consider building a proper tagging system
 - consider building a proper home page
 - clean up old meta data
 - move netlify configurations to toml file

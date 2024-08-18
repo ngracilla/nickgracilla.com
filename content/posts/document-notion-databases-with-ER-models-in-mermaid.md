@@ -31,4 +31,4 @@ The complete documentation looks like this:
 
 {{< gist nicfits d1680b21e49b820c5b2507504006e5b0 >}}
 
-[Download a copy of this Notion template](https://www.notion.so/Demo-Customers-Orders-Products-286be0e19c9a41d892b5638779130c97?pvs=4) and click on the Colophon to see the documentation diagrams. Let me know if you find this helpful!
+[Download a copy of this Notion template](https://ionized-growth-5f5.notion.site/Demo-Customers-Orders-Products-286be0e19c9a41d892b5638779130c97?pvs=73) and click on the Colophon to see the documentation diagrams. Let me know if you find this helpful!
