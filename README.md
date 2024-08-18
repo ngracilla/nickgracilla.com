@@ -6,17 +6,17 @@
 - DNS: Netlify DNS
 - domain name registrar: name.com
 
-## Hugo app
+## Hextra features
 
-- theme: github.com/panr/hugo-theme-hello-friend
-- page title defaults at /_index.md
-- config.toml for sitewide title and subtitle, added after page title
+unlisted: true // I built this
+excludeSearch: true // built in
 
-## Hextra migration
+## Hextra migration: next steps
 
-- Handle images on blog pages
-
+- Recover header images on blog detail pages
+- run scanner to check for broken images
 - Write out the colophon
 - Consider icon logo (see shortcodes/Icon documentation)
 - Improve hidden pages for XML files
 - Improve mobile navigation, do not include all files
+- check content for broken images, links
