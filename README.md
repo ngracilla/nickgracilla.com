@@ -15,6 +15,7 @@ linkTitle:
 ## Hextra migration: next steps
 
 - consider implementing authors
+- clean up old meta data
 - move netlify configurations to toml file
 - run scanner to check for broken images
 - Write out the colophon
