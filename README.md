@@ -24,5 +24,6 @@ linkTitle:
 - Improve mobile navigation, do not include all files
 - check content for broken images, links
 
+- ✅ Improve your Observatory security scores:
 - ✅ Sort mobile navigation sensibly, using weight
 - ✅ Recover header images on blog detail pages
