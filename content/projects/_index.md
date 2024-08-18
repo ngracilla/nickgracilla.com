@@ -2,6 +2,7 @@
 title: Projects
 date: 2024-08-17T21:19:04-05:00
 draft: false
+weight: 3
 ---
 
 I work on various side projects that interest me.

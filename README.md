@@ -10,6 +10,7 @@
 
 unlisted: true // I built this
 excludeSearch: true // built in
+linkTitle:
 
 ## Hextra migration: next steps
 
@@ -21,3 +22,5 @@ excludeSearch: true // built in
 - Improve hidden pages for XML files
 - Improve mobile navigation, do not include all files
 - check content for broken images, links
+
+- ✅ Sort mobile navigation sensibly, using weight

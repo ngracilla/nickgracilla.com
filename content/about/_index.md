@@ -1,7 +1,8 @@
 ---
+title: About
 date: "2024-08-17T14:07:50-05:00"
 draft: false
-title: About
+weight: 1
 ---
 ## Hello there.
 

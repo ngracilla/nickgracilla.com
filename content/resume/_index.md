@@ -2,6 +2,7 @@
 date: "2024-08-17T15:17:13-05:00"
 title: Resume
 toc: false
+weight: 4
 ---
 
 ## Nicholas Gracilla
