@@ -9,27 +9,41 @@ I work on various side projects that interest me.
 
 ## Active
 
-### Data Analytics
-
-A personal study on data engineering, data analytics, and data visualization.
-
 ### Fitness
 
-I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore.
+I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore. In this project: faster 5ks, running 85 miles in Movember; weight training, mobility training, flexibility.
+
+### Writing mastery
+
+I struggle with consistently writing and publishing. In 2025, I plan to overcome the publishing bit, reducing the scope but increasing the frequency of publishing, both here and in LinkedIn.
+
+### Data Analytics and visualization
+
+An study on data engineering, data analytics, and data visualization. In this project: Datacamp daily training; PowerBI tooling, dashboarding.
+
+### Project Management
+
+I make my living through technical project management and agile coaching. In 2025, I will hone my craft and earn the certifications that demonstrate it.
 
 ### Italian
 
 Oh, Italian. My American tongue struggles with its vowel-filled words and subtle double constants; my aging brain with simple memory.
 
+### Bread-making mastery
+
+I bake naturally-levened bread 2x to 3x a week; in 2025, I want to master certain forms like ciabiatta, whole-wheat, rare and mixed grains, and seeded breads.
+
 ### Home Automation
 
 As a friend of mine once noted, "you always did want to talk to your house." It's true! I've been gradually building a robust, cross-platform, user-centric home automation framework. [Read more.](/posts/home-automation-part-1-requirements/).
 
+
+
+## Paused
+
 ### Personal GIS
 
 A migration of my extensive Google Maps favorite locations, saved lists, trip research, and more to my own open knowledge management system.
-
-## Paused
 
 ### ConsultantCRM
 
