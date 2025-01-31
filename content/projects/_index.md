@@ -11,7 +11,7 @@ I work on various side projects that interest me.
 
 ### Fitness
 
-I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore. In this project: faster 5ks, running 85 miles in Movember; weight training, mobility training, flexibility.
+I'm older than I was -- thankfully! -- and maintaining an athletic, healthy lifestyle doesn't "just happen" by itself anymore. In this project: faster 5ks, body recomposition to increase lean muscle and decrease fat; running 85 miles in Movember; weight training, mobility training, flexibility.
 
 ### Writing mastery
 
@@ -27,15 +27,15 @@ I make my living through technical project management and agile coaching. In 202
 
 ### Italian
 
-Oh, Italian. My American tongue struggles with its vowel-filled words and subtle double constants; my aging brain with simple memory.
+Oh, Italian. My American tongue struggles with its vowel-filled words and subtle double constants; my aging brain with simple memory. Fluency is an ongoing effort towards mastery... but I'm on the path.
 
 ### Bread-making mastery
 
-I bake naturally-levened bread 2x to 3x a week; in 2025, I want to master certain forms like ciabiatta, whole-wheat, rare and mixed grains, and seeded breads.
+I bake naturally-levened bread 2x to 3x a week; in 2025, I want to master certain forms like sandwich-sized ciabiatta, whole-wheat, rare and mixed grains, and seeded breads.
 
 ### Home Automation
 
-As a friend of mine once noted, "you always did want to talk to your house." It's true! I've been gradually building a robust, cross-platform, user-centric home automation framework. [Read more.](/posts/home-automation-part-1-requirements/).
+As a friend of mine once noted, "you always did want to talk to your house." It's true! I've been gradually building a robust, cross-platform, user-centric home automation framework. [Read more](/posts/home-automation-part-1-requirements/).
 
 
 
