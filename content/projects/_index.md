@@ -21,9 +21,14 @@ I struggle with consistently writing and publishing. In 2025, I plan to overcome
 
 An study on data engineering, data analytics, and data visualization. In this project: Datacamp daily training; PowerBI tooling, dashboarding.
 
+- Datacamp certifications: Data Literacy, AI Fundamentals; Data Scientist; AI Engineer for Data Scientists; Exam PL-300: Microsoft Power BI Data Analyst
+
 ### Project Management
 
 I make my living through technical project management and agile coaching. In 2025, I will hone my craft and earn the certifications that demonstrate it.
+
+- ✅ Certified Scrum Product Owner (Jan 2025)
+- ?
 
 ### Italian
 
