@@ -8,6 +8,7 @@ image:
 layout: 
 excludeSearch: false
 unlisted: false
+weight: 5
 ---
 I work on various side projects that interest me.
 ## Active

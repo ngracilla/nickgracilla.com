@@ -1,11 +1,17 @@
 ---
-date: "2024-08-17T21:35:24-05:00"
-draft: false
 title: Colophon
-weight: 10
+description: How this site was built
+tags: 
+date: 2025-02-11
+draft: false
+image: 
+layout: 
+excludeSearch: true
+unlisted: true
+weight: 50
 ---
 Eventually, this is going to tell the story of the construction of this site.
 
 - Hugo
 - Hextra
-- Front Matter / https://frontmatter.codes/docs
+- Obsidian as my CMS
