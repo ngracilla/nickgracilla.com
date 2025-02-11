@@ -2,6 +2,10 @@
 baseURL: "https://www.nickgracilla.com/"
 title: "Nick Gracilla"
 
+contentDir: blog-nickgracilla
+ignoreFiles:
+  - "templates/.*"
+
 enableRobotsTXT: true
 enableGitInfo: true
 # enableEmoji: false
@@ -77,7 +81,7 @@ menu:
 #      weight: 3
 
 params:
-  description: Nick Gracilla's blog, resume, and projects
+  description: Nick Gracilla's blog, projects, and resume
 
   navbar:
     displayTitle: true

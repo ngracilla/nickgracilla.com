@@ -8,17 +8,33 @@
 
 ## Hextra features
 
-unlisted: true // I built this
-excludeSearch: true // built in
-linkTitle:
+- excludeSearch: [true|false] / exclude from search index
+- unlisted: [true|false] / exclude from list view
+- linkTitle: a YAML front matter field that defines a short alt title for links and navigation
+
+## Migrate to Obsidian: actions completed
+
+- added render-link.html to handle Obsidian linking
+- Rebuild site from historic TOML to YAML
+- Remap top-line pages
+- Open in Obsidian
+- Build an Obsidian template
+- Create an Obsidian `/templates/` directory, and ignore it for Hugo
+- Migrate content to page bundles
+- Rename content directory
+- Branched repo
+
+## Need to do
+
+- fix all tagging
+- consider adding slugs to metadata, and autobuilding from script
+- clean up old meta data, probably with linter
 
 ## Hextra migration: next steps
 
 - consider building a "connect" block at the end of each blog post
 - consider integrating with canny for feedback
-- consider building a proper tagging system
 - consider building a proper home page
-- clean up old meta data
 - move netlify configurations to toml file
 - run scanner to check for broken images
 - Write out the colophon
@@ -26,7 +42,6 @@ linkTitle:
 - Improve hidden pages for XML files
 - Improve mobile navigation, do not include all files
 - check content for broken images, links
-
 - ✅ Implement authors on blog pages, remove hover link on non-link
 - ✅ Improve your Observatory security scores:
 - ✅ Sort mobile navigation sensibly, using weight
