@@ -14,6 +14,7 @@
 
 ## Migrate to Obsidian: actions completed
 
+- upgrade hugo to v0.143.1
 - added render-link.html to handle Obsidian linking
 - Rebuild site from historic TOML to YAML
 - Remap top-line pages

@@ -30,7 +30,7 @@ languages:
 module:
   hugoVersion:
     extended: true
-    min: "0.112.0"
+    min: "v0.143.1"
 
   workspace:
   imports:
