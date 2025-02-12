@@ -15,9 +15,10 @@
 ## Migrate to Obsidian: actions completed
 
 - upgrade hugo to v0.143.1
+- merged repo
 - added render-link.html to handle Obsidian linking
 - Rebuild site from historic TOML to YAML
-- Remap top-line pages
+- Remap roop pages pages
 - Open in Obsidian
 - Build an Obsidian template
 - Create an Obsidian `/templates/` directory, and ignore it for Hugo
@@ -33,6 +34,8 @@
 
 ## Hextra migration: next steps
 
+- Improve mobile navigation, do not include all files
+- check content for broken images, links
 - consider building a "connect" block at the end of each blog post
 - consider integrating with canny for feedback
 - consider building a proper home page
@@ -41,8 +44,6 @@
 - Write out the colophon
 - Consider icon logo (see shortcodes/Icon documentation)
 - Improve hidden pages for XML files
-- Improve mobile navigation, do not include all files
-- check content for broken images, links
 - ✅ Implement authors on blog pages, remove hover link on non-link
 - ✅ Improve your Observatory security scores:
 - ✅ Sort mobile navigation sensibly, using weight
