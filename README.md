@@ -14,6 +14,7 @@
 
 ## Migrate to Obsidian: actions completed
 
+- uses Templater to create a folder and index.md with YAML, including slug
 - upgrade hugo to v0.143.1
 - merged repo
 - added render-link.html to handle Obsidian linking
@@ -29,7 +30,6 @@
 ## Need to do
 
 - fix all tagging
-- consider adding slugs to metadata, and autobuilding from script
 - clean up old meta data, probably with linter
 
 ## Hextra migration: next steps
