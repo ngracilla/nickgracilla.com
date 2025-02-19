@@ -32,21 +32,21 @@ What a compendium. Interestingly, many of these are in the mint family, for whic
 Fortunately, my plot gets plenty of sun; unfortunately, theft is an ongoing issue. I have a few perennials but otherwise strive to plant odd things that folks won't steal.  
 
 ### Primary
-1. Climbing peas
-2. [Lovage](https://www.growitalian.com/products/lovage-wild-celery-sedano-di-monte-124-26), a wild relative of celery that grows like parsley 
-3. Chard (mixed color)
-4. [Escarole Cardoncella Barese](https://www.growitalian.com/products/escarole-cardoncella-barese-121-99)
-5. Sorrel
-6. Korean chives (perennial)
-7. Oregano (perennial)
-8. A sweet cutting lettuce, like [Franchi's Lettuce Bionda a Foglia Liscia](https://www.growitalian.com/products/lettuce-bionda-a-foglia-liscia-cut-come-again-78-4)
-9. Radishes 
-10. Strawberries (perennial)
+1. Climbing **peas**
+2. [**Lovage**](https://www.growitalian.com/products/lovage-wild-celery-sedano-di-monte-124-26), a wild relative of celery that grows like parsley 
+3. **Chard** (mixed color)
+4. [**Escarole** Cardoncella Barese](https://www.growitalian.com/products/escarole-cardoncella-barese-121-99)
+5. **Sorrel**
+6. **Korean chives** (perennial)
+7. **Oregano** (perennial)
+8. A sweet **cutting lettuce**, like [Franchi's Lettuce Bionda a Foglia Liscia](https://www.growitalian.com/products/lettuce-bionda-a-foglia-liscia-cut-come-again-78-4)
+9. **Radishes** 
+10. **Strawberries** (perennial)
 
 ### Ornamental
 1. **nasturtium**, which grow well in my lot and are [entirely edible](https://askthefoodgeek.com/nasturtium/) and interestingly peppery
 2. **borage**, which my allotment neighbors grow as much for the bees as for its cucumbery flowers, and I shall grow for making [stuffed pastas](https://www.italymagazine.com/featured-story/foodie-guide-borragine)
-3. Hyssop ([H. officinalis](https://gardenerspath.com/plants/herbs/grow-hyssop/))
+3. **Hyssop** ([H. officinalis](https://gardenerspath.com/plants/herbs/grow-hyssop/))
 
 ## Kitchen Garden
 

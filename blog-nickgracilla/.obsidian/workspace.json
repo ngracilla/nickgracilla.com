@@ -15,7 +15,7 @@
               "state": {
                 "file": "posts/2025-garden-plan/index.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "index"
