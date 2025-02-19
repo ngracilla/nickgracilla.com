@@ -50,6 +50,9 @@ Fortunately, my plot gets plenty of sun; unfortunately, theft is an ongoing issu
 
 ## Kitchen Garden
 
+I have a small private kitchen garden, composed of three Earthboxes on a sunny second floor balcony outside my home office.  It will include: 
+
+- Two kinds of cherry tomatoes
 - Rosemary
 - Thyme
 - Sage
