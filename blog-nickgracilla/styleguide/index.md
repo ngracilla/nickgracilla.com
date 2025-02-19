@@ -49,6 +49,24 @@ Sometimes, headers fall immediately after each other. This section exercises the
 
 ## Grouping content
 
+
+#### Steps
+
+{{% steps %}}
+
+### Step 1
+
+This is the first step.
+
+### Step 2
+
+This is the second step.
+
+{{% /steps %}}
+
+
+
+
 #### Horizontal rule
 
 The `***` element represents a paragraph-level break, e.g. a scene change in a story, or a transition to another topic within a section of a reference book.

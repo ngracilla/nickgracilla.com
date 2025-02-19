@@ -1,5 +1,5 @@
 <%*
-const folderName = await tp.system.prompt("Enter folder name:");
+const folderName = await tp.system.prompt("Enter slug name:");
 if (!folderName) {
     new Notice("Folder creation canceled.");
     return;
@@ -24,22 +24,21 @@ const newFolderPath = `${basePath}/${sanitizedFolderName}`;
 // Create the folder
 await app.vault.createFolder(newFolderPath);
 
-// move the default untitled file 
-await tp.file.move(newFolderPath + '/index'); 
+// move the default untitled file
+await tp.file.move(newFolderPath + '/index');
 
 // Define YAML front matter
 %>---
-title: 
-slug: <% sanitizedFolderName %> 
-description: 
-tags: 
+title:
+slug: <% sanitizedFolderName %>
+description:
+tags:
 date: <% tp.date.now("YYYY-MM-DD") %>
 draft: true
-image: 
-layout: 
+image:
+layout:
 excludeSearch: false
 unlisted: false
 ---
 
-Let's write something great: 
-
+Let's write something great:

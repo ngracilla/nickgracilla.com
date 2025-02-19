@@ -4,33 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4ebaba3ea9e0c65c",
+        "id": "f35dd1bebc6a0615",
         "type": "tabs",
         "children": [
           {
-            "id": "107d0f3d11cca867",
+            "id": "207e567669442df0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/overcoming-functional-fixedness/index.md",
+                "file": "posts/2025-garden-plan/index.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "index"
-            }
-          },
-          {
-            "id": "efeb2878a5f24241",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.8.5"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.8.5"
             }
           }
         ]
@@ -172,17 +160,19 @@
     "hiddenItems": {
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "templater-obsidian:Templater": false
     }
   },
-  "active": "107d0f3d11cca867",
+  "active": "207e567669442df0",
   "lastOpenFiles": [
-    "posts/overcoming-functional-fixedness/index.md",
+    "posts/obsidian-is-my-hugo-cms/index.md",
+    "posts/2025-garden-plan",
+    "posts/2025-garden-plan/index.md",
+    "posts/nick-birthday/index.md",
     "styleguide/index.md",
+    "posts/obsidian-is-my-hugo-cms",
+    "posts/overcoming-functional-fixedness/index.md",
     "posts/overcoming-functional-fixedness/Eggpuzzle.jpg",
     "candle-box-problem.jpg",
     "posts/overcoming-functional-fixedness/candle-box-problem.jpg",
@@ -205,9 +195,7 @@
     "posts/a-11-try/index.md",
     "posts/a-11-try",
     "posts/a-10-try/index.md",
-    "posts/a-10-try",
     "posts/a-9-try/index.md.md",
-    "posts/a-9-try",
     "posts/a-8-tryindex.md.md",
     "posts/a-seven.md",
     "posts/_index.md",
@@ -217,9 +205,6 @@
     "posts/hello-world/index.md",
     "posts/hello world/index.md",
     "path/to/parent/directory/null/index.md",
-    "projects/index.md",
-    "posts/front-matter-the-perfect-hugo-headless-cms-right-in-visual-studio-code/index.md",
-    "posts/build-a-lexicon-of-acronyms,-abbreviations-and-terms-in-microsoft-onenote/index.md",
     "Untitled.canvas",
     "snowy.jpeg",
     "one/IMG_8765.jpeg"
