@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e8fb2e381646aee8",
+        "id": "9c379ed036cc35ce",
         "type": "tabs",
         "children": [
           {
-            "id": "38e317cafd1ee574",
+            "id": "b2bc6f4983264793",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/front-matter-the-perfect-hugo-headless-cms-right-in-visual-studio-code/index.md",
+                "file": "colophon/_index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "_index"
             }
           }
         ]
@@ -64,12 +64,12 @@
               "title": "Search"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 343.5
+    "width": 343.5,
+    "collapsed": true
   },
   "right": {
     "id": "9f4a40aa185417cb",
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "posts/front-matter-the-perfect-hugo-headless-cms-right-in-visual-studio-code/index.md",
+                "file": "colophon/_index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for index"
+              "title": "Backlinks for _index"
             }
           },
           {
@@ -145,7 +145,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.5
+    "width": 313.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -155,13 +156,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "1ea62f209f760fd3",
+  "active": "b2bc6f4983264793",
   "lastOpenFiles": [
+    "posts/front-matter-the-perfect-hugo-headless-cms-right-in-visual-studio-code/index.md",
     "posts/year-in-review-template/index.md",
     "posts/edge-cases-define-the-shape-of-your-product/index.md",
     "posts/master-hugo-modules-managing-themes-as-modules/index.md",
     "posts/how-my-google-maps-collapsed/index.md",
-    "posts/front-matter-the-perfect-hugo-headless-cms-right-in-visual-studio-code/index.md",
     "posts/front-matter-cms-three-steps-to-displaying-article-preview-images-in-the-dashboard/index.md",
     "posts/automatically-datestamp-completed-tasks-in-notion/index.md",
     "posts/build-a-lexicon-of-acronyms,-abbreviations-and-terms-in-microsoft-onenote/index.md",
