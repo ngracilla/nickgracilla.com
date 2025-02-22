@@ -1,13 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-categories: []
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+categories: 
 cover: /img/takeout-google-maps-saved-places.png
-date: "2023-08-20T15:32:10.345Z"
+date: 2023-08-20T15:32:10.345Z
 description: Google makes it hard, but you can export your Saved Places.
 draft: false
-tags: []
+tags:
+  - GIS
 title: Export Google Maps Saved Places Lists
 ---
 

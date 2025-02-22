@@ -1,13 +1,13 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-date: "2022-03-23T16:08:39Z"
-description: Modern websites help businesses and startups learn from the marketplace.
-  They help companies make a sustained impact, through cycles of continuous innovation.
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+date: 2022-03-23T16:08:39Z
+description: Modern websites help businesses and startups learn from the marketplace. They help companies make a sustained impact, through cycles of continuous innovation.
 draft: false
 tags:
-- Product management
+  - product-management
+  - website-development
 title: 4 ways modern sites and apps help businesses find product market fit
 ---
 When businesses or startups need a website, the job usually falls under marketing: grab a plug-and-play template, work on "brand storytelling," apply the latest graphic trends, and launch it. That's what a website is, right?

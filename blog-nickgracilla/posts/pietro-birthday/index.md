@@ -1,11 +1,12 @@
 ---
-categories: []
+categories: 
 cover: /img/pietro-tuscany.jpeg
-date: "2024-02-05T19:14:23.454Z"
+date: 2024-02-05T19:14:23.454Z
 description: ""
 draft: false
 excludeSearch: true
-tags: []
+tags:
+  - travel
 title: Pietro's Birthday Party in Tuscany
 unlisted: true
 ---

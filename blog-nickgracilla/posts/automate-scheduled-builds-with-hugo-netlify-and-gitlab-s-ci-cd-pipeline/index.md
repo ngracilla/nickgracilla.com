@@ -1,16 +1,15 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-date: "2020-02-17T06:00:00Z"
-description: Scheduled Hugo builds—on an hourly or daily basis—can be handled within
-  GitLab's CI/CD pipeline for free, without an external third-party dependency.
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+date: 2020-02-17T06:00:00Z
+description: Scheduled Hugo builds—on an hourly or daily basis—can be handled within GitLab's CI/CD pipeline for free, without an external third-party dependency.
 draft: false
 mermaid: false
 slug: ""
 tags:
-- DevOps
-- Static sites
+  - DevOps
+  - static-websites
 title: Automate scheduled builds with Hugo, Netlify, and GitLab’s CI/CD pipeline
 toc: true
 url-features: false

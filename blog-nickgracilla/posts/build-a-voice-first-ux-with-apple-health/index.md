@@ -1,14 +1,13 @@
 ---
 advanced_seo: true
-aliases: []
+aliases: 
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 canonical: ""
 caption: ""
-date: "2021-03-09T15:14:38Z"
-description: When designing a voice-first experience, developers must create guard
-  rails around all the many unexpected edge cases.
+date: 2021-03-09T15:14:38Z
+description: When designing a voice-first experience, developers must create guard rails around all the many unexpected edge cases.
 feature_image: /v1615304317/temp-cover.jpg
 featured_image: /v1615304317/temp-cover.jpg
 highlight: true
@@ -19,7 +18,7 @@ overline: Voice Design
 seo_title: ""
 slug: ""
 tags:
-- User experience
+  - user-experience
 title: Build a voice-first UX with Shortcuts and Apple Health
 url_features: false
 ---

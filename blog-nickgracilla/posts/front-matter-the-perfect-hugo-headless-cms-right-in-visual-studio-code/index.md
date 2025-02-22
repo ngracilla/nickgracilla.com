@@ -1,17 +1,16 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 categories: ""
 cover: ""
-date: "2023-01-29T21:57:25.000Z"
-description: The pending shutdown of Forestry.io had me looking for an alternative
-  headless CMS. Front Matter runs locally, and was the perfect solution for my needs.
+date: 2023-01-29T21:57:25.000Z
+description: The pending shutdown of Forestry.io had me looking for an alternative headless CMS. Front Matter runs locally, and was the perfect solution for my needs.
 draft: false
 slug: front-matter-headless-cms-for-hugo
 tags:
-- Static sites
-title: 'Front Matter: a headless CMS for Hugo that runs in VS Code'
+  - static-websites
+title: "Front Matter: a headless CMS for Hugo that runs in VS Code"
 ---
 
 [Forestry.io](https://forestry.io) is scheduled to shut down this spring. When it does, the [Jamstack world](https://jamstack.org) will lose one of the most editor-friendly, easy-to-use git-based CMSes around. [CloudCannon](https://cloudcannon.com) is a fine alternative, and run by an awsome team with whom I've worked with in the past.

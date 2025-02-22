@@ -1,14 +1,12 @@
 ---
 advanced_seo: true
-aliases: []
+aliases: 
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 canonical: ""
-date: "2021-10-11T19:46:19Z"
-description: If you hang around technology folks long enough, you'll eventually hear
-  about headless, which makes me think of chickens. In fact, it's an architecture
-  design pattern that helps businesses handle new problems.
+date: 2021-10-11T19:46:19Z
+description: If you hang around technology folks long enough, you'll eventually hear about headless, which makes me think of chickens. In fact, it's an architecture design pattern that helps businesses handle new problems.
 featured_image: /v1635433362/DSC_0144.jpg
 highlight: false
 image_caption: ""
@@ -17,8 +15,9 @@ overline: Strategy
 seo_title: ""
 slug: ""
 tags:
-- Static sites
-- Product management
+  - static-websites
+  - product-management
+  - website-development
 title: How decoupled architectures help manage complex business problems
 url_features: false
 ---

@@ -7,7 +7,7 @@ description: Using formulas and an override, you can easily record the date a ta
   was completed.
 draft: false
 tags:
-- PKM
+- knowledge-management
 title: 'Notion: two ways to automatically add a date stamp to tasks marked as done'
 ---
 Notion, the wildly flexible no-code platform for writing notes and building workflow tools, is often configured as a to-do list. But there's no obvious way to check off a task as "done" and save the date it was done.

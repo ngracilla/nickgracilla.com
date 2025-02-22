@@ -1,11 +1,11 @@
 ---
 advanced_seo: false
-aliases: []
+aliases: 
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 canonical: ""
-date: "2022-02-08T04:41:07Z"
+date: 2022-02-08T04:41:07Z
 description: The application architecture of legacy CMSes creates challenges.
 featured_image: /v1644295325/IMG_5111_2.jpg
 highlight: true
@@ -15,7 +15,7 @@ overline: Explain the web
 seo_title: ""
 slug: ""
 tags:
-- Static sites
+  - static-websites
 title: What is a legacy content management system?
 url_features: false
 ---

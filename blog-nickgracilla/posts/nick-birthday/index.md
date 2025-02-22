@@ -1,14 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 cover: /img/beachfront.jpg
-date: "2020-01-03T00:00:00Z"
-description: Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday
-  is over the Christmas/New Year’s holidays when folks are often traveling, I thought
-  we’d gather and celebrate my “uncountable” collection of years properly.
+date: 2020-01-03T00:00:00Z
+description: Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over the Christmas/New Year’s holidays when folks are often traveling, I thought we’d gather and celebrate my “uncountable” collection of years properly.
 draft: false
 title: Nick’s “Birthday” Winter Getaway in Holbox
+tags:
+  - travel
 ---
 > **Anni, amori e bicchieri di vino, nun se contano mai. — Years, lovers, and glasses of wine: these things must not be counted**.
 

@@ -1,11 +1,12 @@
 ---
 author: Nick Gracilla
-categories: []
+categories: 
 cover: ""
-date: "2025-01-26T23:50:19.614Z"
+date: 2025-01-26T23:50:19.614Z
 description: The Qingping is small, affordable, and just works.
 draft: false
-tags: []
+tags:
+  - home-automation
 title: Air quality monitor for smart homes
 ---
 

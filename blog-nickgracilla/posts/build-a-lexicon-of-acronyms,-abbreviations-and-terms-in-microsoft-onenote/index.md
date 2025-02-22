@@ -1,13 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-categories: []
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+categories: 
 cover: /img/Liceo artistico statale paolo toschi.JPG
-date: "2023-09-22T13:23:11.909Z"
+date: 2023-09-22T13:23:11.909Z
 description: OneNote isn't my favorite tool, but it's enough to build a powerful glossary.
 draft: false
-tags: []
+tags:
+  - knowledge-management
 title: Build a Lexicon of Acronyms, Abbreviations and Terms in Microsoft OneNote
 ---
 Whether you're onboarding to a new job, learning a new skill, or studying a technical field like a programming language or anatomy, you've seen them. *Acronyms*. Tenured folks will rattle them off without batting an eye, rapidly flitting from project to process, team to software, division to tools.

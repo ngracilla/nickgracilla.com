@@ -8,7 +8,7 @@ description: I've used — and maybe misused — Ulysses as my primary writing a
   years. I finally have an organizational system to support what I want it to do.
 draft: false
 tags:
-- PKM
+- knowledge-management
 title: How I built a Kanban writing status system inside Ulysses
 ---
 ## The challenge: where’s that draft?

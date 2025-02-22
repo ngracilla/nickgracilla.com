@@ -1,10 +1,9 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-date: "2019-03-26"
-description: Everyone—business owners and product managers alike—should use automated
-  site audit tools to validate and improve their websites and web applications.
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+date: 2019-03-26
+description: Everyone—business owners and product managers alike—should use automated site audit tools to validate and improve their websites and web applications.
 draft: false
 featured_image: ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/gear_2.jpg
 highlight: false
@@ -12,7 +11,7 @@ name: featured_image
 omit_header_text: true
 overline: Quality Control
 tags:
-- Product management
+  - website-development
 title: Improve your website with these automated scanning tools
 ---
 
@@ -63,7 +62,7 @@ Fortunately, Microsoft developed a tool to help. The open source Accessibility I
 
 ![Screenshot of accessibility recommendations](https://res.cloudinary.com/neotericdesign/image/upload/v1580333197/ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/Screen_Shot_2019-03-26_at_9.29.48_AM.png)
 
-### Any others?&nbsp;
+### Any others?
 
 I'd be interested to hear of any other automated audit tools you've come across that help improve product quality. Drop us a note!
 

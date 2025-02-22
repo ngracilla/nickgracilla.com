@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f35dd1bebc6a0615",
+        "id": "6633fe92aa3e25eb",
         "type": "tabs",
         "children": [
           {
-            "id": "207e567669442df0",
+            "id": "3df281736174399f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/2025-garden-plan/index.md",
+                "file": "posts/_index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "_index"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "-/^tags:\\s*\\n\\s*-\\s*\\w+/",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -63,18 +63,9 @@
               "icon": "lucide-search",
               "title": "Search"
             }
-          },
-          {
-            "id": "f33de7380964c7b7",
-            "type": "leaf",
-            "state": {
-              "type": "bookmarks",
-              "state": {},
-              "icon": "lucide-bookmark",
-              "title": "Bookmarks"
-            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -94,6 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "posts/_index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +95,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for _index"
             }
           },
           {
@@ -127,7 +119,7 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
@@ -153,8 +145,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.5,
-    "collapsed": true
+    "width": 313.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -164,47 +155,48 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "207e567669442df0",
+  "active": "3df281736174399f",
   "lastOpenFiles": [
-    "posts/obsidian-is-my-hugo-cms/index.md",
-    "posts/2025-garden-plan",
-    "posts/2025-garden-plan/index.md",
-    "posts/nick-birthday/index.md",
+    "colophon/_index.md",
+    "_index.md",
+    "projects/index.md",
     "styleguide/index.md",
-    "posts/obsidian-is-my-hugo-cms",
+    "resume/index.md",
+    "posts/nick-birthday/index.md",
+    "posts/year-in-review-template/index.md",
+    "posts/venice-trip-notes/index.md",
+    "about/index.md",
+    "posts/pietro-birthday/index.md",
+    "posts/stop-doing-a-place/index.md",
+    "posts/qingping-air-quality-monitor/index.md",
     "posts/overcoming-functional-fixedness/index.md",
+    "posts/minimum-marketable-features/index.md",
+    "posts/obsidian-is-my-hugo-cms/index.md",
+    "posts/master-reminder-app-on-mac/index.md",
+    "posts/illinois-native-groundcover-plants/index.md",
+    "posts/how-not-to-introduce-change-at-work/index.md",
+    "posts/how-my-google-maps-collapsed/index.md",
+    "posts/home-automation-part-1-requirements/index.md",
+    "posts/front-matter-cms-three-steps-to-displaying-article-preview-images-in-the-dashboard/index.md",
+    "posts/fix-'bad-cpu-type-in-executable'-on-an-m3-macbook-pro/index.md",
+    "posts/fostering-innovation-at-work-takeaways-from-the-renaissance/index.md",
+    "posts/export-google-maps-saved-places/index.md",
+    "posts/build-a-lexicon-of-acronyms,-abbreviations-and-terms-in-microsoft-onenote/index.md",
+    "posts/2025-garden-plan/index.md",
+    "posts/2025-garden-plan",
+    "posts/obsidian-is-my-hugo-cms",
     "posts/overcoming-functional-fixedness/Eggpuzzle.jpg",
     "candle-box-problem.jpg",
     "posts/overcoming-functional-fixedness/candle-box-problem.jpg",
     "posts/overcoming-functional-fixedness/candle-box-solution.jpg",
     "posts/overcoming-functional-fixedness/candle-box-problem.jpg.sb-244473d3-qYMXf2",
     "posts/overcoming-functional-fixedness",
-    "posts/a-17-try/index.md",
     "posts/a-17-try",
-    "templates/post.md",
-    "posts/a-15-try/index.md",
     "posts/a-15-try",
-    "templates/old-post.md",
-    "posts/a-14-try/index.md",
     "posts/a-14-try",
     "posts/a-13-try",
-    "posts/a-13-try/index.md",
-    "_index.md",
-    "posts/a-12-try/index.md",
     "posts/a-12-try",
-    "posts/a-11-try/index.md",
     "posts/a-11-try",
-    "posts/a-10-try/index.md",
-    "posts/a-9-try/index.md.md",
-    "posts/a-8-tryindex.md.md",
-    "posts/a-seven.md",
-    "posts/_index.md",
-    "posts/a-fourth-world/index.md.md",
-    "path/to/parent/directory/hello-third-world/index.md.md",
-    "posts/hello-again-world/index.md",
-    "posts/hello-world/index.md",
-    "posts/hello world/index.md",
-    "path/to/parent/directory/null/index.md",
     "Untitled.canvas",
     "snowy.jpeg",
     "one/IMG_8765.jpeg"

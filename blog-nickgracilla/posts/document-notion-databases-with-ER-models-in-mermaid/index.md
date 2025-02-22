@@ -1,15 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 cover: /img/notion-er-diagram.png
-date: "2022-06-10T17:36:28Z"
-description: Clarify complex Notion apps with diagrams featuring 'just enough' ER
-  notation to get it done.
+date: 2022-06-10T17:36:28Z
+description: Clarify complex Notion apps with diagrams featuring 'just enough' ER notation to get it done.
 draft: false
 tags:
-- PKM
-- Product management
+  - knowledge-management
+  - product-management
 title: Document Notion databases With ER models in Mermaid
 ---
 

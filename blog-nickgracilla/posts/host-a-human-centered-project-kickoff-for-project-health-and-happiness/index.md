@@ -1,17 +1,16 @@
 ---
-aliases: /articles/2019/3/host-a-human-centered-project-kickoff-for-project-health-and-happiness
+aliases:
+  - /articles/2019/3/host-a-human-centered-project-kickoff-for-project-health-and-happiness
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-date: "2019-03-05T00:00:00Z"
-description: The primary goal of the project kickoff is to establish a tone of trust
-  for the working team—as well as get out of the way all the initial logistics of
-  today’s collaborative work environment.
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+date: 2019-03-05T00:00:00Z
+description: The primary goal of the project kickoff is to establish a tone of trust for the working team—as well as get out of the way all the initial logistics of today’s collaborative work environment.
 featured_image: ND-2020/content/articles/host-a-human-centered-project-kickoff-for-project-health-and-happiness/images/kickoff_hero_image.jpg
 highlight: true
 name: featured_image
 tags:
-- Product management
+  - product-management
 title: Host a human-centered project kickoff for project health and happiness
 ---
 When a project kickoff starts with a focus on requirements, dates, technical specifications and “deliverables,” I get uneasy. Such a technical jump in may work if a team already knows each other well and has an established process in place—so well they walk each other’s dogs at lunch. So, _really knows each other well_. For everyone else, and for the projects I’ve worked on with the most success, we use a human-centered approach to project kickoffs. After all, everyone wants a smoothly running project. Everyone wants to participate in a meaningful and efficient fashion. We all want to do great work.

@@ -1,14 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-categories: []
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+categories: 
 cover: ""
-date: "2024-02-04T19:49:24.720Z"
-description: After upgrading from an Intel to an M3 MacBook Pro, everything from git
-  to ruby to Homebrew needed TLC.
+date: 2024-02-04T19:49:24.720Z
+description: After upgrading from an Intel to an M3 MacBook Pro, everything from git to ruby to Homebrew needed TLC.
 draft: false
-tags: []
+tags:
+  - DevOps
 title: Fix 'Bad CPU type in executable' on an M3 MacBook Pro
 ---
 

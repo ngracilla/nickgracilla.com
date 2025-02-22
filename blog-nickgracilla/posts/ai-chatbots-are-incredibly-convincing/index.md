@@ -1,14 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 categories: ""
 cover: /img/train-gears-gracilla-2023.JPG
-date: "2023-04-07T20:50:56.037Z"
-description: ChatAIs are designed to be convincing and to respond in human-like prose.
-  So what happens when they are wrong?
+date: 2023-04-07T20:50:56.037Z
+description: ChatAIs are designed to be convincing and to respond in human-like prose. So what happens when they are wrong?
 draft: false
-tags: ""
+tags:
+  - AI
 title: AI chatbots are incredibly convincing — even when they're wrong
 ---
 

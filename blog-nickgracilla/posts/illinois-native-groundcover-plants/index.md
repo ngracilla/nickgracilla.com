@@ -1,14 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-categories: []
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+categories: 
 cover: /img/Asarum_canadense_4.jpg
-date: "2023-09-08"
-description: Once established, native plants thrive without much attention, unlike
-  lawn care that requires fertilizers, mowing, watering, pesticides and worse.
+date: 2023-09-08
+description: Once established, native plants thrive without much attention, unlike lawn care that requires fertilizers, mowing, watering, pesticides and worse.
 draft: false
-tags: []
+tags:
+  - gardening
 title: Native plantings for Chicago urban parkways
 ---
 

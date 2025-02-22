@@ -1,14 +1,15 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-categories: []
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+categories: 
 cover: /img/Lake%20Superior%20Railroad%20Museum.jpg
-date: "2023-12-01T14:08:25.572Z"
+date: 2023-12-01T14:08:25.572Z
 description: Could I build a reliable, open home automation system?
 draft: false
-tags: []
-title: 'My Home Automation Journey: the Vision'
+tags:
+  - home-automation
+title: "My Home Automation Journey: the Vision"
 ---
 My best friend was spot on when she said, "You've always wanted to talk to your house." True enough! But aside from a few experimental smart assistants like Alexa and Google, I have only been willing to buy into a smart home fully once the ecosystem matured. In my book, a device that only works on a single platform is not "Smart." And I've seen too many manufacturers create devices but then fail to find the economic model to sustain them — and so a few years later, kill them off and the systems that support them. Google is famous for this, but many are at fault.
 

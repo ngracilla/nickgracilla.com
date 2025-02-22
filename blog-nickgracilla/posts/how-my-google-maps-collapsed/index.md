@@ -1,14 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-categories: []
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+categories: 
 cover: /img/googlemaps.png
-date: "2023-08-17T13:11:14.860Z"
-description: Google Maps is really an ad network. It should be a temporary stopping
-  point for personal mapping information. It can change or go away at any time.
+date: 2023-08-17T13:11:14.860Z
+description: Google Maps is really an ad network. It should be a temporary stopping point for personal mapping information. It can change or go away at any time.
 draft: false
-tags: []
+tags:
+  - GIS
 title: How my Google Maps collapsed
 ---
 Google Maps is terrific. 

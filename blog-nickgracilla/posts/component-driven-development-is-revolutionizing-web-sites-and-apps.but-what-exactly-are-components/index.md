@@ -1,22 +1,22 @@
 ---
 advanced_seo: false
-aliases: []
+aliases: 
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 canonical: ""
-date: "2022-03-23T16:06:13Z"
-description: The web is migrating from page-based to component-based development.
-  What are they?
+date: 2022-03-23T16:06:13Z
+description: The web is migrating from page-based to component-based development. What are they?
 draft: false
 featured_image: ""
 highlight: false
 image_caption: ""
 noindex: false
 seo_title: ""
-slug: ""
+slug: 
 tags:
-- Product management
+  - product-management
+  - website-development
 title: Component-driven development is transforming the web
 url_features: false
 ---

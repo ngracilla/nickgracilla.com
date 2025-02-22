@@ -1,16 +1,15 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-handle-content-or-assets-as-modules/
-date: "2020-05-13T05:00:00Z"
-description: Develop master libraries of reusable, read-only resources shared across
-  multiple projects through easy-to-use Hugo modules.
+date: 2020-05-13T05:00:00Z
+description: Develop master libraries of reusable, read-only resources shared across multiple projects through easy-to-use Hugo modules.
 mermaid: false
 slug: ""
 tags:
-- Static sites
-title: 'Master Hugo modules: handle content or assets as modules'
+  - static-websites
+title: "Master Hugo modules: handle content or assets as modules"
 toc: true
 ---
 _This is part two of the Master Hugo Modules series. Be sure you’ve completed part one,_ [_Managing Themes as Modules_](https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/)_: this article requires that your parent project already be set up as a Hugo module._

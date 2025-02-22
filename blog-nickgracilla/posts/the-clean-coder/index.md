@@ -1,16 +1,15 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-date: "2022-07-19T14:04:13Z"
-description: Martin's book is both a code of conduct for professional developers and
-  a history of computing technology.
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+date: 2022-07-19T14:04:13Z
+description: Martin's book is both a code of conduct for professional developers and a history of computing technology.
 draft: false
 tags:
-- Book reviews
+  - book-reviews
 title: The Clean Coder
 ---
-
+               
 *The Clean Coder: A Code of Conduct for Professional Programmers*, by Robert C. Martin. Prentice Hall Pearson Education, 2011.
 ***
 

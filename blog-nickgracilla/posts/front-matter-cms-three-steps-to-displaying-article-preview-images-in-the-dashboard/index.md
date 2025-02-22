@@ -1,14 +1,15 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 categories: ""
-date: "2023-01-31T04:25:36.856Z"
+date: 2023-01-31T04:25:36.856Z
 description: Three steps to debug Front Matter CMS dashboard article dashboard images.
 draft: false
 slug: front-matter-cms-debugging-preview-images-dashboard
-tags: ""
-title: 'Front Matter CMS: debugging preview images in the dashboard'
+tags:
+  - static-websites
+title: "Front Matter CMS: debugging preview images in the dashboard"
 ---
 
 

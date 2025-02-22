@@ -1,14 +1,13 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
-date: "2022-05-24T09:23:49-05:00"
-description: Four ideas, learned through experience, on how to build better voice-first
-  apps.
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
+date: 2022-05-24T09:23:49-05:00
+description: Four ideas, learned through experience, on how to build better voice-first apps.
 draft: false
 tags:
-- Product management
-- User experience
+  - product-management
+  - user-experience
 title: Guidelines for voice-first apps
 ---
 Smart devices are everywhere — and interacting with them via voice is becoming common. Here are 4 guidelines for designing great voice-first apps.

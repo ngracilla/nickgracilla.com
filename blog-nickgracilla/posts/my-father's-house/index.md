@@ -1,14 +1,14 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 categories: ""
 cover: ""
-date: "2023-03-29T22:50:59.806Z"
+date: 2023-03-29T22:50:59.806Z
 description: The story of the Catholic resistance to Nazism.
 draft: false
 tags:
-- Book reviews
+  - book-reviews
 title: My Father's House
 ---
 

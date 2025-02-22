@@ -1,15 +1,15 @@
 ---
 authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
+  - image: https://github.com/ngracilla.png
+    name: Nick Gracilla
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/
-date: "2020-04-19T05:00:00Z"
+date: 2020-04-19T05:00:00Z
 description: ""
 mermaid: false
 slug: ""
 tags:
-- Static sites
-title: 'Master Hugo modules: managing themes as modules'
+  - static-websites
+title: "Master Hugo modules: managing themes as modules"
 toc: true
 url-features: true
 use-cover-image: false

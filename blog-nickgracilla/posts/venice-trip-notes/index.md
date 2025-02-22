@@ -1,11 +1,12 @@
 ---
 author: Nick Gracilla
-categories: []
+categories: 
 cover: /img/Venice.jpg
-date: "2024-12-13T13:48:03.100Z"
+date: 2024-12-13T13:48:03.100Z
 description: My ever-evolving list of Venice favorites and recommendations
 draft: false
-tags: []
+tags:
+  - travel
 title: Venice Trip Notes
 ---
 
