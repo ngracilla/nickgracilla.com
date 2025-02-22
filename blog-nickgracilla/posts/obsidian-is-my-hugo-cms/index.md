@@ -6,7 +6,7 @@ tags:
   - static-websites
   - website-development
 date: 2025-02-14
-draft: false
+draft: true
 image: 
 layout: 
 excludeSearch: false
