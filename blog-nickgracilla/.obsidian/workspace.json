@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "6633fe92aa3e25eb",
+        "id": "9128eb2c19f17d17",
         "type": "tabs",
         "children": [
           {
-            "id": "3df281736174399f",
+            "id": "2eca95c01965aae4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "posts/_index.md",
+                "file": "about/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_index"
+              "title": "index"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "-/^tags:\\s*\\n\\s*-\\s*\\w+/",
+                "query": "tag:#static-websites",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "posts/_index.md",
+                "file": "about/index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -95,7 +95,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for _index"
+              "title": "Backlinks for index"
             }
           },
           {
@@ -155,17 +155,21 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "3df281736174399f",
+  "active": "2eca95c01965aae4",
   "lastOpenFiles": [
-    "colophon/_index.md",
-    "_index.md",
-    "projects/index.md",
-    "styleguide/index.md",
+    "tags/static-sites.md",
+    "about/index.md",
+    "tags",
+    "posts/_index.md",
     "resume/index.md",
+    "styleguide/index.md",
+    "templates/post.md",
+    "_index.md",
+    "colophon/_index.md",
+    "projects/index.md",
     "posts/nick-birthday/index.md",
     "posts/year-in-review-template/index.md",
     "posts/venice-trip-notes/index.md",
-    "about/index.md",
     "posts/pietro-birthday/index.md",
     "posts/stop-doing-a-place/index.md",
     "posts/qingping-air-quality-monitor/index.md",
@@ -180,9 +184,6 @@
     "posts/front-matter-cms-three-steps-to-displaying-article-preview-images-in-the-dashboard/index.md",
     "posts/fix-'bad-cpu-type-in-executable'-on-an-m3-macbook-pro/index.md",
     "posts/fostering-innovation-at-work-takeaways-from-the-renaissance/index.md",
-    "posts/export-google-maps-saved-places/index.md",
-    "posts/build-a-lexicon-of-acronyms,-abbreviations-and-terms-in-microsoft-onenote/index.md",
-    "posts/2025-garden-plan/index.md",
     "posts/2025-garden-plan",
     "posts/obsidian-is-my-hugo-cms",
     "posts/overcoming-functional-fixedness/Eggpuzzle.jpg",
@@ -196,7 +197,6 @@
     "posts/a-14-try",
     "posts/a-13-try",
     "posts/a-12-try",
-    "posts/a-11-try",
     "Untitled.canvas",
     "snowy.jpeg",
     "one/IMG_8765.jpeg"

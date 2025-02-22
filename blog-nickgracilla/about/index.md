@@ -20,10 +20,8 @@ I'm Nick. I work as a management and technology consultant (here's my [resume](r
 
 This is my blog.
 
-On the technical side I write about project management, agile ways of working, [product management](/tags/product-management/), [user experience](/tags/user-experience/), [static sites](/tags/static-sites) and more.
+On the technical side I write about project management, [knowledge management](/tags/knowledge-management), [agile ways of working](/tags/agile), [product management](/tags/product-management/), [user experience](/tags/user-experience/), [static sites](/tags/static-websites) and more.
 
-On the personal side I write [book reviews](/tags/book-reviews), maintain some [language learning](/tags/language-learning) resources and think about personal knowledge management.
+On the personal side I write [book reviews](/tags/book-reviews), maintain some [language learning](/tags/language-learning) resources and think about [gardening](/tags/gardening).
 
-Despite my librarian nature my site's taxonomy and tagging is a disaster. A rainy Sunday project for sure, sorry about that.
-
-Find me on Twitter [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).
+Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social) lately.
