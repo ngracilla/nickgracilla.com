@@ -90,4 +90,4 @@ What a joy: File > Save as Template allows you to save your week view and use it
 Finally, I keep all those groceries and sundry shopping items separate: I create a list, call it Shopping, and pin it to the top. Reminders has started to incorporate some machine learning to automatically sort tasks into reasonable categories here, including "Dairy, Eggs & Cheese" and "Produce". It couldn't be easier to build my grocery list: in the kitchen, I'll tell Siri "Add milk, and fennel, and olives to my shopping list" and she goes and does the right thing.
 
 ***
-I'm a few months in to this system, and it's been meeting my needs like a charm. How about you? How are you using Reminders? Drop me a note on [Twitter](https://twitter.com/nickgracilla), I'd love to hear about it.
+I'm a few months in to this system, and it's been meeting my needs like a charm. How about you? How are you using Reminders? Drop me a note on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social), I'd love to hear about it.

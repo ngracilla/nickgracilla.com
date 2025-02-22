@@ -75,4 +75,4 @@ Git-based headless CMSes like [Forestry](https://www.forestry.io) and [NetlifyCM
 
 ## Up next in the Mastering Hugo Modules series
 
-Folding content and asset modules into your project workflow will help for any projects that have shared assets: brand style guides, logo assets, and more are now readily and consistently available. The next articles will consider private repos — not everything can be public after all — as well as module development time and modules and functions.  Feel free to drop me a note on [Twitter](https://www.twitter.com/nickgracilla) if you have ideas or questions.
+Folding content and asset modules into your project workflow will help for any projects that have shared assets: brand style guides, logo assets, and more are now readily and consistently available. The next articles will consider private repos — not everything can be public after all — as well as module development time and modules and functions.  Feel free to drop me a note on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social) if you have ideas or questions.

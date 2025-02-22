@@ -59,4 +59,4 @@ Thanks to this method, it becomes easy to develop and test a module using featur
 
 ## That’s it.
 
-Developing Hugo modules locally saves a ton of time in git pushes, pulls, and server latencies. Try it out, and feel free to drop me a note about your experiences. I’m at [twitter.com/nickgracilla](https://twitter.com/nickgracilla).
+Developing Hugo modules locally saves a ton of time in git pushes, pulls, and server latencies. Try it out, and feel free to drop me a note about your experiences. I’m at Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

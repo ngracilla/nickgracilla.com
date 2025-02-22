@@ -63,4 +63,4 @@ There are likely a dozen more use cases. Over the next few posts, I'll document 
 
 ***
 
-Questions? Comments? Find me on Twitter/X [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).
+Questions? Comments? Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

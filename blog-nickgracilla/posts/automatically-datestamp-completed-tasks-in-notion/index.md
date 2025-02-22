@@ -28,4 +28,4 @@ While this works for most cases, if the record is changed later, it will update 
 
 `prop("Done") ? if(empty(prop("Date Completed Override")), prop("Last Edited"), prop("Date Completed Override")) : fromTimestamp(toNumber(""))`
 
-That's it: an easy checkbox to mark tasks as complete, that saves the moment and allow for editing, later. Let me know if you have questions about this approach; I'm @nickgracilla on Twitter.
+That's it: an easy checkbox to mark tasks as complete, that saves the moment and allow for editing, later. Let me know if you have questions about this approach; I'm on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

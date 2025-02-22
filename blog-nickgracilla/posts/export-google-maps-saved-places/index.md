@@ -58,4 +58,4 @@ The confusingly named [Google My Maps](https://www.google.com/maps/about/mymaps/
 
 ***
 
-Questions? Comments? Find me on Twitter/X [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).
+Questions? Comments? Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

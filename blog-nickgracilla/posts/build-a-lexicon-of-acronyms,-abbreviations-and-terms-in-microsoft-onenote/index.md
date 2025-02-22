@@ -33,4 +33,4 @@ Thats it! I can often add ten or so terms a day on a new engagement or the start
 
 ***
 
-Questions? Comments? Find me on Twitter/X [@nickgracilla](https://www.twitter.com/nickgracilla), or on Mastadon [@nickgracilla](http://techhub.social/@nickgracilla).
+Questions? Comments? Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

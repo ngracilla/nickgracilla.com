@@ -47,4 +47,4 @@ Out of the box, Front Matter "just worked." A joy! But there's plenty of room to
 
 Thank you, [Front Matter](https://twitter.com/frontmattercms), for making exactly what I needed!
 
-Questions? Comments? Send me a note on [Mastadon](https://techhub.social/@nickgracilla) or [Twitter](https://twitter.com/nickgracilla).
+Questions? Comments? Send me a note on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

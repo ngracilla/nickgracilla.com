@@ -142,4 +142,4 @@ A key takeaway: this is not like git submodules. You can blow go.mod and go.sum 
 
 ## Up next in the Mastering Hugo Modules series
 
-Working with Hugo modules provides incredible benefits for us as developers. I’ll continue to explore the gains in a series of articles, covering modules in private repos, theme components, speeding up module development time, modules as “functions,” and more.  Feel free to [drop me a note on Twitter](https://twitter.com/nickgracilla) if you have ideas or questions.
+Working with Hugo modules provides incredible benefits for us as developers. I’ll continue to explore the gains in a series of articles, covering modules in private repos, theme components, speeding up module development time, modules as “functions,” and more.  Feel free to reach out on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social) if you have ideas or questions.
