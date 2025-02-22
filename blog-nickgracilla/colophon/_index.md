@@ -32,6 +32,7 @@ Eventually, this is going to tell the story of the construction of this site.
 - Improve hidden pages for XML files
 ### Done
 
+- git ignore `.obsidian/workspace.json`
 - Move mentions to bluesky
 - fix all tagging
 - uses Templater to create a folder and index.md with YAML, including slug
