@@ -19,7 +19,9 @@ Eventually, this is going to tell the story of the construction of this site.
 ## Work plan
 
 ### Things to do
- 
+
+* Displayed tags should do something, no? 
+* consider implementing kepano's colors
 - Consider cleaning up old meta data with a linter
 - Improve mobile navigation, do not include all files
 - check content for broken images, links
