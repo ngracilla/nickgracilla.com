@@ -2,3 +2,4 @@
 .hugo_build.lock
 public/
 .obsidian/workspace.json
+.obsidian/workspace-mobile.json
