@@ -11,3 +11,5 @@
 - excludeSearch: [true|false] / exclude from search index
 - unlisted: [true|false] / exclude from list view
 - linkTitle: a YAML front matter field that defines a short alt title for links and navigation
+
+A simple test change from Working Copy on iPad. 
