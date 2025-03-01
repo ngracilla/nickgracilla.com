@@ -16,6 +16,8 @@ Eventually, this is going to tell the story of the construction of this site.
 - Hextra
 - Obsidian as my CMS
 
+This is a test from Obsidian on iPad, to be syned with Working Copy on iPad. 
+
 ## Work plan
 
 ### Things to do
