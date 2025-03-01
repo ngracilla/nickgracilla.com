@@ -101,6 +101,12 @@ new link format: relative path to file
 
 render-link.html
 
+### Ignore the obsidian workspace
+
+Add `.obsidian/workspace.json` to your `.gitignore` file.
+git rm --cached .obsidian/workspace.json
+
+
 ### Use Templater to generate Notes with YAML front matter and folder structure
 
 

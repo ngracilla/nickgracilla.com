@@ -21,7 +21,7 @@ Eventually, this is going to tell the story of the construction of this site.
 ### Things to do
 
 * Displayed tags should do something, no? 
-* consider implementing kepano's colors
+* consider implementing kepano's [Flexoki](https://stephango.com/flexoki)
 - Consider cleaning up old meta data with a linter
 - Improve mobile navigation, do not include all files
 - check content for broken images, links
