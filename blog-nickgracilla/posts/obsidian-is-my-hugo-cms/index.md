@@ -98,7 +98,7 @@ We'll need to adjust a few default Obsidian configurations:
 
 Next up, we’ll want to clean up links. Obsidian’s internal linking will include the ‘.md’ extension, but we’ll need clean, human readable links for Hugo. Happily, Hugo’s render-link.html provides a vast sea of flexibility in how links are rendered.  Thanks to [this post](https://quantick.dev/posts/obsidian-hugo/), I settled on the following:
 
-```
+```html
 {{- $url := urls.Parse .Destination -}}
 {{- $scheme := $url.Scheme -}}
 
@@ -133,7 +133,7 @@ Now, some work to make things easy.  Given Hugo’s page bundles, I want Obsidia
 
 This is surprisingly tricky, because Templater’s language is a bit tricky, and takes careful reading to understand when a file is created and how to move it.  This works for me: 
 
-```
+```javascript
 <%*
 const folderName = await tp.system.prompt("Enter slug name:");
 if (!folderName) {
