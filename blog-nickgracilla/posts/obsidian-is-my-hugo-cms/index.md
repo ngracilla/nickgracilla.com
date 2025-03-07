@@ -5,7 +5,7 @@ description: The perfect writing app, driving the best static site generator
 tags:
   - static-websites
   - website-development
-date: 2025-02-14
+date: 2025-03-07
 draft: false
 image: 
 layout: 
