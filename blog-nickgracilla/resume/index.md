@@ -10,23 +10,47 @@ slug: resume
 Chicago, IL 60640 USA
 
 ## Profile
-I’m a management and technology consultant with over 20 years of expertise in project management, product development, user experience, and agile team leadership. I have worked in multiple industries, including professional services, research institutions, manufacturing, higher education, and startups.
+With more than 20 years of experience, I drive success in program management, management strategy, product development, and agile team leadership across diverse industries, including life sciences, professional services, research institutions, manufacturing, and higher education.
 
-As a humanities-trained critical thinker with a software engineering background, I demonstrate exceptionally empathetic communication skills. I engage effectively with executives, stakeholders, and engineers. I am passionate about coaching teams to be healthy, happy, and productive.
+I bring a unique blend of humanities training and software engineering expertise to my work, providing both empathetic communication and pointed strategic insight. I excel at bridging the gap between executives, stakeholders, and technical teams—ensuring alignment and delivering results.
 
+I approach every project with curiosity, collaboration, and a people-first mindset: I am passionate about coaching teams to thrive. My colleagues regularly acknowledge and thank me for fostering healthy, happy, high-performing work environments where individuals are empowered to succeed.
 ## Experience
 
-### Senior Consultant, [SEI](https://www.sei.com)
+### SEI Chicago
 
-*09/2022-present*
+[SEI](https://www.sei.com/) is a management consulting firm delivering fresh perspectives and reliable results. We help some of the world’s most recognizable brands solve problems, create opportunity, and achieve more than they could alone. Our capabilities include AI & Technology, Concept to Delivery, Data & Analytics, Security, Risk & Compliance, and Strategy & Operations. Our national team creates no-nonsense solutions grounded in real-world perspectives and expertise.
+#### Principal Consultant, Business & Technology
 
-SEI is a business and technology consulting firm. We're a collaborative team of seasoned problem solvers, approaching every project as leaders in our fields and partners in execution. We support critical client needs in the areas of Data & Analytics, Technology Enablement, Information Security, Strategy & Operations, and Concept to Delivery.
+*October 2024–present*
 
-We're nimble, humble, and driven, offering the quality of local services with the strength of nationwide resources. A 100% employee-owned business, SEI operates offices in Atlanta, Boston, Charlotte, Chicago, Cincinnati, Dallas, Miami, Nashville, New York City, Phoenix, Philadelphia, Seattle, and Washington, D.C.
+For a global $12B pharmaceutical research company, my key achievements include:
 
-#### Global Professional Services Firm, Security Product Implementation Product Owner
+* Orchestrated the delivery of a sensitive data set to a new user group, handling data modeling, validation, refining the business case, and partnering with privacy, legal, and E&C stakeholders to ensure regulatory compliance.
+* Coordinated a competitive readiness initiative, overseeing activities across four functions. Facilitated working session follow-ups, validated and refined roadmaps, led teams to develop and review execution plans.
+* Project-managed a initiative to test a brand’s access and affordability messaging, creating a message bank from approved marketing materials and collaborating with external agencies.
+* Directed a growth strategy initiative to optimize audience targeting via a new DSP integration and on-schedule production deployment.
+* Managed a promotional mix model project, enhancing data stewardship and streamlining quarterly processes for actionable insights.
 
-I managed the implementation of a security initiative for endpoint privilege management, overseeing its progression from a proof of concept to a phase 1 rollout to 4,500 users. I ran design workshops, negotiated objectives and measurable key results, and developed flexible deployment strategies. Collaborating closely with teams across IT, data analytics, security, UX, and change management, I built consensus, fostered alignment, and managed stakeholders. I identified MVPs for solution design and delivery, ensured project progress and created a framework for ongoing implementation. As a coach, I introduced the team to enterprise agile, leading quarterly planning sessions and onboarding members to agile ways of working.
+#### Senior Consultant
+
+*September 2023 - October 2024*
+
+For a global $12B pharmaceutical research company, my key achievements include:
+
+* Guided a cross-functional task force of SMEs to reduce R&D costs in cell and gene therapy programs, developing AI-supported research tools, advising on agile team structures, maintaining project documentation, and crafting a successful proposal for organizational change.
+* Oversaw a program of 25 projects across access and affordability by structuring efforts into initiatives and tactics for alignment and follow-up.
+* Mapped patient treatment journeys for a brand through a data project integrating over 50 factors across five phases using rapid prototyping in R.
+* Provided post-launch support for a brand by leading cross-functional meetings, improving KPI communication, and enhancing analytics visualizations.
+* Developed a PMO document repository incorporating agile methodologies to enhance collaboration with taxonomies and review cycles.
+
+#### Consultant
+
+*September 2022 - September 2023*
+
+Across my client engagements, my key achievements include:
+
+* For a global $12B professional services firm, l led the implementation of an endpoint privilege management initiative, progressing from proof of concept to a phase 1 rollout for 4,500 users. Conducted design workshops, defined measurable objectives, and collaborated with cross-functional teams in Security, IT, UX, Data Analytics, and Change Management to align stakeholders and ensure project success. Implemented enterprise agile practices, facilitating quarterly planning sessions and onboarding team members to agile methodologies.
 
 *Key Skills: Project Management · Solution Implementation · IT Security Operations · Product Owner · Stakeholder Management · Agile Coach*
 
