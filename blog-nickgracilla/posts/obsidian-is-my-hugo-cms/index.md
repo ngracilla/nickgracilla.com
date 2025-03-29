@@ -87,7 +87,7 @@ We'll need to adjust a few default Obsidian configurations:
 
 ### Configure Hugo's link rendering
 
-Next up, we’ll want to clean up links. Obsidian’s internal linking will include the ‘.md’ extension, but we’ll need clean, human readable links for Hugo. Happily, Hugo’s render-link.html provides a vast sea of flexibility in how links are rendered.  Thanks to [this post](https://quantick.dev/posts/obsidian-hugo/), I settled on the following:
+Next up, we’ll want to clean up links. Obsidian’s internal linking will include the ‘.md’ extension, but we’ll need clean, human readable links for Hugo. Happily, Hugo’s render-link.html provides a vast sea of flexibility in how links are rendered.  Thanks to [this post](https://quantick.dev/posts/obsidian-hugo/), I settled on the following, dropped into `layouts/_default/_markup/render-link.html`:
 
 ```html
 {{- $url := urls.Parse .Destination -}}
