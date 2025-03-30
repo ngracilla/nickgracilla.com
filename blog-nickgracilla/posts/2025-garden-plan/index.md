@@ -64,6 +64,33 @@ I have a small private kitchen garden, composed of three Earthboxes on a sunny s
 
 Well, that's the plan in February, anyway, when it's bitterly brisk out and the heart turns to garden dreaming. 
 
+## Update: March 30th seeding
+
+I bought two  Burpee SuperSeed Seed Starting Trays, 36 cells each.  It's a reusable seed starter tray with integrated water system. Seeded:
+### Tray 1: Kitchen Herbs
+
+|       | 1        | 2        | 3        | 4        | 5        | 6        |
+| ----- | -------- | -------- | -------- | -------- | -------- | -------- |
+| **A** | Parsley  | Parsley  | Parsley  | Thyme    | Thyme    | Thyme    |
+| **B** | Savory   | Savory   | Savory   | Chives   | Chives   | Chives   |
+| **C** | Basil    | Basil    | Basil    | Lovage   | Lovage   | Lovage   |
+| **D** | Dill     | Dill     | Dill     | Cilantro | Cilantro | Cilantro |
+| **E** | Marjoram | Marjoram | Marjoram | Rosemary | Rosemary | Rosemary |
+| **F** | Sage     | Sage     | Sage     | Oregano  | Oregano  | Oregano  |
+
+### Tray 2: Chard and others
+
+|       | 1          | 2          | 3          | 4      | 5      | 6      |
+| ----- | ---------- | ---------- | ---------- | ------ | ------ | ------ |
+| **A** | Borage     | Borage     | Borage     | Hyssop | Hyssop | Hyssop |
+| **B** | Borage     | Borage     | Borage     | Hyssop | Hyssop | Hyssop |
+| **C** | Borage     | Borage     | Borage     | Hyssop | Hyssop | Hyssop |
+| **D** | Nasturtium | Nasturtium | Nasturtium | Chard  | Chard  | Chard  |
+| **E** | Nasturtium | Nasturtium | Nasturtium | Chard  | Chard  | Chard  |
+| **F** | Nasturtium | Nasturtium | Nasturtium | Chard  | Chard  | Chard  |
+
+
+
 
 
 [^1]: Colquhoun, 116

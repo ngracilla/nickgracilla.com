@@ -1,5 +1,6 @@
 [
   "templater-obsidian",
   "tag-wrangler",
-  "global-search-and-replace"
+  "global-search-and-replace",
+  "obsidian-git"
 ]
