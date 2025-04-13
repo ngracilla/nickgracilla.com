@@ -89,8 +89,10 @@ I bought two  Burpee SuperSeed Seed Starting Trays, 36 cells each.  It's a reusa
 | **E** | Nasturtium | Nasturtium | Nasturtium | Chard  | Chard  | Chard  |
 | **F** | Nasturtium | Nasturtium | Nasturtium | Chard  | Chard  | Chard  |
 
+## Update: April 13, early spring direct sow
 
+Night temperatures consistently above 40° so decided to do some early direct sowing. Sugar Snap peas and radishes are in. Surprisingly, some fennel is coming back from last year. 
 
-
+![](../../garden-2025-04-13.jpg)
 
 [^1]: Colquhoun, 116
