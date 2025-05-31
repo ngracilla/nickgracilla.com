@@ -43,7 +43,7 @@ I modeled my data by working with a few sample cases — the Lean Six Sigma ter
 
 It's much, much easier to manage multiple notes with an Obsidian template that pre-populates these properties. Draft a note in YAML, drop it in your template folder, and include your data model: 
 
-```yaml
+
 ---
 tags:
   - lexicon
@@ -57,7 +57,8 @@ client:
 pronounciation:
 ---
 
-```
+
+
 
 ### Write
 
