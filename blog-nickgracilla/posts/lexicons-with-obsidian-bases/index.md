@@ -17,7 +17,7 @@ This is the perfect solution for a local knowledge management system to handle a
 
 This was super easy and fun to setup.
 
-{{% steps %}}
+
 
 ## Build a Base for a lexicon
 
@@ -72,7 +72,6 @@ As the Base grows you'll be able to edit directly in the table view! It makes re
 
 The real joy is that a Base view can be embedded in other notes, too.  So my master notes for my certification include a view variation that excludes the domain ("Lean Six Sigma"), Project, Client, etc., filters on domain, and keeps everything relevant.  That's the screenshot above. 
 
-{{% /steps %}}
 
 ## Lessons Learned
 
