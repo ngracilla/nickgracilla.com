@@ -84,6 +84,11 @@ _Owner and principal consultant of user-centered development firm with deep expe
 - **Engineering Management**: SDLC, team processes, onboarding, mentoring, KPIs, 1:1s, happiness
 - **Software Development**: Swift, Ruby, SQL, RSpec, Hugo, HTML/CSS, CI/CD, Heroku, AWS
 
+## Certifications
+
+- **Lean Six Sigma Yellow Belt**: Six Sigma Global Institute
+- **Certified Scrum Product Owner (CSPO)**: Scrum Alliance
+- **Certified ScrumMaster (CSM)**: Scrum Alliance
 ## Education
 
 **Northwestern University**, *Masters of Arts, Department of Philosophy*
