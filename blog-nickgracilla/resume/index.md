@@ -79,10 +79,11 @@ _Owner and principal consultant of user-centered development firm with deep expe
 
 ## Skills
 
-- **Product Management**: customer life cycle, user story specification, prioritization, leadership
+- **Consulting fundamentals**: program leadership, digital transformation, process improvement, change management
+- **Product Management**: product owner, customer life cycle, value stream mapping, prioritization, user story specification
+- **Engineering Management**: team management, agile processes, KPIs, mentoring, conflict resolution, cross-functional communications, executive communications, team happiness
 - **User Experience**: journey mapping, wireframing, prototyping, usability/accessibility, design systems
-- **Engineering Management**: SDLC, team processes, onboarding, mentoring, KPIs, 1:1s, happiness
-- **Software Development**: Swift, Ruby, SQL, RSpec, Hugo, HTML/CSS, CI/CD, Heroku, AWS
+- **Data & Analytics**: Power BI, data visualization, SQL, data pipelines, CI/CD
 
 ## Certifications
 
