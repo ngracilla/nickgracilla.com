@@ -82,3 +82,12 @@ Here's what we found:
 | 51  | New England aster               | Rare use for tea to treat cough                                                       | Symphyotrichum novae-angliae | Aster, Daisy / Asteraceae          |
 | 52  | White vervain                   | Roots/leaves for colds, fever in folk medicine                                        | Verbena urticifolia          | Verbena / Verbenaceae              |
 | 53  | Sweet clover                    | Flowers/leaves for tea/flavoring, coumarin content managed for safety                 | Melilotus spp.               | Legume / Fabaceae                  |
+
+![](hawthorne.jpeg)
+Hawthorne berries — tastes of pear, apple, crabapple
+
+![](poor-mans-pepper.jpeg)
+Poor Man's Pepper: was historically used as pepper!  
+
+![](sea-rocket.jpeg)
+Sea Rocket: pleasantly crunchy, mineral-y
