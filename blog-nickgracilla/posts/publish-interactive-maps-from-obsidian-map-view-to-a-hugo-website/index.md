@@ -1,7 +1,7 @@
 ---
 title: Publish Maps from Obsidian Map View to Hugo
 slug: publish-interactive-maps-from-obsidian-map-view-to-a-hugo-website
-description:
+description: Interactive embedded maps made easy
 tags:
 date: 2025-10-09
 draft: false
