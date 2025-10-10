@@ -1,50 +1,46 @@
 ---
-title: Publish Interactive Maps from Obsidian Map View to a Hugo Website
+title: Publish Maps from Obsidian Map View to Hugo
 slug: publish-interactive-maps-from-obsidian-map-view-to-a-hugo-website
 description:
 tags:
-date: 2025-08-24
-draft: true
+date: 2025-10-09
+draft: false
 image:
 layout:
 excludeSearch: false
 unlisted: false
 ---
+[![Image of Map with Placemarkers](rendered-map.png)](https://www.weekendtripnotes.com/post/iceland-snæfellsnes-peninsula/)
 
-## The big picture
-
-Parse Obsidian Map View embedded geocoded links into a map.geojson support file, using a Python script during Hugo build time
-
-Use Hugo code block overrides to replace the Obsidian markdown Map View code block with appropriate map rendering from Leaflet
-
-Link in Leaflet Javascript into the page header conditionally, for posts that need it
-
-Hide Map View tags with Javascript
+I sorted how to publish my Obsidian notes with an embedded [Obsidian Map View](https://github.com/esm7/obsidian-map-view) map to a Hugo website, using [Obsidian as my site CMS](https://www.nickgracilla.com/posts/obsidian-is-my-hugo-cms/). Here's [an example](https://www.weekendtripnotes.com/post/iceland-snæfellsnes-peninsula/) on my travel blog. 
 
 
+## Requirements
 
+- Environments: locally, I use Obsidian as my text editor and CMS, with a local dev environment to view work in progress; production deployment using [Hugo](https://gohugo.io) as a static site generator, built and hosted at Netlify using [Netlify's Build and Deploy](https://www.netlify.com/platform/core/build/) pipelines. 
+- Use  [Obsidian Map View](https://github.com/esm7/obsidian-map-view) with inline location URLs for location data, including inline tags for categorization and setting marker types.
+- Publish process and build cycle must be uni-directional, from Obsidian markdown and Map View extension content to the Hugo website. Source markdown in Obsidian must never be altered.
+- Website mapping service must be open source and ideally free; compatible with all major desktop and mobile browsers. 
 
+## Overview
 
+1. Have an Obsidian markdown page with Map View inline location URLs and a rendered map. 
+2. Build a map.geojason support file by parsing Map View's geocoded links, using Python. 
+3. Replace Map View's markdown code block with appropriate map rendering code in HTML/JS, using Hugo code block overrides. 
+4. Embed map Javascript into page headers conditionally, for posts that need it. 
+5. Hide Map View tags in the generated web pages, with Javascript. 
 
+## Details
 
-My mapping experience: https://www.nickgracilla.com/posts/how-my-google-maps-collapsed/
+### Environment setup
 
-Using Obsidian as a CMS: https://www.nickgracilla.com/posts/obsidian-is-my-hugo-cms/
+On the Obsidian side, install and configure Map View. Create a note with inline location URLs, inline tags, and a generated map. Happily, this can be anywhere in the text you like. 
 
-Goals: 
-- no changes to markdown, ever
-- one-way publishing: obsidian, processing, website
+On the Hugo website side, I decided on [Leaflet](https://leafletjs.com), an open-source Javascript library for mobile-friendly interactive maps. After much trial and error, I chose [CARTO basemap styles](https://github.com/CartoDB/basemap-styles) for a presentation layer, based on [OpenMapTiles](https://openmaptiles.org/schema/), which uses [OpenStreetMap](www.openstreetmap.org) for its tile layer.  
 
+My major insight was realizing I could drive a Leaflet map with a map.geojson file. So the major lift is to parse the markdown, find the geoencoded links, and built it. I chose Python to do this. 
 
-Obsidian side: 
-1. Install and configure Map View
-2. encode links
-3. generate map
-
-Hugo side: 
-
-1. decided on Leaflet
-2. for any post with geolinks, generate a map.geojson with Python
+### Build a map.geojason in Python
 
 ```python
 
@@ -122,16 +118,22 @@ if __name__ == "__main__":
 
 ```
 
+This will parse through the content directory and generate a map.geojson file for any file that has geo-located links. It will save the map.geojson in the same directory. I use Hugo [Page bundles](https://gohugo.io/content-management/page-bundles/) to associate resources to a page as leafs. I save this as build_geojson.py in my Hugo root directory. 
+### Render Map View's markdown code block
 
-## Replace the Map View code block: 
+Map View embeds its map in markdown using [fenced code blocks](https://gohugo.io/content-management/syntax-highlighting/#fenced-code-blocks), something like this: 
 
-use Hugo's [code block render hooks](https://gohugo.io/render-hooks/code-blocks/) to override the mapview markdown: 
+````markdown
+```mapview 
+{"name":"Default","mapZoom":8,"centerLat":64.9841821,"centerLng":-18.1059013,"query":"","chosenMapSource":0,"autoFit":false,"lock":false,"showLinks":false,"linkColor":"red","markerLabels":"off","embeddedHeight":300}
+```
+````
 
-/layouts/_default/_markup/render-codeblock-mapview.html
+In Hugo, we'll need to replace this with the appropriate HTML to render the Leaflet map instead. Happily, Hugo offers [code block render hooks](https://gohugo.io/render-hooks/code-blocks/) which allow us to override the mapview code block.  
 
+In _/layouts/_default/_markup/render-codeblock-mapview.html_, we'll drop everything needed to render the map — loading the generated map.geojson for data: 
 
 ```html
-
 <div id="map"></div>
     <!-- Leaflet JS -->
     <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
@@ -224,14 +226,11 @@ use Hugo's [code block render hooks](https://gohugo.io/render-hooks/code-blocks/
 
 
 ```
+### Integrate Leaflet into the header
 
-
-
-## integrate Leaflet into the header
+Now, we need some header support to load some resources. Depending on your Hugo theme, there is likely some override for /layouts/ to insert code into the header: 
 
 ```html
-
-
  <!-- dynamic mapping -->
  {{- if isset .Params "locations" }}
     <!-- Leaflet CSS -->
@@ -247,16 +246,19 @@ use Hugo's [code block render hooks](https://gohugo.io/render-hooks/code-blocks/
             margin-top: 20px;
         }
     </style>
-
-
 ```
 
 ### Hide Map View tags
 
+Surprisingly, there's no way in CSS to dynamically hide the Map View tags in markdown, which are rendered as plain text, like this: 
 
+```markdown
+[Reykjavik](geo:64.145981,-21.9422367) tag:city
+```
+
+But it can be done in Javascript. So I add this to the header, too: 
 
 ```html
-
 <!-- parse out tags, if mapping -->
 
 <script>
@@ -272,5 +274,19 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 </script>
-
 ```
+
+### Update Netlify's build cycle
+
+For the last bit, then, I want Netlify to run build_geojson.py each time I publish — each time I push to the repository. It's easy to manage these in a netlify.toml file, also in the root directory: 
+
+```toml
+[build]
+publish = "public"
+command = "python3 build_geojson.py && hugo --gc --minify"
+
+[build.environment]
+HUGO_VERSION = "0.143.1"
+```
+
+And that's it! A working system from Map View markdown to a Hugo website. 
