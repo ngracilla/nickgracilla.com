@@ -1,7 +1,7 @@
 # nickgracilla.com
 
 - hosting: netlify.com (sso with gitlab/nick.gracilla@gmail.com)
-- analytics: beamanalytics.io
+- analytics: simpleanalytics.com
 - repo: https://gitlab.com/nkg-projects/www.nickgracilla.com
 - DNS: Netlify DNS
 - domain name registrar: name.com
@@ -12,4 +12,4 @@
 - unlisted: [true|false] / exclude from list view
 - linkTitle: a YAML front matter field that defines a short alt title for links and navigation
 
-A simple test change from Working Copy on iPad. 
+A simple test change from Working Copy on iPad.
