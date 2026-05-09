@@ -36,7 +36,7 @@ I sorted how to publish my Obsidian notes with an embedded [Obsidian Map View](h
 
 On the Obsidian side, install and configure Map View. Create a note with inline location URLs, inline tags, and a generated map. Happily, this can be anywhere in the text you like. 
 
-On the Hugo website side, I decided on [Leaflet](https://leafletjs.com), an open-source Javascript library for mobile-friendly interactive maps. After much trial and error, I chose [CARTO basemap styles](https://github.com/CartoDB/basemap-styles) for a presentation layer, based on [OpenMapTiles](https://openmaptiles.org/schema/), which uses [OpenStreetMap](www.openstreetmap.org) for its tile layer.  
+On the Hugo website side, I decided on [Leaflet](https://leafletjs.com), an open-source Javascript library for mobile-friendly interactive maps. After much trial and error, I chose [CARTO basemap styles](https://github.com/CartoDB/basemap-styles) for a presentation layer, based on [OpenMapTiles](https://openmaptiles.org/schema/), which uses [OpenStreetMap](https://www.openstreetmap.org) for its tile layer.  
 
 My major insight was realizing I could drive a Leaflet map with a map.geojson file. So the major lift is to parse the markdown, find the geoencoded links, and built it. I chose Python to do this. 
 
