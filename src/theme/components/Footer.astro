@@ -5,7 +5,7 @@ const links = [...site.nav, { label: 'Topics', href: '/tags/' }, ...site.footerL
 ---
 
 <footer>
-	<span>© {new Date().getFullYear()} {site.author}</span>
+	<span>© {new Date().getFullYear()} {site.author} · <em>{site.tagline}</em></span>
 	<nav aria-label="Site">
 		{links.map(({ label, href }) => <a href={href}>{label}</a>)}
 	</nav>

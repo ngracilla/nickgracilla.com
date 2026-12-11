@@ -22,6 +22,16 @@ describe('updated date', () => {
 		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2025);
 	});
 
+	it('skips a commit that only sets a cover or where it crops, even with a blank line', () => {
+		const log = [patch('ccc', '2026-12-11T09:00:00-06:00', '+coverFocus: top', '+'), patch('bbb', '2026-12-10T09:00:00-06:00', '-cover: a.jpg', '+cover: b.jpg'), original].join('\n');
+		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2025);
+	});
+
+	it('skips a commit that only tidies the old categories property', () => {
+		const log = [patch('ccc', '2026-12-11T09:00:00-06:00', '-categories: ', '+categories:'), original].join('\n');
+		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2025);
+	});
+
 	it('counts a commit that edits the text as well', () => {
 		const log = [patch('bbb', '2026-12-10T09:00:00-06:00', '+favorite: 2', '+A new paragraph'), original].join('\n');
 		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2026);

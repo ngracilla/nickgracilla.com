@@ -31,11 +31,15 @@ The site SHALL serve an RSS feed at `/posts/index.xml`, a feed for each tag at `
 - **THEN** it receives a valid feed of published posts
 
 ### Requirement: Colophon
-The colophon at `/colophon/` SHALL describe how the site is made, with sections on typography, design, words, generator, build, hosting and privacy, and photos.
+The colophon at `/colophon/` SHALL describe how the site is made, with sections on typography, design, words, generator, build, hosting and privacy, and photos, and SHALL link to the style guide.
 
 #### Scenario: Accurate photo credit
 - **WHEN** the colophon describes the photos
 - **THEN** it does not claim authorship of images the author did not take
+
+#### Scenario: Link to the style guide
+- **WHEN** a reader opens the colophon
+- **THEN** it links to `/styleguide/`
 
 ### Requirement: Home page
 `/` SHALL show, in order: the introduction written in the vault's home note with the author's photo; the favorite posts under "Highlights"; the three newest listed posts with a link to all posts; and the most used topics, each linking to its tag page. It SHALL NOT list every post.
@@ -77,3 +81,22 @@ Every list of posts (the home page "Highlights" and "Lately", `/posts/`, tag pag
 #### Scenario: Full title elsewhere
 - **WHEN** a post has a short title
 - **THEN** its own page heading, the browser tab, search results and feeds still use the full title
+
+### Requirement: Link previews
+Every page SHALL declare a preview image and the tags that social sites and chat apps read (title, description, address, site name, type, a large-image card, and for posts the publication date). The image SHALL be the site's own image, except a post with a cover, which SHALL use that cover cropped to the preview shape around its `coverFocus`. Preview images MUST be small enough to load quickly (under 1 MB), and MUST have a text description.
+
+#### Scenario: A page without a cover
+- **WHEN** a link to the home page, a list or any page without a cover is shared
+- **THEN** the preview shows the site's image: the mark, the site name and tagline
+
+#### Scenario: A post with a cover
+- **WHEN** a link to a post with a local cover is shared
+- **THEN** the preview shows that cover, cropped to the preview shape with its subject kept in view, and a small site badge
+
+#### Scenario: A post whose cover is a remote address
+- **WHEN** a post's cover is a web address rather than a file in the project
+- **THEN** its preview shows the site's image
+
+#### Scenario: A huge cover
+- **WHEN** a post's cover file is several megabytes
+- **THEN** its preview image is still under 1 MB

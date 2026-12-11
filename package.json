@@ -15,6 +15,7 @@
     "check": "astro check",
     "check:urls": "node scripts/check-urls.mjs",
     "crops": "node scripts/crop-preview.mjs",
+    "identity": "node scripts/identity.mjs",
     "clean": "rm -rf .astro node_modules/.astro dist"
   },
   "dependencies": {

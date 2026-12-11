@@ -10,12 +10,13 @@ const ignoredCommits = () =>
 	));
 
 const COMMIT = /^([0-9a-f]+) (\d{4}-\d\d-\d\dT\S+)$/;
-// Choosing a home page favorite or a list title isn't an edit to the post.
-const LISTING_LINE = /^[+-](favorite|shortTitle):/;
+// Choosing a favorite, a list title or a cover (and where it crops) isn't an edit to the post's text.
+const LISTING_LINE = /^[+-](favorite|shortTitle|cover|coverFocus|categories):/;
+const BLANK_LINE = /^[+-]\s*$/;
 
 /**
  * The newest date in `git log --format="%H %cI" --patch --unified=0` output, skipping ignored
- * commits and commits that only changed the `favorite` or `shortTitle` property.
+ * commits and commits that only changed the `favorite`, `shortTitle`, `cover`, `coverFocus` or old `categories` property (or blank lines).
  */
 export function newestDate(log: string, skip: Set<string>): Date | undefined {
 	const commits: { sha: string; when: string; changed: string[] }[] = [];
@@ -29,9 +30,11 @@ export function newestDate(log: string, skip: Set<string>): Date | undefined {
 		else if (line.startsWith('diff --git')) inHunk = false;
 		else if (inHunk && /^[+-]/.test(line)) commits.at(-1)?.changed.push(line);
 	}
-	const edit = commits.find(
-		({ sha, changed }) => !skip.has(sha) && !(changed.length && changed.every((l) => LISTING_LINE.test(l))),
-	);
+	const edit = commits.find(({ sha, changed }) => {
+		if (skip.has(sha)) return false;
+		const real = changed.filter((l) => !BLANK_LINE.test(l));
+		return !(changed.length && real.every((l) => LISTING_LINE.test(l)));
+	});
 	return edit && new Date(edit.when);
 }
 

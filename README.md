@@ -18,6 +18,7 @@ Node 22.23.4 or later. Run `npm install` once, then:
 | `npm test` | Unit tests |
 | `npm run check` | Type-check |
 | `npm run check:urls` | After a build: confirm every URL the Hugo site served still exists |
+| `npm run identity` | Redraw the favicon, app icons and the site's link-preview image into `public/` (see below) |
 | `npm run clean` | Clear caches and `dist/`, if the dev server looks stale |
 
 ## Writing in Obsidian
@@ -28,7 +29,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 - **Pages:** `about`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
 - **Style guide:** `styleguide/styleguide.md` shows every style and writing feature, linked from the colophon. When you add a content feature (a photo gallery, say), add an example to it **and** an entry to `src/lib/content/features.ts`; a test fails if the guide lacks an example for any listed feature.
 - **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
-- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date.
+- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date. Neither do `shortTitle`, `cover` or `coverFocus`.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
 - **Publish:** set `draft: false`, commit and push to `master`. Netlify builds and deploys it, using the settings in `netlify.toml`.
 
@@ -83,22 +84,27 @@ The build fails, naming the file, on a missing image, a link to a note that does
 ## Code layout
 
 - `src/theme/`: layouts, components and styles. Colors (light and dark), fonts, title softness and widths are in `styles/tokens.css`; a test checks that the colors stay readable. The background gradient is in `styles/base.css`, and the font files are imported in `layouts/Base.astro`.
-- `src/site/`: this site's name, navigation and links (`site.config.ts`), and the commits that "Updated on" dates ignore (`updated-ignore.txt`).
+- `src/site/`: this site's name, tagline, navigation and links (`site.config.ts`), the mark's drawing (`mark.ts`), and the commits that "Updated on" dates ignore (`updated-ignore.txt`).
 - `src/lib/`: reading the vault, feeds, Markdown plugins and build checks.
 - `src/pages/`: one file per kind of page.
 - `public/`: files served as they are (images written as `/img/...` and `/uploads/...`).
+
+## Mark, icons and link previews
+
+The mark is drawn once, in `src/site/mark.ts`. The header draws it inline. Every icon in `public/` (favicons, home-screen and app icons) and the site's link-preview image `public/og/site.jpg` are made from it by `npm run identity`, which also reads the name and tagline in `src/site/site.config.ts`. After changing the mark, the palette, the name or the tagline, run it and commit the files it writes. `site.webmanifest` is written by hand and holds the palette colors.
+
+A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` with a small badge, and made during the build as `/og/<post>.jpg`. Posts with no cover, or a cover that is a web address, share the site image. `npm run crops` shows how a cover crops on a card.
 
 ## Backlog
 
 - **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
 - **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
-- **Logo and favicon.** The icons are still Hextra's defaults.
 - **Mobile navigation.** Revisit how the navbar works on a phone.
 - **Optimize page weight and speed.** Resize large images (some covers are several MB, including on the home page cards) and trim or subset fonts.
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Site statistics page.** Publish data on the site itself: usability, speed of delivery and other metrics (page weight, load times, accessibility scores, size of the site).
 - **AI-use ranking for writing.** A tool that rates how much AI was used in each piece of writing, with the rating shown on the post. Pair it with a blog post on AI writing and how it affects the writing and engineering of this site.
-- **Site unfurl image.** Give the site its own social preview image (the picture shown when a link is shared), separate from the blog posts' images.
+- **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.

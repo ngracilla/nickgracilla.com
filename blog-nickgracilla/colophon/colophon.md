@@ -44,6 +44,10 @@ This redesign grew from [Hextra](https://github.com/imfing/hextra), a Hugo theme
 
 Every typographic style and writing feature the site offers is shown on the [style guide](../styleguide/styleguide.md).
 
+### The mark
+
+The mark is a lotus: five petals, one at the center and a fan on each side, held by an underbrace, the curly bracket turned on its side. Programmers use a brace to open a block; mathematicians to gather things into a set. A field guide does the same. It gathers specific things under one heading. The lotus stands for perseverance and renewal. It is drawn in code, so it takes the site's colors by day and night, and below 32 pixels it drops to three petals so it stays legible in a browser tab.
+
 ## Words
 
 I write in plain-text Markdown using [Obsidian](https://obsidian.md). Each post is a folder holding one note and its pictures. The Templater plugin starts new posts for me, and a single note holds the sign-off you see at the end of each one.
