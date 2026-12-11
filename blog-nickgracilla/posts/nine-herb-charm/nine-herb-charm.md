@@ -1,4 +1,6 @@
 ---
+favorite: 1
+cover: mary.jpg
 title: A modern Hamnet herb garden
 description: What's to learn from an ancient Anglo-Saxon herb charm?
 tags:

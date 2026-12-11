@@ -1,4 +1,5 @@
 ---
+favorite: 2
 categories: ""
 cover: /img/florence-rooftops.jpeg
 date: 2023-03-04T19:15:17.896Z

@@ -1,4 +1,5 @@
 ---
+favorite: 4
 categories: 
 cover: /img/Asarum_canadense_4.jpg
 date: 2023-09-08
