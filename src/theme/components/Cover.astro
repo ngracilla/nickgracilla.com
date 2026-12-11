@@ -4,9 +4,10 @@ import type { ImageMetadata } from 'astro';
 import { imageUrl } from '../../lib/content/format.ts';
 
 /** A post's cover: a file beside the post (published by Astro) or a path under public/. */
-const { cover, ...attrs } = Astro.props as { cover: ImageMetadata | string; class?: string; width?: number; height?: number; loading?: 'lazy' | 'eager' };
+const { cover, focus, ...attrs } = Astro.props as { cover: ImageMetadata | string; focus?: string; class?: string; loading?: 'lazy' | 'eager' };
+const style = focus ? `object-position: ${focus}` : undefined;
 ---
 
 {typeof cover === 'string'
-	? <img src={imageUrl(cover)} alt="" {...attrs} />
-	: <Image src={cover} alt="" {...attrs} />}
+	? <img src={imageUrl(cover)} alt="" style={style} {...attrs} />
+	: <Image src={cover} alt="" style={style} {...attrs} />}

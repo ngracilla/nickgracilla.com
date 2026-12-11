@@ -1,15 +1,19 @@
 ---
 import type { SiteConfig } from '../config.ts';
 const { site } = Astro.props as { site: SiteConfig };
+const links = [...site.nav, { label: 'Topics', href: '/tags/' }, ...site.footerLinks];
 ---
 
 <footer>
-	<p>© {new Date().getFullYear()} {site.author}.</p>
-	<p>{site.footerLinks.map(({ label, href }) => <a href={href}>{label}</a>)}</p>
+	<span>© {new Date().getFullYear()} {site.author}</span>
+	<nav aria-label="Site">
+		{links.map(({ label, href }) => <a href={href}>{label}</a>)}
+	</nav>
 </footer>
 
 <style>
-	footer { border-top: 3px double var(--border); padding: 1.5rem; text-align: center; font-size: 0.875rem; color: var(--text-faint); }
-	p { margin: 0.25rem 0; }
-	a { margin: 0 0.5rem; }
+	footer { border-top: 3px double var(--border); padding: 0.875rem 1rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0.25rem 1.5rem; font-size: 0.875rem; color: var(--text-faint); }
+	nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.25rem; }
+	nav a { color: var(--text-soft); text-decoration: none; padding: 0.25rem 0; }
+	nav a:hover { color: var(--link); text-decoration: underline; }
 </style>

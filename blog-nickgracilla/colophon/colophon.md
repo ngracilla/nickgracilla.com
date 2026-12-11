@@ -9,13 +9,21 @@ Here's what goes into this site: the tools, techniques and design I use to make 
 
 ## Typography
 
-Headings are set in [Fraunces](https://github.com/undercasetype/Fraunces), a soft old-style serif with some personality. Body text is [Source Serif 4](https://github.com/adobe-fonts/source-serif), made for comfortable reading on screens, and code is in [JetBrains Mono](https://www.jetbrains.com/lp/mono/). All three are open source and served from this site, so your browser never has to ask Google or anyone else for them.
+Three typefaces, each chosen for a job. All are open source (SIL Open Font License) and served from this site, so your browser never has to ask Google or anyone else for them.
+
+**Headings: [Fraunces](https://github.com/undercasetype/Fraunces).** Designed by Phaedra Charles and Flora Lucas at Undercase Type, with variable-font engineering by Stephen Nixon, and released in 2020 with support from Google Fonts. It's an "old-style soft-serif" in the spirit of the warm, slightly chubby display faces that were everywhere in the 1970s and had earlier roots in the 1910s and 1920s, such as Windsor, Goudy Old Style, Souvenir and Cooper. The name nods to Fraunces Tavern in New York. What makes it useful is that it's a variable font with axes for weight, optical size, softness and "wonk" (quirky leaning forms in letters like n, m and h). The headings here use its softer end and a medium weight of 525, which is why they feel friendly and don't look severe.
+
+**Body text: [Source Serif 4](https://github.com/adobe-fonts/source-serif).** Designed by Frank Grießhammer at Adobe, first released in 2014 as Source Serif Pro, as a companion to Paul D. Hunt's Source Sans. Its roots are in the 18th-century transitional types of Pierre-Simon Fournier, a Paris punchcutter and type theorist, with the crispness and contrast of that era made sturdy for screens. Version 4 (2021) added an optical size axis, so the letters subtly adjust for caption, text, subhead and display sizes. At 18 pixels it reads like a good paperback.
+
+**Code: [JetBrains Mono](https://www.jetbrains.com/lp/mono/).** Designed by Philipp Nurullin and Konstantin Bulenkov at JetBrains and released in 2020. It was made for people who read code for hours: a tall x-height so letters stay large without widening the column, simple shapes that keep similar characters (1, l and I; 0 and O) distinct, and each character kept to a strict width. It's a deliberately plain counterweight to the more expressive headings.
+
+Together they're a classic pairing: a character-rich face for display, a quiet one for long reading, and a purpose-built one for code.
 
 ## Design
 
-I think of the site as a field guide: careful detail about something specific. Warm paper and rust by day, embers by night, with a faint wash of color that drifts slowly behind the page (it holds still if your device asks for less motion). The site follows your system's light or dark setting, and remembers if you choose otherwise with the toggle at the top.
+I redesigned this site in December 2026 around the concept of a field guide: deep details on specific topics. Warm paper and rust by day, embers by night, with a faint wash of color that drifts slowly behind the page (it holds still if your device asks for less motion). The site follows your system’s light or dark setting, and remembers if you choose otherwise with the toggle at the top.
 
-It's my own theme. Its first version grew out of [Hextra](https://github.com/imfing/hextra), a Hugo theme by Xin that served this site well.
+This redesign grew from [Hextra](https://github.com/imfing/hextra), a Hugo theme by Xin that served this site well in its past incarnations.
 
 ## Words
 

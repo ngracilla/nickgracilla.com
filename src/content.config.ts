@@ -20,6 +20,13 @@ const tags = z
 // (`photo.jpg`), which Astro finds and publishes. Obsidian may write the last without a leading ./
 const localCover = (v: unknown) =>
 	typeof v === 'string' && v && !/^([a-z][a-z0-9+.-]*:|\/|\.)/i.test(v) ? `./${decodeURI(v)}` : v;
+// Where the important part of a cover is, as CSS `object-position`: "top", "center 20%", "30% 15%".
+const coverFocus = z
+	.string()
+	.nullish()
+	.transform((v) => v?.trim() || undefined)
+	.refine((v) => v === undefined || /^[a-z0-9%. -]{1,30}$/i.test(v), 'coverFocus should look like "top", "center 20%" or "30% 15%"');
+
 const isBesideNote = (v: string) => v.startsWith('./') || v.startsWith('../');
 // Astro's image() reads a path string, though its declared type describes the file it returns.
 const cover = (image: ImageFunction) =>
@@ -31,6 +38,7 @@ const note = (image: ImageFunction) => z.object({
 	description: text,
 	tags,
 	cover: cover(image),
+	coverFocus,
 	canonical: text,
 	toc: z.boolean().nullish().transform((v) => v ?? true),
 	draft: flag,

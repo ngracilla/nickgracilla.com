@@ -1,6 +1,7 @@
 ---
 favorite: 1
 cover: mary.jpg
+coverFocus: top
 title: A modern Hamnet herb garden
 description: What's to learn from an ancient Anglo-Saxon herb charm?
 tags:
@@ -14,6 +15,7 @@ unlisted: false
 *Hamnet*, directed by Chloé Zhao and starring Paul Mescal and Jessie Buckley as Will and Agnes, was my introduction to the nine herb charm in ancient Anglo-Saxon traditions. It is a healing practice and symbolic thread throughout the film, foundational to the tragedy as well as Agnes’ return from the hell of grief to the hope of the living as she, and the audience, embrace the dying Hamlet. 
 
 ![](mary.jpg)
+
 My mother was a keen herbalist, with a large stone-and-herb garden and sachets of drying herbs in the attic. I’m an urban gardener with a passion for “interesting,” unusual plants with a culinary bent. In the midst of winter after watching *Hamnet*, I became fascinated with the nine herb charm.  How much of it could I grow, today? What of it holds my culinary interest?
 
 >You’re called _Una_, that most ancient plant.  

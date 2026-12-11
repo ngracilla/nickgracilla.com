@@ -53,7 +53,7 @@ Opacity 0.3 in light, 0.6 in dark. It animates only `transform` (cheap to draw):
 - Headings and site name: Fraunces. Body: Source Serif 4. Code: JetBrains Mono.
 - Body 18px, line height 1.65.
 - Titles (h1–h3, site name): weight 525, color `color-mix(in srgb, var(--bg) 10%, color-mix(in srgb, var(--accent) 35%, var(--text)))`.
-- Section labels ("Start here", "Lately", "Related"): small capitals, letter-spaced, accent color, double rule beneath.
+- Section labels ("Highlights", "Lately", "Related"): small capitals, letter-spaced, accent color, double rule beneath.
 
 Fonts come from the `@fontsource-variable` packages, so the build copies them into the site. All are under the Open Font License.
 - *Alternative: Google Fonts.* Rejected by the author for privacy.

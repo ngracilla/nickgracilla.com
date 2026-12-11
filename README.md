@@ -27,7 +27,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 - **New post:** use the Templater "post" template. It asks for a name and creates `posts/<slug>/<slug>.md` as a draft. The folder name is the URL: `/posts/<slug>/`. Keep the post's images in the same folder, one Markdown file per folder.
 - **Pages:** `about`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
 - **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
-- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Start here" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date.
+- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
 - **Publish:** set `draft: false`, commit and push to `master`. Netlify builds and deploys it, using the settings in `netlify.toml`.
 
@@ -39,6 +39,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
 | `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`) or a path under `public/` (`/img/photo.jpg`). |
+| `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%`. Run `npm run crops -- <post>` to compare options. |
 | `favorite` | A number: shown on the home page, in that order |
 | `draft` | Not published |
 | `unlisted` | Published, but not in lists or feeds |
@@ -92,6 +93,11 @@ The build fails, naming the file, on a missing image, a link to a note that does
 - **Logo and favicon.** The icons are still Hextra's defaults.
 - **Mobile navigation.** Revisit how the navbar works on a phone.
 - **Optimize page weight and speed.** Resize large images (some covers are several MB, including on the home page cards) and trim or subset fonts.
+- **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
+- **Site statistics page.** Publish data on the site itself: usability, speed of delivery and other metrics (page weight, load times, accessibility scores, size of the site).
+- **AI-use ranking for writing.** A tool that rates how much AI was used in each piece of writing, with the rating shown on the post. Pair it with a blog post on AI writing and how it affects the writing and engineering of this site.
+- **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
+- **Short titles for lists.** Some titles are too long. Add an optional short title property, shown on the home page and in every list view (the full title stays on the post itself).
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.

@@ -1,4 +1,5 @@
 ---
+favorite: 3
 categories: 
 cover: /img/takeout-google-maps-saved-places.png
 date: 2023-08-20T15:32:10.345Z
@@ -8,6 +9,7 @@ tags:
   - GIS
 title: Export Google Maps Saved Places Lists
 ---
+favorite: 3
 
 Search for how to export your Google Maps Saved Places Lists, and you'll get a cornucopia of out-of-date suggestions, wrong answers, and frustrating replies. It's not in Google's favor to have this well and clearly documented, and they've done a fine job creating friction for anyone trying to migrate their information out. Fortunately, thanks to [Google Takeout](https://takeout.google.com), it really is possible.
 

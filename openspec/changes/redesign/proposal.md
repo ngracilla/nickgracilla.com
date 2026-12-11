@@ -6,7 +6,7 @@ The Astro site still looks like the documentation theme it came from. Analytics 
 
 - A new "Field guide" look: warm paper colors in light and dark, a slowly drifting background gradient, Fraunces and Source Serif 4 type, softened titles, and syntax-colored code.
 - Fonts are served from the site itself, so readers' browsers contact no font service.
-- **BREAKING**: `/` becomes a home page instead of redirecting to `/posts/`. It shows an introduction, the author's favorite posts ("Start here"), the three latest, and topics.
+- **BREAKING**: `/` becomes a home page instead of redirecting to `/posts/`. It shows an introduction, the author's favorite posts ("Highlights"), the three latest, and topics.
 - Favorites are chosen with a `favorite` number in a post's properties.
 - The post list at `/posts/` becomes compact and grouped by year.
 - Articles get a contents list on phones and related posts.

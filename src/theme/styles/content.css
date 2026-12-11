@@ -5,7 +5,7 @@
 .content h4 { font-size: 1.15rem; margin: 1.5rem 0 0; }
 .content p, .content ul, .content ol, .content table, .content pre, .content blockquote, .content .callout { margin: 1.25rem 0 0; }
 .content li { margin-top: 0.35rem; }
-.content img { display: block; border-radius: 8px; }
+.content img { display: block; border-radius: 8px; margin: 1.75rem 0; }
 .content hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 
 .content blockquote { border-left: 3px solid var(--border); padding-left: 1rem; color: var(--text-soft); font-style: italic; margin-inline: 0; }

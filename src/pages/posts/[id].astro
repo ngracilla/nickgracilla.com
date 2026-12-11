@@ -27,6 +27,13 @@ const { Content, headings } = await render(post);
 const signoff = await getEntry('fragments', 'signoff');
 const Signoff = signoff ? (await render(signoff)).Content : undefined;
 
+// A cover that the post also shows in its own text would appear twice.
+const decode = (v: string) => { try { return decodeURI(v); } catch { return v; } };
+const coverName = (c: unknown) => decode(String(typeof c === 'string' ? c : ((c as { fsPath?: string })?.fsPath ?? (c as { src?: string })?.src ?? ''))).split(/[\\/?]/).filter(Boolean).pop();
+const name = coverName(post.data.cover);
+const body = decode(post.body ?? '');
+const coverInText = Boolean(name) && (body.includes(`/${name}`) || body.includes(`(${name})`) || body.includes(`(./${name})`));
+
 const updated = post.filePath ? lastUpdated(post.filePath) : undefined;
 const showUpdated = updated && updated > post.data.date && formatDate(updated) !== formatDate(post.data.date);
 ---
@@ -48,7 +55,7 @@ const showUpdated = updated && updated > post.data.date && formatDate(updated) !
 			<div data-pagefind-ignore><TagList tags={post.data.tags} /></div>
 			{post.data.toc && <TocInline headings={headings} />}
 			<div class="content">
-				{post.data.cover && <Cover class="cover" cover={post.data.cover} />}
+				{post.data.cover && !coverInText && <Cover class="cover" cover={post.data.cover} />}
 				<Content />
 			</div>
 			{related.length > 0 && (

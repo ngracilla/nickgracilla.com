@@ -127,6 +127,22 @@ I compared four pairings and chose **Fraunces** for headings with **Source Serif
 
 I didn't want to load fonts from Google, which would tell Google about every visit. The fonts are open source, so the site serves its own. They add somewhere around 135 to 175 KB to your first visit.
 
+## Cropping photos without cutting off heads
+
+The first version of the home page cards cut my mom's head off. The cards show a wide strip of each cover, and the browser's default is to crop around the middle. That is fine for a landscape, and bad for a person standing in a portrait-shaped photo.
+
+I looked for a way to crop intelligently and compared the options on real covers from this blog:
+
+![The same photos cropped five ways: center, top, bottom, left and right, plus an automatic pick](crop-options.png)
+
+- **Center** is the default, and it is the one that failed.
+- **Top** keeps heads in snapshots of people, but cuts the tops off buildings and portraits taken close up.
+- **Automatic** (an image library's guess at the most interesting part, which favors skin tones and detail) kept faces in my tests, but it is a guess, and it needs an image-processing step I'm saving for the optimization work.
+
+No single rule won, so I did two things. The cards use a taller 3:2 shape, which crops less to begin with. And each post can say where its subject is, with a `coverFocus` property: `top`, `center 20%`, or `30% 15%`. A small script, `npm run crops -- <post>`, writes a contact sheet like the one above so I can pick by eye. For the herb garden post, `coverFocus: top` was enough.
+
+The lesson: the computer can't tell which part of a photo matters to me, but it can show me the options quickly.
+
 ## After
 
 The home page introduces me, offers a few posts I picked, and stops.

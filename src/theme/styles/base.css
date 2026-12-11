@@ -40,7 +40,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .meta { color: var(--text-faint); font-size: 0.9rem; }
 @media (max-width: 36rem) { .page-title { font-size: 1.9rem; } }
 
-/* Section labels: "Start here", "Lately", "Related", years. */
+/* Section labels: "Highlights", "Lately", "Related", years. */
 .label {
 	font-family: var(--font-heading);
 	font-weight: 700;
