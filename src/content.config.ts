@@ -21,8 +21,9 @@ const tags = z
 const localCover = (v: unknown) =>
 	typeof v === 'string' && v && !/^([a-z][a-z0-9+.-]*:|\/|\.)/i.test(v) ? `./${decodeURI(v)}` : v;
 const isBesideNote = (v: string) => v.startsWith('./') || v.startsWith('../');
+// Astro's image() reads a path string, though its declared type describes the file it returns.
 const cover = (image: ImageFunction) =>
-	z.preprocess(localCover, z.union([z.string().refine(isBesideNote).pipe(image()), text]));
+	z.preprocess(localCover, z.union([z.string().refine(isBesideNote).pipe(image() as unknown as z.ZodType<unknown, string>), text]));
 
 // Unknown properties (left over from earlier CMSs) are ignored.
 const note = (image: ImageFunction) => z.object({
