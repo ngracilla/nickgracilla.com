@@ -16,13 +16,6 @@ Every URL in the live Hugo sitemap SHALL resolve on the new site, except `/categ
 - **WHEN** a reader opens `/posts/my-fathers-house/`
 - **THEN** the post loads
 
-### Requirement: Home redirects to posts
-`/` SHALL redirect to `/posts/`, which SHALL show the introduction and the posts, newest first.
-
-#### Scenario: Visiting the home page
-- **WHEN** a reader opens the domain
-- **THEN** they arrive at the post list
-
 ### Requirement: Tag pages
 Displayed tags SHALL link to a page listing the posts with that tag.
 
@@ -43,3 +36,29 @@ The colophon at `/colophon/` SHALL describe how the site is made, with sections 
 #### Scenario: Accurate photo credit
 - **WHEN** the colophon describes the photos
 - **THEN** it does not claim authorship of images the author did not take
+
+### Requirement: Home page
+`/` SHALL show, in order: the introduction written in the vault's home note with the author's photo; the favorite posts under "Highlights"; the three newest listed posts with a link to all posts; and the most used topics, each linking to its tag page. It SHALL NOT list every post.
+
+#### Scenario: Visiting the domain
+- **WHEN** a reader opens the domain
+- **THEN** they see the home page without being redirected
+
+#### Scenario: Favorites in order
+- **WHEN** posts are marked as favorites 1, 2 and 3
+- **THEN** "Highlights" shows them in that order, each with its title, description and cover image
+
+#### Scenario: Favorite without a cover
+- **WHEN** a favorite post has no cover image
+- **THEN** its card shows a decorative placeholder and lines up with the others
+
+#### Scenario: No favorites
+- **WHEN** no post is marked as a favorite
+- **THEN** the "Highlights" section is left out
+
+### Requirement: Post list by year
+`/posts/` SHALL list every listed post, newest first, under a heading for each year, showing each post's month and title.
+
+#### Scenario: Scanning the archive
+- **WHEN** a reader opens `/posts/`
+- **THEN** all listed posts appear grouped by year

@@ -41,11 +41,11 @@ The repository SHALL state how the site is built, which output is published and 
 - **THEN** Netlify builds that branch with its own settings and gives it a preview address, leaving the live site unchanged
 
 ### Requirement: Serving behavior is preserved
-The deployed site SHALL redirect `/` to `/posts/`, SHALL answer unknown addresses with the site's "not found" page and a 404 status, and SHALL send the security headers the site sent before.
+The deployed site SHALL answer unknown addresses with the site's "not found" page and a 404 status, and SHALL send the security headers the site sent before.
 
 #### Scenario: Home page
 - **WHEN** a reader requests `/`
-- **THEN** they are redirected to `/posts/`
+- **THEN** the home page is served without a redirect
 
 #### Scenario: Unknown address
 - **WHEN** a reader requests an address that does not exist

@@ -28,7 +28,7 @@
 ## 5. Ship
 
 - [x] 5.1 Run tests, type-check, build and URL check, and screenshot home, post list and two posts at phone and desktop widths in both modes; verify no errors or sideways scrolling
-- [ ] 5.2 Push `redesign` and open a pull request (confirm with the author first); verify the Netlify preview builds
-- [ ] 5.3 (Author) Review the preview on a phone and a computer and approve
-- [ ] 5.4 Merge to `master` and push; verify the live site shows the home page at `/` with no redirect, and the feed and old URLs still work
+- [x] 5.2 Push `redesign` and open a pull request (confirm with the author first); verify the Netlify preview builds
+- [x] 5.3 (Author) Review the preview on a phone and a computer and approve
+- [x] 5.4 Merge to `master` and push; verify the live site shows the home page at `/` with no redirect, and the feed and old URLs still work
 - [x] 5.5 Add `coverFocus` so cards crop around the subject (3:2 cards, `npm run crops` contact sheet); document it in the README and the redesign post
