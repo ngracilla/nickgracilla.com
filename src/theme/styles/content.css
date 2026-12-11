@@ -2,7 +2,11 @@
 .content { overflow-wrap: break-word; }
 .content h2 { font-size: 1.6rem; margin: 2.5rem 0 0; padding-bottom: 0.25rem; border-bottom: 3px double var(--border); }
 .content h3 { font-size: 1.35rem; margin: 2rem 0 0; }
-.content h4 { font-size: 1.15rem; margin: 1.5rem 0 0; }
+.content h4 { font-size: 1.125rem; font-weight: 650; margin: 1.5rem 0 0; } /* body size: set apart by weight, not size */
+/* Rarely used: small-caps labels, never smaller than the type around them. */
+.content h5, .content h6 { font-family: var(--font-heading); font-weight: 650; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.08em; line-height: 1.25; color: var(--title); margin: 1.25rem 0 0; }
+.content h5 { font-size: 1.1rem; }
+.content h6 { font-size: 1rem; color: var(--text-soft); }
 .content p, .content ul, .content ol, .content table, .content pre, .content blockquote, .content .callout { margin: 1.25rem 0 0; }
 .content li { margin-top: 0.35rem; }
 .content img { display: block; border-radius: 8px; margin: 1.75rem 0; }
@@ -15,9 +19,9 @@
 .content th, .content td { text-align: left; border-bottom: 1px solid var(--border); padding: 0.4rem 0.8rem; vertical-align: top; }
 .content th { font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.06em; color: var(--link); border-bottom: 3px double var(--border); }
 
-.content :not(pre) > code { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 6px; padding: 0.1em 0.35em; font-size: 0.9em; }
+.content :not(pre) > code { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 6px; padding: 0.1em 0.35em; font-size: 0.85em; }
 .content code { font-family: var(--mono); font-variant-ligatures: none; } /* commands should read as typed */
-.content pre { padding: 1rem; border: 1px solid var(--border); border-radius: 6px; overflow-x: auto; font-size: 0.8rem; line-height: 1.6; background: var(--bg-soft); }
+.content pre { padding: 1rem; border: 1px solid var(--border); border-radius: 6px; overflow-x: auto; font-size: 0.875rem; line-height: 1.6; background: var(--bg-soft); }
 
 .code-block { position: relative; }
 .copy-code { position: absolute; top: 0.5rem; right: 0.5rem; padding: 0.15rem 0.6rem; font-size: 0.75rem; background: var(--card); border: 1px solid var(--border); border-radius: 6px; opacity: 0; }

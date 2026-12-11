@@ -3,7 +3,7 @@ import type { APIRoute } from 'astro';
 import { postsByTag, postUrl, publishedPosts } from '../lib/content/posts.ts';
 
 export const GET: APIRoute = async ({ site }) => {
-	const pages = await getCollection('pages', ({ data }) => !data.draft);
+	const pages = await getCollection('pages', ({ data }) => !data.draft && !data.unlisted);
 	const paths = [
 		'/',
 		'/posts/',

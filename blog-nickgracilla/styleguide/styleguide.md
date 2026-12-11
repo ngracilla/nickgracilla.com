@@ -1,308 +1,305 @@
 ---
 title: Style Guide
-description: 
-tags: 
+description: Every typographic style and content feature on this site, with the Markdown that makes each one.
 date: 2025-02-11
 draft: false
-image: 
-layout: 
 excludeSearch: true
 unlisted: true
 ---
+This page shows what the site can do, in its own fonts and colors. Each example is followed by the Markdown that produces it, so it doubles as a how-to for writing in Obsidian. Switch between light and dark with the toggle at the top to check both.
 
-# Typography style guide
-
-The purpose of this guide is to help you, dear editor, see at a glance the full range of type styling options you have available in Markdown. 
+The page title is the first-level heading. Sections like the ones below are second-level headings.
 
 ## Headings
 
-Headings help users to scan and read a page of text. They are numbered 1 up to 6, and nest logically, much like an outline.
+Headings give a page its outline. The page title is level one and each section is level two, so inside a section you'll use levels three to six.
 
-# First-level heading, [optionally linked](/)
+### Third-level heading, with a [link](https://example.com)
 
-First level headings are often the page title itself. Most content on the page should fall under the first header. Consider starting the page with a second-level heading.
+Third-level headings divide a section into topics.
 
-## Second-level heading, [optionally linked](/)
+#### Fourth-level heading
 
-The header above is an `##` element. More than one may be used per page. Consider using an `##` unless you need a header level of less importance, or as a sub-header to an existing `##` element.
+Fourth-level headings divide a topic.
 
-### Third-level heading, [optionally linked](/)
+##### Fifth-level heading
 
-The header above is an `###` element, which may be used for any form of page-level header which falls below the `##` header in a document's hierarchy.
+###### Sixth-level heading
 
-#### Fourth-level heading, [optionally linked](/)
+Headings that are long enough to wrap onto several lines should still read as one heading, with comfortable space around them when they fall right after another heading.
 
-The header above is an `####` element, which may be used for any form of page-level header which falls below the `###` header in a document hierarchy.
+### A third-level heading that is long enough to wrap onto more than one line on a phone, to check its spacing
+
+#### A fourth-level heading that is also long enough to wrap onto more than one line on a phone
+
+```markdown
+### Third-level heading
+#### Fourth-level heading
+##### Fifth-level heading
+###### Sixth-level heading
+```
+
+## Text
+
+Plain paragraphs are set in the body face at a comfortable measure. You can make text **bold** for strong importance, *italic* for emphasis or a title, and write `inline code` for commands and names. A [link to another site](https://example.com) is colored and underlined, and a [link to another note](../colophon/colophon.md) is written as a relative path to the note, which the build turns into the page's address.
+
+```markdown
+**bold**, *emphasis*, and `inline code`.
+A [link to another site](https://example.com) and a [link to another note](../colophon/colophon.md).
+```
+
+### Footnotes
+
+A footnote marks a source or an aside[^source]. Another one can follow[^aside].
+
+[^source]: Footnotes collect at the bottom of the page and link back to where they were mentioned.
+[^aside]: They can hold more than a citation.
+
+```markdown
+A footnote marks a source or an aside[^source].
+
+[^source]: The note itself goes anywhere in the file, and appears at the bottom.
+```
+
+### Rules
+
+A horizontal rule marks a break, such as a change of scene or a new topic within a section.
 
 ***
 
-Sometimes, headers fall immediately after each other. This section exercises the spacing between headers when there are no paragraphs of copy between them. It also tests for word wrap. 
+The text above and below the line is separated by it.
 
-# First-level heading, [optionally linked](/), that might be long enough to wrap one or many times on a page depending on the page width
+```markdown
+***
+```
 
-## Second-level heading, [optionally linked](/), that might be long enough to wrap one or many times on a page depending on the page width
+## Lists
 
-### Third-level heading, [optionally linked](/), that might be long enough to wrap one or many times on a page depending on the page width
+1. An ordered list numbers its items.
+2. This item has a nested list:
+   1. Nested items are numbered too.
+   2. This one is long enough to show how a wrapped line lines up under its own text, not under the number.
+3. The last item.
 
-#### Fourth-level heading, [optionally linked](/), that might be long enough to wrap one or many times on a page depending on the page width
+- An unordered list uses bullets.
+- This item has a nested list:
+  - A nested bullet.
+  - Another, with a [link](https://example.com).
+- The last item.
 
+```markdown
+1. An ordered list numbers its items.
+2. This item has a nested list:
+   1. Nested items are numbered too.
 
-## Grouping content
+- An unordered list uses bullets.
+- This item has a nested list:
+  - A nested bullet.
+```
 
+## Quotes
 
-#### Steps
+> Don't communicate by sharing memory, share memory by communicating.<br>
+> — <cite>Rob Pike</cite>
+>
+> A quote can run to more than one paragraph, and may contain a [link](https://example.com) or *emphasis*.
+
+```markdown
+> The quoted words.<br>
+> — <cite>Who said it</cite>
+```
+
+## Tables
+
+| Typeface | Used for | Designer |
+| --- | --- | --- |
+| Fraunces | Headings | Undercase Type |
+| Source Serif 4 | Body text | Frank Grießhammer |
+| JetBrains Mono | Code | JetBrains |
+
+```markdown
+| Typeface | Used for |
+| --- | --- |
+| Fraunces | Headings |
+```
+
+## Callouts
+
+Callouts set a point apart. There are five kinds. Add a title after the type to name it, or leave it off to use the type's name.
+
+> [!NOTE]
+> Useful information that readers should know, even when skimming.
+
+> [!TIP]
+> Helpful advice for doing something better or more easily.
+
+> [!IMPORTANT]
+> Key information readers need to reach their goal.
+
+> [!WARNING]
+> Urgent information that helps readers avoid a problem.
+
+> [!CAUTION]
+> A risk or negative outcome of an action.
+
+```markdown
+> [!NOTE]
+> Useful information that readers should know.
+
+> [!WARNING] A title of your own
+> Callouts can have their own titles.
+```
+
+### The short answer
+
+Near the top of a how-to post, give people who searched for it the answer first.
+
+> [!TIP] The short answer
+> Uninstall Homebrew, install it again, then reinstall your tools.
+
+```markdown
+> [!TIP] The short answer
+> Uninstall Homebrew, install it again, then reinstall your tools.
+```
+
+## Numbered steps
+
+Wrap third-level headings between two marker lines to number them. Obsidian hides the markers.
 
 %% steps %%
 
-### Step 1
+### Do the first thing
 
-This is the first step.
+Each step has a heading and the text under it.
 
-### Step 2
+### Do the second thing
 
-This is the second step.
+Steps can hold anything a post can, such as lists, code and images.
 
 %% /steps %%
 
+````markdown
+%% steps %%
 
+### Do the first thing
 
+Each step has a heading and the text under it.
 
-#### Horizontal rule
+### Do the second thing
 
-The `***` element represents a paragraph-level break, e.g. a scene change in a story, or a transition to another topic within a section of a reference book.
+%% /steps %%
+````
 
-***
+## Code
 
-The above line is an example of a horizontal rule.
+Code blocks are colored from the site's palette, in light and dark, and have a copy button. Name the language after the opening fence.
 
-#### Blockquotes, with attribution
+```ts
+interface Post {
+	title: string;
+	shortTitle?: string;
+}
 
-A `>` represents a section that is being quoted from another source.
-
-> Don't communicate by sharing memory, share memory by communicating.<br>
-> — <cite>Rob Pike[^1]</cite>
->
-> Note that blockquotes may contain more than one paragraph. For example, this one. **Note**: blockquotes [may contain a link](/), or *use Markdown syntax*.
-
-[^1]: The above quote is excerpted from Rob Pike's [talk](https://www.youtube.com/watch?v=PAAkCSZUG1c) during Gopherfest, November 18, 2015.
-
-
-#### Footnotes
-
-This is a simple footnote[^1].  This is another footnote[^2].  And this is a named[^note] footnote.  
-
-[^1]: This is the referenced text.
-[^2]: Add 2 spaces at the start of each new line.
-  This lets you write footnotes that span multiple lines.
-[^note]: Named footnotes still appear as numbers, but can make it easier to identify and link references.
-
-
-#### Alerts
-
-Alerts are supported by Hextra and Hugo v0.134.0 or later. 
-
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
-
-> [!TIP]
-> Helpful advice for doing things better or more easily.
-
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
-
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
-
-
-#### Ordered list
-
-Ordered lists are lists that display numbers for each item. 
-
-1. This is an ordered list, [which may contain a link](/)
-2. This is the second item, which contains a sub list
-   1. This is the sub list, which is also ordered, and [which may contain a link](/)
-   2. It has two items.
-   3. This third item is intentionally very long, so that we can see how word wrap will work. This third item is intentionally very long, so that we can see how word wrap will work.
-3. This is the word wrapped primary list item. This is the word wrapped primary list item. This is the word wrapped primary list item. This is the word wrapped primary list item.
-4. This is the final item on this list.
-
-#### Unordered list
-
-Unordered lists are lists that don't require numbering. They may be presented as bulleted lists, or with other line item makers. Here is an example list showing the constituent parts of the British Isles:
-
-* United Kingdom of Great Britain and Northern Ireland:
-  * England
-  * Scotland, [which may contain a link](/)
-  * Wales
-  * Northern Ireland
-* Republic of Ireland
-* Isle of Man, [which may contain a link](/)
-* Channel Islands:
-  * Bailiwick of Guernsey
-  * Bailiwick of Jersey
-
-
-### Tables
-
-| First name | Last name |
-| ---------- | --------- |
-| Max        | Planck    |
-| Marie      | Curie     |
-
-
-
-## Text-level Semantics
-
-There are a number of inline elements you may use anywhere within other elements.
-
-### Links and anchors
-
-Links link text, be that to another page, a named fragment on the current page or any other location on the web. Example:
-
-[Go to the home page](/) or [return to the top of this page](#top).
-
-#### **Bold**, or strong importance
-
-The `**` element is used to denote text with **strong importance**.
-
-#### _Italics_, or stressed emphasis
-
-The `_` element is used to denote text with stressed emphasis, or an academic reference to a text.
-
-You simply _must_ try the negitoro maki!
-
-
-# Code Style Guide
-
-## Mermaid
-
-```mermaid
-sequenceDiagram
-    Alice->>+John: Hello John, how are you?
-    Alice->>+John: John, can you hear me?
-    John-->>-Alice: Hi Alice, I can hear you!
-    John-->>-Alice: I feel great!
+const listTitle = (post: Post) => post.shortTitle || post.title;
 ```
-
-
-
-## Inline backticks:
-
-Here's an example of `inline backtick code` and what that looks like. Often for variables or commands.
-
-
-## Code block with three backticks, yaml specified: 
 
 ```yaml
 title: Style Guide
-description: 
-tags: 
-date: 2025-02-11
+tags:
+  - website-development
 draft: false
-image: 
-layout: 
-excludeSearch: true
-unlisted: true
 ```
 
-## Code block with three backticks, html specified
-
-```html
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Example HTML5 Document</title>
-</head>
-<body>
-  <p>Test</p>
-</body>
-</html>
+```bash
+npm run dev
+npm run build
 ```
 
-## Code block indented with four spaces
-
-    <!doctype html>
-    <html lang="en">
-    <head>
-      <meta charset="utf-8">
-      <title>Example HTML5 Document</title>
-    </head>
-    <body>
-      <p>Test</p>
-    </body>
-    </html>
-
-## Shortcode Highlight
-
 ```html
-<section id="main">
-  <div>
-   <h1 id="title">{{ .Title }}</h1>
-    {{ range .Pages }}
-        {{ .Render "summary"}}
-    {{ end }}
-  </div>
-</section>
+<article class="post">
+  <h1>A title</h1>
+</article>
 ```
 
-## Shortcode Highlight: table option
+````markdown
+```ts
+const answer: number = 42;
+```
+````
 
-```html
-<section id="main">
-  <div>
-   <h1 id="title">{{ .Title }}</h1>
-    {{ range .Pages }}
-        {{ .Render "summary"}}
-    {{ end }}
-  </div>
-</section>
+## Math
+
+Math goes between double dollar signs and is typeset with KaTeX. A single dollar sign stays plain text, so prices like $5 are safe.
+
+$$
+e^{i\pi} + 1 = 0
+$$
+
+```markdown
+$$
+e^{i\pi} + 1 = 0
+$$
 ```
 
-## Go HTML template: Linenos True
+## Diagrams
 
-```html
-<nav id="primary-nav" class="row" role="navigation">
-  {{ if .Site.Menus.main }}
-    <ul class="menu">
-      {{ range .Site.Menus.main }}
-        <li class=""><a class="" href="{{ .URL }}" title="{{ .Name }} page">{{ .Name }}</a></li>
-      {{ end }}
-    </ul>
-    <hr />
-  {{- end -}}
-</nav>
+A code block in the `mermaid` language becomes a diagram. It loads only on pages that have one.
+
+```mermaid
+flowchart LR
+    Write[Write in Obsidian] --> Push[Push to GitHub]
+    Push --> Build[Netlify builds]
+    Build --> Live[Live site]
 ```
 
-## Go HTML template: Linenos False
+````markdown
+```mermaid
+flowchart LR
+    Write --> Push --> Build
+```
+````
 
-```html
-<nav id="primary-nav" class="row" role="navigation">
-  {{ if .Site.Menus.main }}
-    <ul class="menu">
-      {{ range .Site.Menus.main }}
-        <li class=""><a class="" href="{{ .URL }}" title="{{ .Name }} page">{{ .Name }}</a></li>
-      {{ end }}
-    </ul>
-    <hr />
-  {{- end -}}
-</nav>
+## Images
+
+An image in the post's text is rounded and has space around it. Keep a post's images in its folder, or use a path under `public/` such as `/img/photo.jpg`. A missing image fails the build.
+
+![A portrait of the author, as an example image](/img/nick-headshot.jpg)
+
+```markdown
+![Describe the picture](photo.jpg)
+![A picture from public/](/img/photo.jpg)
 ```
 
-## Go HTML template: Linenos Inline
+## Page properties
 
-```html
-<nav id="primary-nav" class="row" role="navigation">
-  {{ if .Site.Menus.main }}
-    <ul class="menu">
-      {{ range .Site.Menus.main }}
-        <li class=""><a class="" href="{{ .URL }}" title="{{ .Name }} page">{{ .Name }}</a></li>
-      {{ end }}
-    </ul>
-    <hr />
-  {{- end -}}
-</nav>
+Properties go at the top of a note, between `---` lines. Anything not listed here is ignored.
+
+| Property | Effect |
+| --- | --- |
+| `title`, `date` | Required for posts; pages need only a title |
+| `description` | Shown in lists and search engines; otherwise the post's opening is used |
+| `shortTitle` | A shorter title for the home page and every list. The post itself, search and feeds keep the full title |
+| `tags` | Each gets a page and a feed, and posts sharing tags are listed as related |
+| `cover` | Image above the post and on its card. Name a file in the post's folder or a path under `public/` |
+| `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%` |
+| `favorite` | A number: shown under Highlights on the home page, in that order |
+| `draft` | Not published |
+| `unlisted` | Published, but not in lists or feeds |
+| `excludeSearch` | Left out of search |
+| `toc: false` | No table of contents |
+
+```yaml
+title: Native plantings for Chicago urban parkways
+shortTitle: Native plants for urban parkways
+description: Once established, native plants thrive without much attention.
+tags:
+  - gardening
+cover: florence.jpg
+coverFocus: top
+favorite: 4
+date: 2023-09-08
+draft: false
+unlisted: false
+excludeSearch: false
+toc: false
 ```

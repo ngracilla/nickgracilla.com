@@ -19,11 +19,30 @@ Three typefaces, each chosen for a job. All are open source (SIL Open Font Licen
 
 Together they're a classic pairing: a character-rich face for display, a quiet one for long reading, and a purpose-built one for code.
 
+### The type scale
+
+Sizes grow in steady steps of about one-fifth (a "minor third" scale), starting from the 18-pixel body text, so each heading is clearly bigger than the level below it without any jarring jumps:
+
+| Level | Size | Notes |
+| --- | --- | --- |
+| Page title (h1) | 38 px, 30 px on a phone | Deliberately a little larger than the scale predicts |
+| Section (h2) | 26 px | With a double rule beneath |
+| Topic (h3) | 22 px | |
+| Sub-topic (h4) | 18 px | The same size as body text, set apart by a bolder weight |
+| h5 and h6 | 18 px and 16 px | Small-capital labels, rarely used |
+| Body text | 18 px | Line height 1.65 |
+| Code | 14 px in blocks, 15 px inline | Sized so an 80-character line fits without scrolling |
+| Footnotes | 14 px | Smaller than body text, never smaller than code blocks |
+
+Other choices follow common practice for reading on screens. Lines run about 55 to 60 characters, inside the 45 to 75 that readers find comfortable. Body text has generous line spacing, headings are set tighter at 1.25, and every heading has more space above than below, so it clearly belongs to the text that follows. The [style guide](../styleguide/styleguide.md) shows every level in use.
+
 ## Design
 
 I redesigned this site in December 2026 around the concept of a field guide: deep details on specific topics. Warm paper and rust by day, embers by night, with a faint wash of color that drifts slowly behind the page (it holds still if your device asks for less motion). The site follows your system’s light or dark setting, and remembers if you choose otherwise with the toggle at the top.
 
 This redesign grew from [Hextra](https://github.com/imfing/hextra), a Hugo theme by Xin that served this site well in its past incarnations.
+
+Every typographic style and writing feature the site offers is shown on the [style guide](../styleguide/styleguide.md).
 
 ## Words
 

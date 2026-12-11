@@ -26,6 +26,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 
 - **New post:** use the Templater "post" template. It asks for a name and creates `posts/<slug>/<slug>.md` as a draft. The folder name is the URL: `/posts/<slug>/`. Keep the post's images in the same folder, one Markdown file per folder.
 - **Pages:** `about`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
+- **Style guide:** `styleguide/styleguide.md` shows every style and writing feature, linked from the colophon. When you add a content feature (a photo gallery, say), add an example to it **and** an entry to `src/lib/content/features.ts`; a test fails if the guide lacks an example for any listed feature.
 - **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
 - **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
@@ -97,6 +98,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Site statistics page.** Publish data on the site itself: usability, speed of delivery and other metrics (page weight, load times, accessibility scores, size of the site).
 - **AI-use ranking for writing.** A tool that rates how much AI was used in each piece of writing, with the rating shown on the post. Pair it with a blog post on AI writing and how it affects the writing and engineering of this site.
+- **Site unfurl image.** Give the site its own social preview image (the picture shown when a link is shared), separate from the blog posts' images.
 - **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
