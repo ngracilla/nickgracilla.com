@@ -87,6 +87,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Check analytics isn't counted twice.** The site includes the Simple Analytics script, and Netlify's Simple Analytics extension may add it too.
+- **Validate the RSS feed.** After the Astro site is deployed, run `/posts/index.xml` through an online feed validator. So far only its structure has been checked locally.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
 
 ## OpenSpec

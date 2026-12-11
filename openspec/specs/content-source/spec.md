@@ -1,0 +1,81 @@
+# content-source Specification
+
+## Purpose
+Defines how the Obsidian vault becomes site content, so the author can keep writing in plain Markdown and trust that mistakes are caught before publishing.
+
+## Requirements
+
+### Requirement: Vault is the content source
+The site SHALL be built from `blog-nickgracilla/` in place. The `templates/` folder MUST NOT be published.
+
+#### Scenario: Post edited in Obsidian
+- **WHEN** the author edits a post in Obsidian and builds
+- **THEN** the change appears with no other file edited
+
+### Requirement: Slug-named post files
+Each post SHALL be `posts/<slug>/<slug>.md` with its images beside it, and the folder name SHALL determine its URL.
+
+#### Scenario: Finding a post
+- **WHEN** the author types part of a slug into Obsidian's Quick Switcher
+- **THEN** the post appears under that name, not as "index"
+
+#### Scenario: New post from template
+- **WHEN** the author creates a post with the Templater template and enters a slug
+- **THEN** a draft is created at `posts/<slug>/<slug>.md`
+
+### Requirement: Forgiving frontmatter
+`title` SHALL be required, and posts SHALL also require `date`. Empty and unrecognized fields MUST NOT fail the build.
+
+#### Scenario: Blank template fields
+- **WHEN** a post has `tags:` and `image:` with no values
+- **THEN** the build succeeds
+
+#### Scenario: Missing title
+- **WHEN** a post has no `title`
+- **THEN** the build fails and names the file
+
+### Requirement: Visibility flags
+Drafts SHALL be left out of production builds. Unlisted posts SHALL be published but left out of listings. Posts marked `excludeSearch` SHALL be left out of search.
+
+#### Scenario: Unlisted post
+- **WHEN** a post has `unlisted: true`
+- **THEN** its URL works and it appears in no post list
+
+### Requirement: Markdown features
+The site SHALL render tables, footnotes, highlighted code, callouts (`> [!NOTE]` and the other GitHub types), math between `$$`, and `mermaid` code blocks as diagrams.
+
+#### Scenario: Callout
+- **WHEN** a post contains a `> [!CAUTION]` block
+- **THEN** it renders as a styled caution box without the marker text
+
+### Requirement: Steps
+Level-three headings between `%% steps %%` and `%% /steps %%` SHALL render as numbered steps, the markers SHALL NOT be visible, and the headings SHALL remain in the table of contents.
+
+#### Scenario: Steps with code
+- **WHEN** a steps section has two headings with code blocks beneath them
+- **THEN** the page shows steps 1 and 2, each with its code
+
+#### Scenario: Unclosed marker
+- **WHEN** `%% steps %%` has no closing marker
+- **THEN** the build fails and names the file
+
+### Requirement: Links between notes
+Relative links to other notes SHALL become links to those pages.
+
+#### Scenario: Broken note link
+- **WHEN** a post links to a note that does not exist or is not published
+- **THEN** the build fails and names the post and link
+
+### Requirement: Missing images fail the build
+Every local image a post refers to MUST exist.
+
+#### Scenario: Missing image
+- **WHEN** a post refers to an image file that is not there
+- **THEN** the build fails and names the post and image
+
+### Requirement: No per-post author
+Posts SHALL NOT need any author field.
+
+#### Scenario: New post
+- **WHEN** a post has no author field
+- **THEN** page metadata and feeds name the site's author

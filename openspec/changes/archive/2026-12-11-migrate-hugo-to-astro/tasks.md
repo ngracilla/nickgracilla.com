@@ -10,9 +10,9 @@
 - [x] 2.2 Record the migration commits for the "Updated on" ignore list; verify the list contains the rename commit
 - [x] 2.3 Replace all shortcodes with Markdown; verify a search for `{{<` and `{{%` finds only examples inside code blocks
 - [x] 2.4 Remove author fields and `slug`; verify a search finds none in frontmatter
-- [ ] 2.5 Replace Bluesky with X on About and remove post-ending Bluesky sentences; (Author) review the diff
-- [ ] 2.6 (Author) Supply or drop the four missing images; verify the image check passes
-- [ ] 2.7 Update the Templater template; (Author) create a test post in Obsidian and verify its path and fields
+- [x] 2.5 Replace Bluesky with X on About and remove post-ending Bluesky sentences; (Author) review the diff
+- [x] 2.6 (Author) Supply or drop the four missing images; verify the image check passes
+- [x] 2.7 Update the Templater template; (Author) create a test post in Obsidian and verify its path and fields
 
 ## 3. Content loading and checks
 
@@ -38,10 +38,10 @@
 
 - [x] 6.1 Rewrite `README.md`: running the site, writing in Obsidian (including steps and the sign-off), code layout, no private account details; verify each command works
 - [x] 6.2 Extend the README's existing Backlog, keeping the real home page item and removing the RSS item once the feed works; move in the open items from the current colophon: Flexoki colors, metadata cleanup, logo/icon, mobile navigation; plus redesign and moving Cloudinary images into the repo
-- [ ] 6.3 Write the colophon, modeled on <https://www.weekendtripnotes.com/colophon/>, describing what was actually built and crediting Hextra; (Author) review, including photo credits
+- [x] 6.3 Write the colophon, modeled on <https://www.weekendtripnotes.com/colophon/>, describing what was actually built and crediting Hextra; (Author) review, including photo credits
 - [x] 6.4 Update `LICENSE` / `CONTENT-LICENSE.md` paths for the new layout; verify they name existing folders
 
 ## 7. Verification
 
-- [ ] 7.1 Run tests, `astro check` and a production build; verify all pass
-- [ ] 7.2 Screenshot key pages from `astro preview` and local Hugo at phone and desktop widths, light and dark; (Author) sign off
+- [x] 7.1 Run tests, `astro check` and a production build; verify all pass
+- [x] 7.2 Screenshot key pages from `astro preview` and local Hugo at phone and desktop widths, light and dark; (Author) sign off
