@@ -5,11 +5,11 @@
 
 ## 2. Preview
 
-- [ ] 2.1 Push `try-astro` and open a pull request to `master` (confirm with the author first); verify the Netlify deploy preview builds and the live site is unchanged
-- [ ] 2.2 Check the preview's `/` redirect, 404, security headers, every URL in the old sitemap, search and images; verify all match the `repository` and `site-pages` specs
-- [ ] 2.3 Check "Updated on" dates on the preview against design decision 5, fixing a shallow checkout if found; verify both sample posts show their old dates
-- [ ] 2.4 Count analytics scripts in the preview's HTML as loaded in a browser; verify exactly one
-- [ ] 2.5 (Author) Look through the preview on a phone and a computer and approve the cutover
+- [x] 2.1 Push `try-astro` and open a pull request to `master` (confirm with the author first); verify the Netlify deploy preview builds and the live site is unchanged
+- [x] 2.2 Check the preview's `/` redirect, 404, security headers, every URL in the old sitemap, search and images; verify all match the `repository` and `site-pages` specs
+- [x] 2.3 Check "Updated on" dates on the preview against design decision 5, fixing a shallow checkout if found; verify both sample posts show their old dates
+- [x] 2.4 Count analytics scripts in the preview's HTML as loaded in a browser; verify exactly one
+- [x] 2.5 (Author) Look through the preview on a phone and a computer and approve the cutover
 
 ## 3. Cut over
 
