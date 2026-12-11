@@ -2,8 +2,6 @@
 
 My blog, projects and resume: [www.nickgracilla.com](https://www.nickgracilla.com). Written in Obsidian, built with [Astro](https://astro.build), hosted on Netlify. The story of how it's made is on the [colophon](https://www.nickgracilla.com/colophon/) (source: `blog-nickgracilla/colophon/colophon.md`).
 
-> **Not live yet.** The Astro site is on the `try-astro` branch. `master` still builds the Hugo site until the cutover.
-
 - Analytics: simpleanalytics.com
 - DNS: Netlify DNS
 - Domain name registrar: name.com
@@ -30,7 +28,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 - **Pages:** `about`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
 - **Post list introduction:** `home/home.md`.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
-- **Publish:** set `draft: false`, commit and push.
+- **Publish:** set `draft: false`, commit and push to `master`. Netlify builds and deploys it, using the settings in `netlify.toml`.
 
 ### Properties
 
@@ -86,8 +84,6 @@ The build fails, naming the file, on a missing image, a link to a note that does
 - **Mobile navigation.** Revisit how the navbar works on a phone.
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
-- **Check analytics isn't counted twice.** The site includes the Simple Analytics script, and Netlify's Simple Analytics extension may add it too.
-- **Validate the RSS feed.** After the Astro site is deployed, run `/posts/index.xml` through an online feed validator. So far only its structure has been checked locally.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
 
 ## OpenSpec

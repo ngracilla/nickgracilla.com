@@ -13,12 +13,12 @@
 
 ## 3. Cut over
 
-- [ ] 3.1 Tag the current `master` as `last-hugo`, fast-forward `master` to `try-astro` and push both; verify the Netlify production deploy succeeds and the pull request shows as merged
-- [ ] 3.2 Repeat the checks from 2.2–2.4 on https://www.nickgracilla.com; verify all pass
-- [ ] 3.3 Run `/posts/index.xml` through an online feed validator; verify it passes
+- [x] 3.1 Tag the current `master` as `last-hugo`, fast-forward `master` to `try-astro` and push both; verify the Netlify production deploy succeeds and the pull request shows as merged
+- [x] 3.2 Repeat the checks from 2.2–2.4 on https://www.nickgracilla.com; verify all pass
+- [x] 3.3 Run `/posts/index.xml` through an online feed validator; verify it passes
 - [ ] 3.4 (Author) In the Netlify dashboard, update the build command to `npm run build` and publish folder to `dist`, and turn off the Simple Analytics extension if it adds a second script; verify a following deploy succeeds
 
 ## 4. Wrap up
 
-- [ ] 4.1 Update `README.md`: remove the "Not live yet" note and the RSS and analytics backlog items; verify no instruction still refers to running Hugo
+- [x] 4.1 Update `README.md`: remove the "Not live yet" note and the RSS and analytics backlog items; verify no instruction still refers to running Hugo
 - [ ] 4.2 Push the README update and delete the `try-astro` branch locally and on GitHub; verify the deploy succeeds and only `master` remains
