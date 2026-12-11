@@ -87,6 +87,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 ## Backlog
 
+- **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
 - **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
 - **Logo and favicon.** The icons are still Hextra's defaults.
 - **Mobile navigation.** Revisit how the navbar works on a phone.
