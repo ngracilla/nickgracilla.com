@@ -1,10 +1,11 @@
 # nickgracilla.com
 
-- hosting: netlify.com (sso with gitlab/nick.gracilla@gmail.com)
+- hosting: Netlify
 - analytics: simpleanalytics.com
-- repo: https://gitlab.com/nkg-projects/www.nickgracilla.com
 - DNS: Netlify DNS
 - domain name registrar: name.com
+
+Code is MIT-licensed (`LICENSE`); posts and photos are all rights reserved (`CONTENT-LICENSE.md`).
 
 ## Running locally
 

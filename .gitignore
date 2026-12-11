@@ -3,4 +3,7 @@
 public/
 # Local only: Netlify can't read asdf's "extended_" version name
 .tool-versions
+# Personal Claude Code permissions
+.claude/settings.json
+.claude/settings.local.json
 blog-nickgracilla/.obsidian/*
