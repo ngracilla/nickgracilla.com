@@ -16,6 +16,9 @@
     "check:urls": "node scripts/check-urls.mjs",
     "crops": "node scripts/crop-preview.mjs",
     "identity": "node scripts/identity.mjs",
+    "audit": "node scripts/audit.mjs",
+    "images": "node scripts/images.mjs",
+    "check:images": "node scripts/images.mjs --check",
     "clean": "rm -rf .astro node_modules/.astro dist"
   },
   "dependencies": {
@@ -35,6 +38,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^26.6.12",
+    "lighthouse": "^13.8.0",
     "pagefind": "^1.6.0",
     "playwright": "^1.66.0",
     "typescript": "^6.0.3",

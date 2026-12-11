@@ -80,6 +80,10 @@ And these help develop it:
 
 The site is plain HTML, generated ahead of time. When I publish, Astro reads the Obsidian vault directly, colors the code samples, typesets the math and writes out static pages. Your browser only runs a few small scripts: search, the theme toggle, copy buttons and, on pages that have them, diagrams. The source is on [GitHub](https://github.com/ngracilla/nickgracilla.com).
 
+## Optimization
+
+I keep the site light: pictures are sized for where they appear, only the letters I use are downloaded as fonts, and the math stylesheet loads only on pages that have math. I check this with [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview), and the results, before and after, are on the [statistics page](/stats/).
+
 ## Hosting and privacy
 
 The site is served by [Netlify](https://www.netlify.com). There are no ads, and visits are counted by [Simple Analytics](https://simpleanalytics.com), which uses no cookies and collects no personal data.

@@ -1,7 +1,8 @@
 // A post's link-preview image: its cover cropped to 1200x630 around `coverFocus`, with a small site badge.
 import type { APIRoute } from 'astro';
 import sharp from 'sharp';
-import { PREVIEW, cropBox, localCoverFile } from '../../lib/identity/preview.ts';
+import { croppedCover } from '../../lib/images/crop.ts';
+import { PREVIEW, localCoverFile } from '../../lib/identity/preview.ts';
 import { publishedPosts, type Post } from '../../lib/content/posts.ts';
 import { tileSvg } from '../../site/mark.ts';
 
@@ -16,16 +17,8 @@ export async function getStaticPaths() {
 export const GET: APIRoute = async ({ props }) => {
 	const { post } = props as { post: Post };
 	const file = localCoverFile(post.data.cover)!;
-	const meta = await sharp(file).metadata();
-	// Phone photos are stored sideways with a note to turn them; the crop is chosen on the turned picture.
-	const turned = (meta.orientation ?? 1) >= 5;
-	const [w, h] = turned ? [meta.height!, meta.width!] : [meta.width!, meta.height!];
-	const box = cropBox(w, h, PREVIEW, post.data.coverFocus);
 	const badge = await sharp(Buffer.from(tileSvg({ size: 72, inset: 0.78 }))).png().toBuffer();
-	const picture = await sharp(file)
-		.rotate()
-		.extract(box)
-		.resize(PREVIEW.width, PREVIEW.height)
+	const picture = await (await croppedCover(file, post.data.coverFocus, PREVIEW))
 		.composite([{ input: badge, left: PREVIEW.width - 72 - 28, top: PREVIEW.height - 72 - 28 }])
 		.toBuffer();
 	let body = picture;

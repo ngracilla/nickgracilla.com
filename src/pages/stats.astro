@@ -1,0 +1,112 @@
+---
+import metrics from '../site/metrics.json';
+import { bytesLabel, compare, msLabel, secondsLabel, type Metric, type Run } from '../lib/content/stats.ts';
+import { site } from '../site/site.config.ts';
+import ScoreGauge from '../theme/components/ScoreGauge.astro';
+import Narrow from '../theme/layouts/Narrow.astro';
+
+const { baseline, latest } = metrics as unknown as { baseline: Run; latest: Run };
+const paths = Object.keys(latest.pages);
+const num = (n: number) => String(n);
+const pair = <K extends 'phone' | 'desktop'>(path: string, form: K, key: keyof Run['pages'][string]['phone'], show: (v: number) => string): Metric =>
+	compare(latest.pages[path][form][key], baseline.pages[path]?.[form]?.[key], show);
+
+const home = latest.pages['/'].phone;
+const homeWas = baseline.pages['/']?.phone;
+const gauges = [
+	['Performance', 'performance'], ['Accessibility', 'accessibility'], ['Best practices', 'bestPractices'], ['SEO', 'seo'],
+] as const;
+// Bars share one scale, the largest baseline value, so the before and after bars can be compared by eye.
+const bars = (key: 'bytes' | 'lcp', show: (v: number) => string) => {
+	const top = Math.max(...paths.flatMap((p) => [latest.pages[p].phone[key], baseline.pages[p]?.phone[key] ?? 0]));
+	return paths.map((path) => {
+		const now = latest.pages[path].phone[key];
+		const before = baseline.pages[path]?.phone[key];
+		return { path, name: latest.pages[path].name, now, nowText: show(now), before, beforeText: before === undefined ? undefined : show(before), nowPct: (now / top) * 100, beforePct: before === undefined ? 0 : (before / top) * 100 };
+	});
+};
+const weight = bars('bytes', bytesLabel);
+const paint = bars('lcp', secondsLabel);
+---
+
+<Narrow site={site} title="Site statistics" description="How fast and accessible this site is, measured with Lighthouse.">
+	<h1 class="page-title">Site statistics</h1>
+	<div class="content">
+		<p>How this site performs. Speed and quality are measured with <a href="https://developer.chrome.com/docs/lighthouse/overview">Lighthouse</a> on a handful of pages, on its phone settings (a mid-range phone on a slow connection) and its desktop settings. The latest run was on {latest.date} with Lighthouse {latest.lighthouse}. Where a figure has changed since the first run on {baseline.date}, before this site's images and fonts were slimmed down, the earlier figure is shown as “was”.</p>
+
+		<p>These are lab measurements, made on my computer against a copy of the site. They show how the pages are built, not how fast they were for any particular visitor.</p>
+
+		<h2>At a glance</h2>
+		<h3>The home page</h3>
+		<p>Scores out of 100, on phone settings.</p>
+		<div class="gauges">
+			{gauges.map(([label, key]) => <ScoreGauge label={label} score={home[key]} was={homeWas?.[key]} />)}
+		</div>
+
+		{[['Weight of each page', weight, 'What each page downloads with an empty cache, before optimization and now. Shorter is better.'], ['Time to the main content', paint, 'How long the main picture or heading takes to appear (largest contentful paint) on phone settings, before optimization and now. Shorter is better.']].map(([title, rows, note]) => (
+			<>
+				<h3>{title}</h3>
+				<p>{note}</p>
+				<p class="key" aria-hidden="true"><span class="swatch before"></span> Before optimization <span class="swatch now"></span> Current</p>
+				<ul class="bars">
+					{(rows as typeof weight).map((row) => (
+						<li>
+							<span class="name">{row.name}</span>
+							<span class="pair" role="img" aria-label={`${row.name}: ${row.nowText}${row.beforeText && row.beforeText !== row.nowText ? `, was ${row.beforeText}` : ''}`}>
+								{row.beforeText && row.beforeText !== row.nowText && <span class="bar before" style={`--p: ${Math.max(row.beforePct, 0.8)}`}><em>{row.beforeText}</em></span>}
+								<span class="bar now" style={`--p: ${Math.max(row.nowPct, 0.8)}`}><em>{row.nowText}</em></span>
+							</span>
+						</li>
+					))}
+				</ul>
+			</>
+		))}
+
+		<h2>Scores</h2>
+		<p>Out of 100. Higher is better.</p>
+		<table>
+			<thead><tr><th>Page</th><th>Performance, phone</th><th>Performance, desktop</th><th>Accessibility</th><th>Best practices</th><th>SEO</th></tr></thead>
+			<tbody>
+				{paths.map((path) => {
+					const cells = [pair(path, 'phone', 'performance', num), pair(path, 'desktop', 'performance', num), pair(path, 'desktop', 'accessibility', num), pair(path, 'desktop', 'bestPractices', num), pair(path, 'desktop', 'seo', num)];
+					return <tr><td><a href={path}>{latest.pages[path].name}</a></td>{cells.map((c) => <td>{c.latest}{c.was && <small> (was {c.was})</small>}</td>)}</tr>;
+				})}
+			</tbody>
+		</table>
+
+		<h2>Weight and loading</h2>
+		<p>Phone settings. “Weight” is everything the page downloads with an empty cache. The main picture or heading appears at “largest contentful paint”; “blocking time” and “layout shift” measure how much the page stalls or jumps while it loads.</p>
+		<table>
+			<thead><tr><th>Page</th><th>Weight</th><th>Requests</th><th>Largest contentful paint</th><th>Blocking time</th><th>Layout shift</th></tr></thead>
+			<tbody>
+				{paths.map((path) => {
+					const cells = [pair(path, 'phone', 'bytes', bytesLabel), pair(path, 'phone', 'requests', num), pair(path, 'phone', 'lcp', secondsLabel), pair(path, 'phone', 'tbt', msLabel), pair(path, 'phone', 'cls', (v) => v.toFixed(2))];
+					return <tr><td><a href={path}>{latest.pages[path].name}</a></td>{cells.map((c) => <td>{c.latest}{c.was && <small> (was {c.was})</small>}</td>)}</tr>;
+				})}
+			</tbody>
+		</table>
+
+		<p>Scores come from the last run of <code>npm run audit</code>.</p>
+	</div>
+</Narrow>
+
+<style>
+	:global(:root) { --good: #1a7f4b; --ok: #a85d00; --bad: #b3261e; }
+	:global([data-theme='dark']) { --good: #5cc58a; --ok: #e0a04a; --bad: #ef7b72; }
+	.gauges { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 1.25rem 0; }
+	.bars, .key { font-family: var(--font-sans); }
+	.bars { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.85rem; }
+	.bars li { display: grid; grid-template-columns: 11rem 1fr; gap: 0.25rem 1rem; align-items: center; }
+	.name { font-size: 0.95rem; color: var(--text-soft); line-height: 1.3; }
+	.pair { display: grid; gap: 0.25rem; }
+	.bar { display: block; width: calc(var(--p) * (100% - 4.75rem) / 100); height: 1.1rem; border-radius: 2px; position: relative; min-width: 3px; }
+	.bar em { position: absolute; left: calc(100% + 0.4rem); top: 50%; transform: translateY(-50%); font-style: normal; font-size: 0.85rem; white-space: nowrap; color: var(--text-soft); font-variant-numeric: tabular-nums; }
+	.bar.before, .swatch.before { background: color-mix(in srgb, var(--text-faint) 55%, transparent); }
+	.bar.now, .swatch.now { background: var(--link); }
+	.key { font-size: 0.9rem; color: var(--text-soft); margin: 0.5rem 0 0; }
+	.swatch { display: inline-block; width: 0.9rem; height: 0.9rem; border-radius: 2px; vertical-align: -0.1rem; margin-left: 0.75rem; }
+	.swatch.before { margin-left: 0; }
+	@media (max-width: 36rem) { .bars li { grid-template-columns: 1fr; } }
+	small { color: var(--text-faint); white-space: nowrap; }
+	td, th { font-variant-numeric: tabular-nums; }
+</style>

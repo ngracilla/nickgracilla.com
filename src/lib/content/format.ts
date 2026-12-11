@@ -50,3 +50,6 @@ export function imageUrl(path: string): string {
 		return encodeURI(path);
 	}
 }
+
+/** Whether a note contains math (written `$$...$$`), the only thing that needs the math stylesheet. */
+export const hasMath = (body = ''): boolean => body.includes('$$');

@@ -2,12 +2,32 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { imageUrl } from '../../lib/content/format.ts';
+import { localCoverFile } from '../../lib/identity/preview.ts';
+import { pictureSize } from '../../lib/images/crop.ts';
+import { CARD, POST_WIDTH } from '../../lib/images/limits.ts';
 
-/** A post's cover: a file beside the post (published by Astro) or a path under public/. */
-const { cover, focus, ...attrs } = Astro.props as { cover: ImageMetadata | string; focus?: string; class?: string; loading?: 'lazy' | 'eager' };
+/**
+ * A post's cover: a file beside the post (sized and published by Astro) or a path under public/.
+ * On a card (`card` is the post's id) it is made at card size; on the post page it is limited to the reading column.
+ * Every image declares its dimensions so the page does not jump as it loads.
+ */
+const { cover, focus, card, ...attrs } = Astro.props as { cover: ImageMetadata | string; focus?: string; card?: string; class?: string; loading?: 'lazy' | 'eager' };
 const style = focus ? `object-position: ${focus}` : undefined;
+
+let src: string | undefined;
+let size: { width: number; height: number } = { width: CARD.width, height: CARD.height };
+if (typeof cover === 'string') {
+	const file = localCoverFile(cover);
+	if (card && file) src = `/card/${card}.webp`;
+	else {
+		src = imageUrl(cover);
+		if (file) size = await pictureSize(file);
+	}
+}
 ---
 
 {typeof cover === 'string'
-	? <img src={imageUrl(cover)} alt="" style={style} {...attrs} />
-	: <Image src={cover} alt="" style={style} {...attrs} />}
+	? <img src={src} alt="" width={size.width} height={size.height} decoding="async" style={style} {...attrs} />
+	: card
+		? <Image src={cover} alt="" width={CARD.width} height={CARD.height} decoding="async" style={style} {...attrs} />
+		: <Image src={cover} alt="" width={Math.min(cover.width, POST_WIDTH)} decoding="async" style={style} {...attrs} />}

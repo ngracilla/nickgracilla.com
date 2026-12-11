@@ -1,0 +1,28 @@
+---
+/** A Lighthouse-style score ring: green at 90 and above, orange from 50, red below. Drawn as SVG, so no script is needed. */
+const { score, label, was } = Astro.props as { score: number; label: string; was?: number };
+const R = 34;
+const C = 2 * Math.PI * R;
+const level = score >= 90 ? 'good' : score >= 50 ? 'ok' : 'bad';
+---
+
+<figure class={`gauge ${level}`} aria-label={`${label}: ${score} out of 100${was !== undefined && was !== score ? `, was ${was}` : ''}`}>
+	<svg viewBox="0 0 80 80" aria-hidden="true">
+		<circle class="track" cx="40" cy="40" r={R} />
+		<circle class="value" cx="40" cy="40" r={R} stroke-dasharray={`${(score / 100) * C} ${C}`} transform="rotate(-90 40 40)" />
+		<text x="40" y="40" text-anchor="middle" dominant-baseline="central">{score}</text>
+	</svg>
+	<figcaption>{label}{was !== undefined && was !== score && <small>was {was}</small>}</figcaption>
+</figure>
+
+<style>
+	.gauge { --c: var(--good); margin: 0; display: grid; justify-items: center; gap: 0.35rem; width: 6.5rem; }
+	.gauge.ok { --c: var(--ok); }
+	.gauge.bad { --c: var(--bad); }
+	svg { width: 5rem; height: 5rem; }
+	.track { fill: color-mix(in srgb, var(--c) 10%, transparent); stroke: color-mix(in srgb, var(--c) 22%, transparent); stroke-width: 6; }
+	.value { fill: none; stroke: var(--c); stroke-width: 6; stroke-linecap: round; }
+	text { fill: var(--c); font: 600 26px var(--font-sans); }
+	figcaption { font-family: var(--font-sans); font-size: 0.9rem; text-align: center; color: var(--text-soft); line-height: 1.25; }
+	small { display: block; font-size: 0.8rem; color: var(--text-faint); }
+</style>

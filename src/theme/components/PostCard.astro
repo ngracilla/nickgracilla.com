@@ -8,7 +8,7 @@ const { post } = Astro.props as { post: Post };
 
 <a class="card" href={postUrl(post)}>
 	{post.data.cover
-		? <Cover cover={post.data.cover} focus={post.data.coverFocus} loading="lazy" />
+		? <Cover cover={post.data.cover} focus={post.data.coverFocus} card={post.id} loading="lazy" />
 		: <span class="placeholder" aria-hidden="true">❦</span>}
 	<h3>{listTitle(post)}</h3>
 	<p>{summary(post)}</p>

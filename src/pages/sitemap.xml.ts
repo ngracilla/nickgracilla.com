@@ -9,6 +9,7 @@ export const GET: APIRoute = async ({ site }) => {
 		'/posts/',
 		...(await publishedPosts()).map(postUrl),
 		...pages.map((page) => `/${page.id}/`),
+		'/stats/',
 		'/tags/',
 		...[...(await postsByTag()).keys()].map((tag) => `/tags/${tag}/`),
 	];

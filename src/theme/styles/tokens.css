@@ -37,6 +37,8 @@
 	--nav-bg: color-mix(in srgb, var(--bg) 82%, transparent);
 
 	--font: 'Source Serif 4 Variable', Charter, Georgia, serif;
+	/* For charts and figures only: the system's own sans-serif, so nothing is downloaded. */
+	--font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 	--font-heading: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
 	--mono: 'JetBrains Mono Variable', ui-monospace, Menlo, Consolas, monospace;
 	--measure: 44rem;

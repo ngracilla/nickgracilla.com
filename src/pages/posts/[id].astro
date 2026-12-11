@@ -1,6 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
-import { formatDate } from '../../lib/content/format.ts';
+import { formatDate, hasMath } from '../../lib/content/format.ts';
 import { listedPosts, publishedPosts, summary, type Post } from '../../lib/content/posts.ts';
 import { previewFor } from '../../lib/identity/preview.ts';
 import { relatedPosts } from '../../lib/content/select.ts';
@@ -47,6 +47,7 @@ const showUpdated = updated && updated > post.data.date && formatDate(updated) !
 	noindex={post.data.noindex}
 	preview={previewFor({ id: post.id, title: post.data.title, cover: post.data.cover }, site)}
 	published={post.data.date}
+	math={hasMath(post.body)}
 >
 	<WithToc headings={post.data.toc ? headings : []}>
 		<article data-pagefind-body={post.data.excludeSearch ? undefined : true}>
