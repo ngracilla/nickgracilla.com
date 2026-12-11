@@ -1,0 +1,116 @@
+---
+title: Redesigning this site for people who came for one thing
+description: What my analytics told me about who reads this site, what I decided to optimize for, and how I chose a new look.
+tags:
+  - website-development
+  - user-experience
+date: 2026-12-11
+draft: true
+cover:
+excludeSearch: false
+unlisted: false
+---
+I recently moved this site from Hugo to Astro. The move kept the old look on purpose: change the engine first, then the paint. Now it's time for the paint.
+
+Before choosing colors, I wanted to know who I'm designing for.
+
+## What the analytics said
+
+I count visits with [Simple Analytics](https://simpleanalytics.com), which uses no cookies. Here's the month from November 12 to December 11, 2026:
+
+| | |
+| --- | --- |
+| Visitors | 616 |
+| Pageviews | 727 |
+| Average time on page | 40 seconds |
+
+Where people came from:
+
+| Source | Visitors |
+| --- | --- |
+| Google | 390 |
+| Direct | 166 |
+| DuckDuckGo | 25 |
+| Yahoo | 11 |
+| Bing | 9 |
+| Yandex | 6 |
+
+About seven in ten came from a search engine, and the average visitor saw barely more than one page.
+
+And what they read:
+
+| Post | Views |
+| --- | --- |
+| [Bookclub dinner ideas for The Correspondent](../book-club-dinner-ideas-for-the-correspondent/book-club-dinner-ideas-for-the-correspondent.md) | 184 |
+| [Fix "Bad CPU type in executable" on an M3 MacBook Pro](../fix-bad-cpu-type-in-executable-on-an-m3-macbook-pro/fix-bad-cpu-type-in-executable-on-an-m3-macbook-pro.md) | 70 |
+| [Master the Reminder app for weekly planning](../master-reminder-app-on-mac/master-reminder-app-on-mac.md) | 65 |
+| The list of all posts | 62 |
+| [Samsung killed TV Ambient Mode](../samsung-enshittification/samsung-enshittification.md) | 62 |
+| [Export Google Maps saved places](../export-google-maps-saved-places/export-google-maps-saved-places.md) | 51 |
+| [Native plantings for Chicago urban parkways](../illinois-native-groundcover-plants/illinois-native-groundcover-plants.md) | 50 |
+| [Common names of fish in Italian](../common-names-of-fish-in-italian/common-names-of-fish-in-italian.md) | 27 |
+| [Six video resources for Italian diction training](../resources-for-italian-diction-training/resources-for-italian-diction-training.md) | 26 |
+| [Master new terminology with Obsidian Bases](../lexicons-with-obsidian-bases/lexicons-with-obsidian-bases.md) | 14 |
+
+Dinner for a book club, a stubborn laptop, what to plant between the sidewalk and the street. People come here looking for deep information about something obscure.
+
+## What I'm optimizing for
+
+**The searcher gets a good answer.** Someone with a specific question should be able to tell they're in the right place, find the part they need, and see whether it's still current. That means:
+
+- a short answer near the top of how-to posts
+- a table of contents that works on a phone (today it disappears on small screens)
+- related posts, when there's something related
+
+**What I'm not optimizing for:** a second pageview. If you got what you came for, wonderful. Related posts are there to be useful, not to keep you here.
+
+**A home page that feels like me.** Few visitors see it, and I still want it to be good. It will introduce me, show a handful of posts that I've picked by hand, and list only the most recent ones. No endless scroll of everything I've ever written, and no "most popular" list assembled by a script.
+
+**It should look like mine.** And clearly different from my other site, [Weekend Trip Notes](https://www.weekendtripnotes.com).
+
+## Where I started
+
+Clean, quiet, and recognizably a documentation theme.
+
+![The old list of posts: a headline, a callout, and widely spaced titles, each with a "Read more" link](before-post-list.png)
+
+![An old article page, with a table of contents on the right](before-article.png)
+
+![The old list of posts on a phone, where the headline takes three lines](before-phone.png)
+
+## Three directions
+
+I mocked up the same home page three ways.
+
+### Field guide
+
+A naturalist's handbook: cream paper, leaf green, serif headings, photos with captions.
+
+![Field guide mockup: cream background, a round portrait, and four posts as captioned cards](mockup-field-guide.png)
+
+### Trattoria
+
+A good printed menu: warm white, tomato red, an elegant serif and lots of air.
+
+![Trattoria mockup: centered type, an arched portrait, and posts listed like courses on a menu](mockup-trattoria.png)
+
+### Workbench
+
+A well-kept notebook: inky tones, monospace details, dense and practical.
+
+![Workbench mockup: compact monospace labels and a tight list of pinned posts](mockup-workbench.png)
+
+## What I chose
+
+**Field guide.** A field guide is careful detail about something specific, which is what people come here for, whether it's a groundcover, a fish or an error message. It also gives my photos the most room.
+
+Trattoria had the most personality, but my favorite posts took up a whole screen and the photos disappeared. Workbench got to the answer fastest, but it could have been anyone's developer blog.
+
+![The Field guide direction on a phone, with the short answer and table of contents above the article](mockup-field-guide-phone.png)
+
+Two things still to do: color the code samples, which the mockups left plain, and keep adjusting the palette until it feels right.
+
+## After
+
+> [!NOTE]
+> To write once the new design is live: screenshots, the final colors, and what changed along the way.
