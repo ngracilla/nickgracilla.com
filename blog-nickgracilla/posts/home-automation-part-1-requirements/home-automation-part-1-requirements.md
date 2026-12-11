@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/Lake%20Superior%20Railroad%20Museum.jpg
+cover: lake-superior-railroad-museum.jpg
 date: 2023-12-01T14:08:25.572Z
 description: Could I build a reliable, open home automation system?
 draft: false

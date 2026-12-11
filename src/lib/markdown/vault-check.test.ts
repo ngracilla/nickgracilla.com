@@ -1,7 +1,9 @@
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
+import sharp from 'sharp';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { pictureWarnings } from '../images/warnings.ts';
 import { resolveNoteLink } from './references.ts';
 import { checkVault } from './vault-check.ts';
 
@@ -18,11 +20,11 @@ const check = (production = true) =>
 	checkVault(join(root, 'vault'), { publicDir: join(root, 'public'), production }).map((p) => `${p.note} ${p.message}`);
 
 describe('vault check', () => {
-	it('passes when images and links exist', () => {
-		post('a', '![](photo%201.jpg)\n![](/img/Map.png)\n![](https://example.com/x.png)\n[b](../b/b.md)');
+	it('passes when pictures are beside the note and links exist', () => {
+		post('a', '![](photo%201.jpg)\n![](data:image/gif;base64,R0lGOD)\n[b](../b/b.md)\n[web](https://example.com)', 'cover: cover.jpg\n');
 		post('b', 'Hi');
 		write('vault/posts/a/photo 1.jpg');
-		write('public/img/Map.png');
+		write('vault/posts/a/cover.jpg');
 		expect(check()).toEqual([]);
 	});
 
@@ -32,9 +34,44 @@ describe('vault check', () => {
 	});
 
 	it('requires exact letter case, and checks covers', () => {
+		write('vault/posts/a/Map.png');
+		post('a', 'Hi', 'cover: map.png\n');
+		expect(check()[0]).toContain('missing image: map.png');
+	});
+
+	it('rejects a picture written as a site path, in text, as HTML, and as cover or photo', () => {
 		write('public/img/Map.png');
-		post('a', 'Hi', 'cover: /img/map.png\n');
-		expect(check()[0]).toContain('missing image: /img/map.png');
+		post('a', '![](/img/Map.png)\n\n<img src="/uploads/x.png" alt="">', 'cover: /img/Map.png\nphoto: /img/Map.png\n');
+		const problems = check();
+		expect(problems.filter((p) => p.includes('by a site path'))).toHaveLength(4);
+		expect(problems[0]).toContain("Pictures belong in the post's folder");
+	});
+
+	it('rejects a picture from the web, in text, as HTML, and as a cover', () => {
+		post('a', '![](https://res.cloudinary.com/x/y.png)\n\n<img src="//cdn.example.com/z.png">', 'cover: https://example.com/c.jpg\n');
+		const problems = check();
+		expect(problems.filter((p) => p.includes('picture from the web'))).toHaveLength(3);
+	});
+
+	it('leaves pictures inside code blocks alone', () => {
+		post('a', '```markdown\n![](/img/example.png)\n```');
+		expect(check()).toEqual([]);
+	});
+
+	it('rejects pictures in public/ except the site\'s own files', () => {
+		post('a', 'Hi');
+		write('public/img/old.jpg');
+		write('public/uploads/x.png');
+		write('public/favicon.svg');
+		write('public/favicon-32x32.png');
+		write('public/apple-touch-icon.png');
+		write('public/android-chrome-192x192.png');
+		write('public/og/site.jpg');
+		write('public/robots.txt');
+		const problems = check();
+		expect(problems).toHaveLength(2);
+		expect(problems.join('\n')).toContain('public/img/old.jpg is a picture in public/');
+		expect(problems.join('\n')).toContain('public/uploads/x.png');
 	});
 
 	it('reports a link to a note that does not exist', () => {
@@ -69,5 +106,25 @@ describe('note links', () => {
 		expect(resolveNoteLink('about/about.md', '../resume/resume.md#Work%20History', () => true)).toMatchObject({
 			href: '/resume/#work-history',
 		});
+	});
+});
+
+describe('picture warnings', () => {
+	it('names a picture wider than 1600 px and one heavy full-color PNG, and leaves sized pictures alone', async () => {
+		const png = (width: number, height: number, noise = false) =>
+			sharp({ create: { width, height, channels: 3, background: '#336699' } }).png().toBuffer().then(async (flat) => {
+				if (!noise) return flat;
+				const raw = Buffer.alloc(width * height * 3);
+				for (let i = 0; i < raw.length; i++) raw[i] = (i * 2654435761) >>> 24;
+				return sharp(raw, { raw: { width, height, channels: 3 } }).png({ compressionLevel: 0 }).toBuffer();
+			});
+		write('vault/posts/a/a.md', '---\ntitle: A\n---\n');
+		writeFileSync(join(root, 'vault/posts/a/wide.png'), await png(2000, 100));
+		writeFileSync(join(root, 'vault/posts/a/ok.png'), await png(800, 600));
+		writeFileSync(join(root, 'vault/posts/a/heavy.png'), await png(700, 700, true));
+		const warnings = await pictureWarnings(join(root, 'vault'));
+		expect(warnings.join('\n')).toContain('posts/a/wide.png is 2000x100');
+		expect(warnings.join('\n')).toContain('posts/a/heavy.png');
+		expect(warnings.join('\n')).not.toContain('ok.png');
 	});
 });

@@ -24,7 +24,7 @@ Avoid the spam, receive quality, valuable feedback, and improve your product wit
 
 Google PageSpeed Insights provides a valuable single performance score which summarizes a page’s load time for both desktop and mobile. It analyzes the code and content of a page and provides diagnostics and opportunities to speed things up. It’s critical, not only because page speed is&nbsp;a key indicator of a visitor’s experience, but also because Google uses load time as a ranking factor in its search results.
 
-![Screenshot of Google PageSpeed Insights](https://res.cloudinary.com/neotericdesign/image/upload/v1580333196/ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/sc_desktop_speedtest.png)
+![Screenshot of Google PageSpeed Insights](sc-desktop-speedtest.png)
 
 > People want to be able to find answers to their questions as fast as possible — studies show that people really care about the speed of a page. Although speed has been used in ranking for some time, that signal was focused on desktop searches. [Today we’re announcing that starting in July 2018, page speed will be a ranking factor for mobile searches](https://webmasters.googleblog.com/2018/01/using-page-speed-in-mobile-search.html).
 
@@ -32,7 +32,7 @@ While you can use the single performance score and recommendations alone, PSI al
 
 A technical deep dive with your development team can improve customer experiences around these moments, improving the quality of your product (and its page ranking) for everyone.
 
-![Screenshot of load times](https://res.cloudinary.com/neotericdesign/image/upload/v1580333196/ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/Screen_Shot_2019-03-26.png)
+![Screenshot of load times](screen-shot-2019-03-26.png)
 
 ### 2. Security, with Mozilla’s Observatory
 
@@ -58,7 +58,7 @@ However, while the W3C defines accessibility guidelines, there hasn’t been use
 
 Fortunately, Microsoft developed a tool to help. The open source Accessibility Insights for Web works as a Google Chrome extension to automate accessibility audits of websites and web applications. Its FastPass test is a lightweight, two-step process that helps developers identify common, high-impact accessibility issues. The full assessment provides verification of 100% compliance with the [Web Content Accessibility Guidelines (WCAG) 2.0 Level AA](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&versions=2.0&levels=aaa). It offers automated tests across some 50 requirements, and provides instructions to assisted manual testing.
 
-![Screenshot of accessibility recommendations](https://res.cloudinary.com/neotericdesign/image/upload/v1580333197/ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/Screen_Shot_2019-03-26_at_9.29.48_AM.png)
+![Screenshot of accessibility recommendations](screen-shot-2019-03-26-at-9-29-48-am.png)
 
 ### Any others?
 

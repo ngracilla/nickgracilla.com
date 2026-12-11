@@ -26,7 +26,7 @@ After jumping the typical new-device-setup hoops — get the app, get the devic
 - The integration with Apple HomeKit is straightforward and works well. As a sensor, the device doesn't directly appear as controllable in Apple Home. Instead, most of the metrics — temperature, humidity, and a combined "Air Quality" score — are bubbled up to Apple's top line metric chips. Oddly, CO₂ is not, although you can ask Siri "what is the CO₂ level in the bedroom." You can also easily define automations, like turning on an air purifier when the air quality drops below 'good' or 'fair' or 'poor.'
 - Although CO₂ isn't directly reported in Apple Home's metric chips, you will receive a warning notification when it is high.
 
-![](/img/home-air-quality-chips.png)
+![](home-air-quality-chips.png)
 
 
 

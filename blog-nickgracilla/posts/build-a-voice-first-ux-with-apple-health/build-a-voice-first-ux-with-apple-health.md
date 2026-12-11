@@ -27,7 +27,7 @@ It's winter 2021 — the depths of flu season and the beginnings of the global p
 
 The Health app is not merely a data storage and reporting system. Although designed to receive data from other apps, users can also add data to it directly. `Browse > Body Measurements > Body Temperature` provides historical graphs, helpful information from the Mayo Clinic, app access, and a link at the top, `Add Data`.
 
- ![](https://res.cloudinary.com/neotericdesign/image/upload/v1615306189/health-add-temp-1.png)
+ ![](health-add-temp-1.png)
 
 That's a significant improvement over yet another sticky note, soon to be lost or discarded. While the Health app privacy and security architecture is an enormous value, something is uninspiring about this screen. After taking my temperature, I don't want to stop what I'm doing, click through multiple menus, and manually type into a form, that's for sure. It should be as easy as talking with Siri on the phone or Apple Watch. The entire user experience should be voice-driven. It's 2021, after all! Weren't we promised jet packs, flying cars, and shrewd AIs?
 
@@ -51,11 +51,11 @@ Apple has built the Health app with a rich API available to Shortcuts: one can l
 
 To start, we'll use the `Log Health Sample` action of Health. We'll configure it to record Body Temperature based on what the user provides and record the date and time, too:
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1615306216/health-temp-log-sample-shortcut-2.png)
+![](health-temp-log-sample-shortcut-2.png)
 
 This workflow is a start. We can save the Shortcut to the desktop as an app icon. But when we click on it, we still get a form — this time from Shortcuts:
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1615306237/health-temp-log-sample-3.png)
+![](health-temp-log-sample-3.png)
 
 Although the input value says, "Ask Each Time," in Shortcuts, this means typing text. And while it works — Temperature data is saved to Health with a date and time stamp — it's not what we wanted. Let's look more closely at data entry in Shortcuts and Siri.
 
@@ -69,7 +69,7 @@ There are two methods of collecting voice input with Shortcuts: `Dictate Text` a
 
 There are always many approaches to solving a problem. I've noticed that `Dictate Text` over Siri often prompts, unasked, "What text?" which interrupts the voice-first experience.  Let's work with `Ask for Input` instead.
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1615311011/temp-ask-for.jpg)
+![](temp-ask-for.jpg)
 
 ### Iteration 3: creating guard rails for voice-driven experiences
 
@@ -85,7 +85,7 @@ And, as voice-first developers, should we be so confident with the voice-to-text
 
 It's here, in the guard rails, where the majority of complexity — and value — occurs. We might, for example, prompt the user to consult a doctor if a temperature is dangerously high or low.
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1615311254/temp-final.jpg)
+![](temp-final.jpg)
 
 ## Caveats
 

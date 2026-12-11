@@ -39,11 +39,11 @@ That’s not hard to do, but it’s **one extra step** and probably unusual in y
 
 The second problem with git submodules is that they are, correctly and by design, an entire additional git repository within your project. But when using code editors with integrated source control like Atom or Visual Studio Code, on every push, you’ll be confronted with choosing between the repositories for your commit message. This is not horrible, but again—it’s **one extra step**.
 
-![](/uploads/git-multiple-repositories.png)
+![](git-multiple-repositories.png)
 
 As I write this in Spring 2020, amid the COVID-19 crisis, more teams are working remotely than before. At Neoteric Design, we’ve adopted [feature branch workflows](https://docs.gitlab.com/ee/topics/gitlab_flow.html#release-branches-with-gitlab-flow) to help manage development, communication, and QA — it works great. It does require agility in moving from branch to branch. Here, again, having multiple repositories means each branch checkout requires choosing between the project and a git submodule. Not horrible, but **one extra step**.
 
-![](/uploads/git-checkout-branch.png)
+![](git-checkout-branch.png)
 
 ### Git submodules are hard to remove
 
@@ -118,7 +118,7 @@ In the process of understanding how to work with Hugo modules, I came across sev
 
 Resolved modules are stored in a Hugo module cache directory. Use `hugo mod vendor` to test your expectations: it vendors all module dependencies to a `\_vendor` directory in your project root.
 
-![](/uploads/vendored-theme.png)
+![](vendored-theme.png)
 
 This is especially useful when you want to confirm where a module has been mounted, or in debugging older themes that aren’t module ready.  This happened to me where not every file was captured, for reasons that still aren’t clear to me. Feel free to delete the `\_vendor` directory, adjust configurations, then re-vendor at any time.
 

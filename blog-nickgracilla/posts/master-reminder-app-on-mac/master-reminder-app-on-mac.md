@@ -1,5 +1,5 @@
 ---
-cover: /img/reminders app.png
+cover: reminders-app.png
 date: 2024-07-27T13:30:20.921Z
 description: You've always had the power my dear, you just had to learn it for yourself.
 draft: false

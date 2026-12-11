@@ -20,7 +20,7 @@ Node 22.23.4 or later. Run `npm install` once, then:
 | `npm run check:urls` | After a build: confirm every URL the Hugo site served still exists |
 | `npm run identity` | Redraw the favicon, app icons and the site's link-preview image into `public/` (see below) |
 | `npm run audit` | After a build: run Lighthouse on six pages and record the results in `src/site/metrics.json` (the first run is the baseline; `-- --baseline` resets it). The [statistics page](/stats/) shows them |
-| `npm run images` | Shrink pictures wider than 1600 px in `public/` and the vault, in place (safe to rerun; originals stay in git history) |
+| `npm run images` | Shrink pictures in the vault that are wider than 1600 px, in place (safe to rerun; originals stay in git history) |
 | `npm run check:images` | List pictures over 600 KB |
 | `npm run clean` | Clear caches and `dist/`, if the dev server looks stale |
 
@@ -44,7 +44,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | `shortTitle` | Optional shorter title for the home page and every list (posts list, topics, related). The post itself, search and feeds keep the full title. Every post carries it blank; adding it doesn't affect "Updated on". |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
-| `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`). Older posts use a path under `public/` (`/img/photo.jpg`); don't do that for new ones (see [Pictures](#pictures)). |
+| `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`); see [Pictures](#pictures). |
 | `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%`. Run `npm run crops -- <post>` to compare options. |
 | `favorite` | A number: shown on the home page, in that order |
 | `draft` | Not published |
@@ -90,28 +90,21 @@ The build fails, naming the file, on a missing image, a link to a note that does
 - `src/site/`: this site's name, tagline, navigation and links (`site.config.ts`), the mark's drawing (`mark.ts`), and the commits that "Updated on" dates ignore (`updated-ignore.txt`).
 - `src/lib/`: reading the vault, feeds, Markdown plugins and build checks.
 - `src/pages/`: one file per kind of page.
-- `public/`: files served as they are (older images written as `/img/...` and `/uploads/...`, icons, link-preview images).
+- `public/`: the site's own files, served as they are: icons, `robots.txt` and the link-preview images. No post pictures; the build fails if one is added.
 
 ## Pictures
 
-**The rule: a picture goes in the folder of the post that uses it, next to the note. Never in `public/`.** Astro only makes pictures smaller and sharper-sized when it can see them in the content, which means beside a note. Anything dropped in `public/` is served exactly as it is, however large.
+**The rule: a picture goes in the folder of the post that shows it, next to the note. Nowhere else.** The build makes every picture beside a note the right size for each screen (several widths, WebP), and it enforces the rule: it **fails**, naming the note or file, if a note points at `/img/...` or any other site path, shows a picture from a web address, or if a picture is added to `public/`.
 
-| | Where | What happens |
-| --- | --- | --- |
-| **New pictures** | Beside the post: `posts/<slug>/photo.jpg` | Resized for each screen (several widths, WebP). Cards use a crop of it. |
-| Older pictures | `public/img/`, `public/uploads/` (written as `/img/...`) | Served as they are. A leftover from Hugo; the files have been shrunk once, and no new ones are added. |
-| Site files | `public/` | Icons, link-preview images and the like, made by `npm run identity`. Not for post pictures. |
-
-Using one:
-- **In a post:** put the file in the post's folder and insert it as usual, `![](photo.jpg)`. In Obsidian, set *Settings, Files and links, Default location for new attachments* to **Same folder as current file** (on the iPad too), so pasted and dragged pictures land there on their own. If a picture is used by several posts, give each post its own copy.
+- **In a post:** put the file in the post's folder and insert it as usual, `![](photo.jpg)`. In Obsidian, set *Settings, Files and links, Default location for new attachments* to **Same folder as current file** (on the iPad too), so pasted and dragged pictures land there on their own. If several posts use the same picture, each gets its own copy.
 - **As the cover:** `cover: photo.jpg` (the file's name, no path), and `coverFocus` if the subject isn't centered.
-- **Don't** write `/img/...` for anything new, and don't add files to `public/img` or `public/uploads`.
-- **Size:** any camera original is fine to drop in; run `npm run images` before committing and it shrinks anything wider than 1600 px, in the vault and in `public/`. It is safe to rerun. `npm run check:images` lists pictures over 600 KB.
-- **Pictures on the web** (a full web address) aren't processed and shouldn't be used for new content. Download the picture and keep it beside the post.
+- **Pictures on the web:** download them into the post's folder first.
+- **Size:** a camera original is fine to drop in. The build **warns** (never fails) about a picture it can shrink; run `npm run images` before committing and it resizes anything wider than 1600 px. It is safe to rerun. `npm run check:images` lists pictures over 600 KB.
+- **Site files:** `public/` holds only the icons and link-preview images made by `npm run identity`, and `robots.txt`.
 
 ## Speed
 
-The build does most of the work: covers on cards are made at card size (`/card/<post>.webp`, only needed for the older `public/` covers), fonts are Latin only (`src/theme/styles/fonts.css`), and the math stylesheet loads only on notes that contain `$$`.
+The build does most of the work: covers on cards are made at card size, fonts are Latin only (`src/theme/styles/fonts.css`), and the math stylesheet loads only on notes that contain `$$`.
 
 ### Measuring it: `npm run audit`
 
@@ -145,7 +138,6 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **AI-use ranking for writing.** A tool that rates how much AI was used in each piece of writing, with the rating shown on the post. Pair it with a blog post on AI writing and how it affects the writing and engineering of this site.
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
-- **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
 

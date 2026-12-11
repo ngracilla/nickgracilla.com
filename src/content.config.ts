@@ -16,8 +16,8 @@ const tags = z
 	.nullish()
 	.transform((v) => [v ?? []].flat().filter((t): t is string => Boolean(t)));
 
-// A cover is either a site path (`/img/photo.jpg`, in public/), an address, or a file beside the note
-// (`photo.jpg`), which Astro finds and publishes. Obsidian may write the last without a leading ./
+// A cover is a file beside the note (`photo.jpg`), which Astro finds and sizes. Obsidian may write it without a
+// leading ./ . Anything else (a site path or a web address) is parsed as text so the build check can say what to fix.
 const localCover = (v: unknown) =>
 	typeof v === 'string' && v && !/^([a-z][a-z0-9+.-]*:|\/|\.)/i.test(v) ? `./${decodeURI(v)}` : v;
 // Where the important part of a cover is, as CSS `object-position`: "top", "center 20%", "30% 15%".
@@ -61,7 +61,7 @@ const pages = defineCollection({
 // Pieces shown inside other pages: the home page's introduction and the sign-off.
 const fragments = defineCollection({
 	loader: glob({ base: VAULT, pattern: '{home,signoff}/*.md', generateId: ({ entry }) => entry.split('/')[0] }),
-	schema: z.object({ title: text, photo: text }),
+	schema: ({ image }) => z.object({ title: text, photo: cover(image) }),
 });
 
 export const collections = { posts, pages, fragments };

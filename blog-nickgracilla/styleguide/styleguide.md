@@ -261,13 +261,12 @@ flowchart LR
 
 ## Images
 
-An image in the post's text is rounded and has space around it. Keep a post's images in its folder, or use a path under `public/` such as `/img/photo.jpg`. A missing image fails the build.
+An image in the post's text is rounded and has space around it. Keep every picture in the post's own folder, next to the note: the site makes it a good size for each screen. A missing picture fails the build, and so does a picture anywhere else (`public/`, or on the web).
 
-![A portrait of the author, as an example image](/img/nick-headshot.jpg)
+![A portrait of the author, as an example image](nick-headshot.jpg)
 
 ```markdown
 ![Describe the picture](photo.jpg)
-![A picture from public/](/img/photo.jpg)
 ```
 
 ## Page properties
@@ -280,7 +279,7 @@ Properties go at the top of a note, between `---` lines. Anything not listed her
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `shortTitle` | A shorter title for the home page and every list. The post itself, search and feeds keep the full title |
 | `tags` | Each gets a page and a feed, and posts sharing tags are listed as related |
-| `cover` | Image above the post and on its card. Name a file in the post's folder or a path under `public/` |
+| `cover` | Image above the post and on its card. Name a file in the post's folder |
 | `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%` |
 | `favorite` | A number: shown under Highlights on the home page, in that order |
 | `draft` | Not published |

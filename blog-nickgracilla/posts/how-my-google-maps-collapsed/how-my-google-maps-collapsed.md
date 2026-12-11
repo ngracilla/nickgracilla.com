@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/googlemaps.png
+cover: googlemaps.png
 date: 2023-08-17T13:11:14.860Z
 description: Google Maps is really an ad network. It should be a temporary stopping point for personal mapping information. It can change or go away at any time.
 draft: false

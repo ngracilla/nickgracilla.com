@@ -1,4 +1,4 @@
-// Checks the vault before a build: one note per post folder, local images exist,
+// Checks the vault before a build: one note per post folder, every picture is a file beside its note,
 // links between notes resolve, and steps markers are balanced.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, posix } from 'node:path';
@@ -14,7 +14,7 @@ export interface Problem {
 }
 
 export interface VaultCheckOptions {
-	/** The folder served at the site root, for images written as `/img/...`. */
+	/** The folder served at the site root. It holds site files (icons and the like), never pictures for posts. */
 	publicDir: string;
 	/** Production builds skip drafts and reject links to them. */
 	production: boolean;
@@ -95,13 +95,17 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 		if (options.production && data.draft === true) continue;
 		const report = (message: string) => problems.push({ note: path, message });
 
+		// A picture is a file in the note's own folder, so the build can size it for every screen.
 		const checkImage = (url: string) => {
-			if (/^([a-z][a-z0-9+.-]*:|\/\/|#)/i.test(url)) return; // external
+			if (/^(data:|#)/i.test(url)) return;
+			if (/^([a-z][a-z0-9+.-]*:|\/\/)/i.test(url)) {
+				return report(`shows a picture from the web: ${url}. Download it into the post's folder and use its file name`);
+			}
+			if (url.startsWith('/')) {
+				return report(`refers to a picture by a site path: ${url}. Pictures belong in the post's folder; use its file name`);
+			}
 			const file = decodeReference(url.split(/[?#]/)[0]);
-			const found = file.startsWith('/')
-				? existsExactCase(options.publicDir, file)
-				: existsExactCase(vaultDir, posix.join(posix.dirname(path), file));
-			if (!found) report(`refers to a missing image: ${url}`);
+			if (!existsExactCase(vaultDir, posix.join(posix.dirname(path), file))) report(`refers to a missing image: ${url}`);
 		};
 
 		for (const image of [data.cover, data.photo]) {
@@ -110,6 +114,10 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 		for (const message of stepsProblems(source)) report(message);
 
 		walk(tree, (node) => {
+			if (node.type === 'html' && node.value) {
+				for (const m of node.value.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)) checkImage(m[1]);
+				return;
+			}
 			if (!node.url) return;
 			if (node.type === 'image') return checkImage(node.url);
 			if (node.type !== 'link' && node.type !== 'definition') return;
@@ -121,6 +129,28 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 			}
 		});
 	}
+	problems.push(...publicPictures(options.publicDir));
+	return problems;
+}
+
+const PICTURE = /\.(jpe?g|png|gif|webp|avif|svg)$/i;
+/** Pictures in public/ that belong to the site itself: icons, and the link-preview images. */
+const SITE_FILE = /^(favicon[^/]*|apple-touch-icon\.png|android-chrome-[^/]+\.png|og\/.+)$/i;
+
+/** Problems for every picture under public/ other than the site's own files. */
+export function publicPictures(publicDir: string): Problem[] {
+	const problems: Problem[] = [];
+	const walkDir = (dir: string, prefix: string) => {
+		if (!existsSync(dir)) return;
+		for (const entry of readdirSync(dir, { withFileTypes: true })) {
+			const rel = `${prefix}${entry.name}`;
+			if (entry.isDirectory()) walkDir(join(dir, entry.name), `${rel}/`);
+			else if (PICTURE.test(entry.name) && !SITE_FILE.test(rel)) {
+				problems.push({ note: `public/${rel}`, message: `is a picture in public/. Pictures belong in the folder of the post that shows them` });
+			}
+		}
+	};
+	walkDir(publicDir, '');
 	return problems;
 }
 

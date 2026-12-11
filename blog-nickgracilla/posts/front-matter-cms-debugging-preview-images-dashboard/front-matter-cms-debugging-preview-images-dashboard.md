@@ -11,7 +11,7 @@ shortTitle:
 
 
 
-![](/img/frontmatter-placeholder-image.png)
+![](frontmatter-placeholder-image.png)
 
 The headless CMS [Front Matter](https://frontmatter.codes) has a beautiful dashboard view of your site's content — but if you're migrating a prior site, it's likely the default configurations won't load your article images to the dashboard. You'll see a series of placeholder images instead. Here are three steps to debugging this — tuned for a Hugo site migration, but applicable for any static site generator.
 
@@ -43,7 +43,7 @@ Front Matter needs to know where your assets are stored. Define this using the `
 
 ### Clear the cache and reload the Dashboard
 
-![](/img/frontmatter-article-image.png)
+![](frontmatter-article-image.png)
 
 This one caught me up a bit: Front Matter uses a cache to handle Dashboard images efficiently. After these configuration changes, you'll need to clear the cache and reload to see your images. In VS Code, run the command `Front Matter: Clear cache`.  That should be everything you need to see your article images load in the Dashboard.
 

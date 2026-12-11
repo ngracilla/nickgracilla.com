@@ -1,7 +1,7 @@
 ---
 canonical: https://intermediateitalian.com/vocabulario/2024-04-13-fish-names/
 categories: 
-cover: /img/venice-fish-market.jpeg
+cover: venice-fish-market.jpg
 date: 2024-02-09T13:30:20.921Z
 description: A somewhat comprehensive list of seafood words in Italian.
 draft: false

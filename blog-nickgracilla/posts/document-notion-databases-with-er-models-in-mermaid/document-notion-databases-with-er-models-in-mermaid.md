@@ -1,5 +1,5 @@
 ---
-cover: /img/notion-er-diagram.png
+cover: notion-er-diagram.png
 date: 2022-06-10T17:36:28Z
 description: Clarify complex Notion apps with diagrams featuring 'just enough' ER notation to get it done.
 draft: false

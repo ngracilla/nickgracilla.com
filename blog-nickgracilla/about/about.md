@@ -14,7 +14,7 @@ weight: 10
 
 I'm Nick. I work as a management and technology consultant (here's my [resume](../resume/resume.md)). I'm a passionate baker and cook, athlete, traveler, and writer.
 
-![The author, hiking](/img/nick-headshot.jpg)
+![The author, hiking](nick-headshot.jpg)
 
 *The author, hiking*
 

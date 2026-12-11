@@ -59,7 +59,7 @@ const showUpdated = updated && updated > post.data.date && formatDate(updated) !
 			<div data-pagefind-ignore><TagList tags={post.data.tags} /></div>
 			{post.data.toc && <TocInline headings={headings} />}
 			<div class="content">
-				{post.data.cover && !coverInText && <Cover class="cover" cover={post.data.cover} />}
+				{post.data.cover && typeof post.data.cover === 'object' && !coverInText && <Cover class="cover" cover={post.data.cover} />}
 				<Content />
 			</div>
 			{related.length > 0 && (

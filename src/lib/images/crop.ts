@@ -9,10 +9,3 @@ export async function croppedCover(file: string, focus: string | undefined, targ
 	const [w, h] = turned ? [meta.height!, meta.width!] : [meta.width!, meta.height!];
 	return sharp(file).rotate().extract(cropBox(w, h, target, focus)).resize(target.width, target.height);
 }
-
-/** The size of a picture as it will be shown (turned the right way up). */
-export async function pictureSize(file: string): Promise<{ width: number; height: number }> {
-	const meta = await sharp(file).metadata();
-	const turned = (meta.orientation ?? 1) >= 5;
-	return turned ? { width: meta.height!, height: meta.width! } : { width: meta.width!, height: meta.height! };
-}

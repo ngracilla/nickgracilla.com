@@ -186,16 +186,16 @@
 			"/": {
 				"name": "Home",
 				"phone": {
-					"performance": 94,
+					"performance": 95,
 					"accessibility": 100,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 902,
-					"lcp": 3077,
+					"fcp": 903,
+					"lcp": 2928,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 902,
-					"bytes": 678648,
+					"speedIndex": 903,
+					"bytes": 696085,
 					"requests": 17
 				},
 				"desktop": {
@@ -203,12 +203,12 @@
 					"accessibility": 100,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 244,
-					"lcp": 561,
+					"fcp": 245,
+					"lcp": 481,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 244,
-					"bytes": 554667,
+					"speedIndex": 245,
+					"bytes": 447728,
 					"requests": 17
 				}
 			},
@@ -224,7 +224,7 @@
 					"tbt": 0,
 					"cls": 0,
 					"speedIndex": 901,
-					"bytes": 235079,
+					"bytes": 235118,
 					"requests": 12
 				},
 				"desktop": {
@@ -232,12 +232,12 @@
 					"accessibility": 100,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 244,
-					"lcp": 244,
+					"fcp": 241,
+					"lcp": 241,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 244,
-					"bytes": 235079,
+					"speedIndex": 241,
+					"bytes": 235117,
 					"requests": 12
 				}
 			},
@@ -253,7 +253,7 @@
 					"tbt": 0,
 					"cls": 0.001,
 					"speedIndex": 902,
-					"bytes": 670249,
+					"bytes": 670287,
 					"requests": 16
 				},
 				"desktop": {
@@ -261,28 +261,28 @@
 					"accessibility": 94,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 244,
+					"fcp": 243,
 					"lcp": 582,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 244,
-					"bytes": 877001,
+					"speedIndex": 243,
+					"bytes": 877039,
 					"requests": 16
 				}
 			},
 			"/posts/illinois-native-groundcover-plants/": {
 				"name": "Post with a huge photo (wild ginger)",
 				"phone": {
-					"performance": 97,
+					"performance": 99,
 					"accessibility": 98,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 901,
-					"lcp": 2626,
+					"fcp": 902,
+					"lcp": 2028,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 901,
-					"bytes": 423118,
+					"speedIndex": 902,
+					"bytes": 300148,
 					"requests": 15
 				},
 				"desktop": {
@@ -290,12 +290,12 @@
 					"accessibility": 98,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 243,
-					"lcp": 561,
+					"fcp": 244,
+					"lcp": 463,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 243,
-					"bytes": 423118,
+					"speedIndex": 244,
+					"bytes": 323683,
 					"requests": 15
 				}
 			},
@@ -311,7 +311,7 @@
 					"tbt": 0,
 					"cls": 0.001,
 					"speedIndex": 901,
-					"bytes": 228394,
+					"bytes": 228432,
 					"requests": 14
 				},
 				"desktop": {
@@ -324,7 +324,7 @@
 					"tbt": 0,
 					"cls": 0,
 					"speedIndex": 242,
-					"bytes": 228393,
+					"bytes": 228433,
 					"requests": 14
 				}
 			},
@@ -340,7 +340,7 @@
 					"tbt": 0,
 					"cls": 0,
 					"speedIndex": 901,
-					"bytes": 236179,
+					"bytes": 236259,
 					"requests": 14
 				},
 				"desktop": {
@@ -348,12 +348,12 @@
 					"accessibility": 100,
 					"bestPractices": 100,
 					"seo": 100,
-					"fcp": 244,
-					"lcp": 244,
+					"fcp": 288,
+					"lcp": 288,
 					"tbt": 0,
 					"cls": 0,
-					"speedIndex": 244,
-					"bytes": 236188,
+					"speedIndex": 288,
+					"bytes": 236259,
 					"requests": 14
 				}
 			}

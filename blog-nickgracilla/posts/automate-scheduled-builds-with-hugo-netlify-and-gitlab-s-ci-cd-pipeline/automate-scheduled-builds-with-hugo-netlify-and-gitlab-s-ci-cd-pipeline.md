@@ -30,7 +30,7 @@ But first: doesn’t Netlify already implement Continuous Deployment?
 
 Netlify’s incredible magic at setup and deployment can obscure the gear of complexity that drives what’s happening behind the scenes.  Who amongst us hasn’t connected up our Git provider, selected a repository, selected the master branch, and—**boom**—had our site deployed? It’s beautiful.
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1582745569/netlify-git-config_vcbu2l.png)
+![](netlify-git-config-vcbu2l.png)
 
 Moreover, out of the box, Netlify implements Continuous Deployment: every push to the master branch triggers the deployment cycle. So how does that happen, exactly?
 
@@ -38,7 +38,7 @@ Moreover, out of the box, Netlify implements Continuous Deployment: every push t
 
 When you authorize Netlify to publish your Hugo project, Netlify creates a GitLab Project Hook in your repository on your behalf.  You can see it in **Settings ➔ Integrations**:
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1582745646/gitlab-hook_ku47gh.png)What’s a GitLab Project Hook, or, more generally, a webhook? According to GitLab:
+![](gitlab-hook-ku47gh.png)What’s a GitLab Project Hook, or, more generally, a webhook? According to GitLab:
 
 > Webhooks are “user-defined HTTP callbacks”. They are usually triggered by some event, such as pushing code to a repository or a comment being posted to a blog. When that event occurs, the source app makes an HTTP request to the URI configured for the webhook. The action taken may be anything. Common uses are to trigger builds with continuous integration systems or to notify bug tracking systems. ([Documentation](https://docs.gitlab.com/ee/user/project/integrations/webhooks.html#overview))
 
@@ -56,7 +56,7 @@ Steps like ‘build’ or ‘deploy’ are called stages: they define how and wh
 
 Like the Project Hook above, our pipeline is going to request Netlify to pull and build our project. To do that, we’ll need a different URL, a webhook from Netlify’s side.  It’s easy to create this. Go to **Settings ➔ Build & deploy ➔ Build hooks**, and add a build hook with a sensible name:
 
-![](https://res.cloudinary.com/neotericdesign/image/upload/v1582746030/netlify-build-hook_jldxlp.png)
+![](netlify-build-hook-jldxlp.png)
 
 You can test this Netlify webhook directly from the terminal.  Run
 

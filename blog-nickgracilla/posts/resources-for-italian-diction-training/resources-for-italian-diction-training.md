@@ -1,5 +1,5 @@
 ---
-cover: /uploads/ipa-chart.png
+cover: ipa-chart.png
 date: 2020-06-14T05:00:00Z
 description: ""
 draft: false

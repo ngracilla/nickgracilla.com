@@ -1,6 +1,6 @@
 // Shrinks oversized pictures in public/ and in the vault, in place,, keeping each file's name and format so no address changes.
 //   npm run images           resize what is wider than 1600 px (and recompress big PNGs) (safe to rerun; originals stay in git history)
-//   npm run check:images     only list pictures over 600 KB under public/ or beside a post
+//   npm run check:images     only list pictures over 600 KB
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import sharp from 'sharp';
@@ -22,18 +22,18 @@ const kb = (n) => `${Math.round(n / 1024)} KB`;
 
 if (check) {
 	let found = 0;
-	for (const dir of ['public', 'blog-nickgracilla']) {
+	for (const dir of ['blog-nickgracilla']) {
 		for (const file of files(dir)) {
 			const bytes = statSync(file).size;
 			if (bytes > WARN_BYTES) { console.log(`${kb(bytes).padStart(8)}  ${file}`); found++; }
 		}
 	}
-	console.log(found ? `\n${found} picture(s) over ${kb(WARN_BYTES)}. Run \`npm run images\` for those under public/.` : 'No picture is over 600 KB.');
+	console.log(found ? `\n${found} picture(s) over ${kb(WARN_BYTES)}. Run \`npm run images\` to shrink the ones it can.` : 'No picture is over 600 KB.');
 	process.exit(0);
 }
 
 let changed = 0, saved = 0;
-for (const dir of ['public/img', 'public/uploads', 'blog-nickgracilla']) {
+for (const dir of ['blog-nickgracilla']) {
 	for (const file of files(dir)) {
 		const before = readFileSync(file);
 		const meta = await sharp(before).metadata();
@@ -41,7 +41,7 @@ for (const dir of ['public/img', 'public/uploads', 'blog-nickgracilla']) {
 		const turned = (meta.orientation ?? 1) >= 5;
 		const [width, height] = turned ? [meta.height, meta.width] : [meta.width, meta.height];
 		const png = extname(file).toLowerCase() === '.png';
-		if (!needsWork({ width, height, bytes: before.length, png, palette: Boolean(meta.paletteBitDepth) })) continue;
+		if (!needsWork({ width, height, bytes: before.length, png, palette: meta.isPalette === true })) continue;
 		const size = targetSize(width, height);
 		let image = sharp(before).rotate().resize(size.width, size.height, { fit: 'fill' });
 		image = png ? image.png({ palette: true, quality: 70, effort: 10, compressionLevel: 9 }) : image.jpeg({ quality: JPEG_QUALITY, mozjpeg: true });

@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/carmo convent.JPG
+cover: carmo-convent.jpg
 date: 2022-08-19T19:52:29.914Z
 description: Deliver value by breaking it down.
 draft: false

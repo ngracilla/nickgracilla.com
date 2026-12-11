@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/IMG_5045.jpeg
+cover: img-5045.jpg
 date: 2023-12-16T16:50:59.987Z
 description: "Growth happens through reflection and change: here's my year-end template to guide my annual retrospective."
 draft: false

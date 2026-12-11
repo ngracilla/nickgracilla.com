@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/Liceo artistico statale paolo toschi.JPG
+cover: liceo-artistico-statale-paolo-toschi.jpg
 date: 2023-09-22T13:23:11.909Z
 description: OneNote isn't my favorite tool, but it's enough to build a powerful glossary.
 draft: false
@@ -25,7 +25,7 @@ Microsoft OneNote isn't my note-taking or *KMS* (Knowledge Management System) o
 
 My convention is to define the acronym in the note title, creating the new note alphabetically in the index. Glancing at my index, I can quickly find and remember a new term. Moreover, if I need additional details, links, or context, I can add them to the newly created note. Sort your section alphabetically, and OneNote will automatically create a sensible list for you.
 
-![](/img/OneNote%20lexicon%20example.png)
+![](onenote-lexicon-example.png)
 
 Thats it! I can often add ten or so terms a day on a new engagement or the start of a new study. The key is to develop the habit of curiosity. Every single time you see a new term or acronym you don't know, take note of it and get it defined by the end of the day. In short order, you'll have a personal lexicon of terminology that will launch your success.
 

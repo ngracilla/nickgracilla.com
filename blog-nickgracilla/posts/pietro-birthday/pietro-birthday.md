@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/pietro-tuscany.jpeg
+cover: pietro-tuscany.jpg
 date: 2024-02-05T19:14:23.454Z
 description: ""
 draft: false

@@ -1,5 +1,5 @@
 ---
-cover: /img/beachfront.jpg
+cover: beachfront.jpg
 date: 2020-01-03T00:00:00Z
 description: Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over the Christmas/New Year’s holidays when folks are often traveling, I thought we’d gather and celebrate my “uncountable” collection of years properly.
 draft: false
@@ -15,7 +15,7 @@ Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over t
 ## What’s Holbox?
 “Hol-bosh” is a small, laidback island in Quintana Roo, Mexico, two and a half hours northwest of Cancun. The vast majority of the island is the Yum Balam National Reserve. Golf carts and bikes replace cars along streets of sand. There are long wide open beaches, surprisingly good restaurants, and a dozen or so streets decorated with remarkable street art and murals. This is unwind territory: flip flops, beach lounging under palapas cover, sunset cocktails. It’s a step back to a 1960’s style Mexico.
 
-![On almost every building you'll find street art — from murals to grocery store lettering](/img/mural.jpg)
+![On almost every building you'll find street art — from murals to grocery store lettering](mural.jpg)
 
 *On almost every building you'll find street art — from murals to grocery store lettering*
 
@@ -24,7 +24,7 @@ Nick and Pietro visited Holbox in 2017 and loved it. Since my birthday is over t
 ## When?
 The weekend of Carnaval, February 21-23; we’ll probably get there mid-week, and leave Sunday or Monday. Carnaval runs February 19-25. The island celebrates in a very big way, with lots of well coordinated troupes, live music, and dancing. It’s a dispersed celebration, not a single large event, with well-coordinated wildly-dressed troupes popping up here and there all over town throughout the week.
 
-![Dancing troups popup all over town](/img/carneval.jpg)
+![Dancing troups popup all over town](carneval.jpg)
 
 *Carneval troupes popup all over town*
 
@@ -34,7 +34,7 @@ The weekend of Carnaval, February 21-23; we’ll probably get there mid-week, an
 
 Our plans are in progress, but the focus of beach-day activities and sunset cocktails will likely be around [ALMA Bar](https://goo.gl/maps/7cBj4gmsmwxbhuPP6) on the north beach side of the island; there are a number of beachfront hotels here. We stayed in the downtown area last time and it’s an easy 15 minute walk. Avoid the area south of the airport due to distance. There aren’t big-brand resorts on the island, but plenty of villas and bungalows at a range of prices. Depending on your interest, we may try to rent a house or villa together. Please RSVP below.
 
-![ALMA Beach Bar has chill tunes, great drinks, and sunset views](/img/bossman.jpg)
+![ALMA Beach Bar has chill tunes, great drinks, and sunset views](bossman.jpg)
 
 *ALMA Beach Bar has chill tunes, great drinks, and sunset views*
 

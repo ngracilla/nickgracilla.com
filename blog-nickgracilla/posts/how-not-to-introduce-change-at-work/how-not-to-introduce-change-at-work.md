@@ -1,6 +1,6 @@
 ---
 categories: 
-cover: /img/IMG_5510.JPG
+cover: img-5510.jpg
 date: 2023-05-19T20:48:12.659Z
 description: Change is hard. Don't be Carmy.
 draft: false

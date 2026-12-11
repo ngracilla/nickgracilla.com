@@ -69,22 +69,22 @@ slug = "vday-2020"
 
 It’s easy to define the slug in the Forestry FMT as a Text Field type:
 
-![Slug Definition](https://res.cloudinary.com/neotericdesign/image/upload/v1580333196/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/slug-definition.png)
+![Slug Definition](slug-definition.png)
 
 
 And since Aliases is an array of URLs, we’ll use Forestry’s [Sortable List](https://forestry.io/docs/settings/fields/sortable-list/) type (even though order isn’t important for this example).
 
 To finish this up, let’s add a Toggle called _URL features_, and set both `aliases` and `slug` to be visible only when the switch is thrown:
 
-![Set Visibility](https://res.cloudinary.com/neotericdesign/image/upload/v1580333194/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/set-visibility.png)
+![Set Visibility](set-visibility.png)
 
 Finally, save this FMT as “c-urls” — the c- prefix is a flag for you that this FMT is for use as a modular content component in other templates. To add this component to another template, use the Include Template field type. You’ll see it in the dropdown list, nicely sorted with the c- prefix:
 
-![URL Component](https://res.cloudinary.com/neotericdesign/image/upload/v1580333194/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/url-component.png)
+![URL Component](url-component.png)
 
 In my example, I added it to a Post FMT:
 
-![Post Template](https://res.cloudinary.com/neotericdesign/image/upload/v1580333194/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/post-template.png)
+![Post Template](post-template.png)
 
 Thanks to that excellent URL features toggle, our editor has an  uncluttered, focused view of her content.
 
@@ -97,19 +97,19 @@ If you saw the Call to Action switch in the example above, you can imagine what�
 
 For our example, let’s compose the CTA with a headline, supporting text, and a linked button.  Add the Call to Action Toggle and set all the visibilities accordingly to create your c-cta component:
 
-![CTA v-1](https://res.cloudinary.com/neotericdesign/image/upload/v1580333195/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/cta-v1.png)
+![CTA v-1](cta-v1.png)
 
 This new c-cta component can be added as an included template to any content type you’d like. Here its been added to Posts:
 
-![FMT Post](https://res.cloudinary.com/neotericdesign/image/upload/v1580333194/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/fmt-post.png)
+![FMT Post](fmt-post.png)
 
 Thanks to that Toggle, again editors get a great, focused experience:
 
-![CTA in Use](https://res.cloudinary.com/neotericdesign/image/upload/v1580333195/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/cta-in-use.png)
+![CTA in Use](cta-in-use.png)
 
 It’s up to the Hugo templates to render this; [in the example code](https://gitlab.com/nicfits/modular-content-modeling-demo) I set it up to display something simple:
 
-![CTA Rendered](https://res.cloudinary.com/neotericdesign/image/upload/v1580333193/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/cta-rendered.png)
+![CTA Rendered](cta-rendered.png)
 
 
 
@@ -119,11 +119,11 @@ I was reading DJ Walker’s article [3 Tips for Mastering Blocks](https://forest
 
 The Version 1 CTA component has a lot of complexity. Walker points us in the right direction. We can refactor v1: abstract away sub-components, like a button or structured text, that could likely be re-used elsewhere. To do this, let’s create the sub-components `c-text-column` and `c-button`, `c-text-column` which isolate the functionality of headline and support text, and button text and URL.
 
-![C-Button](https://res.cloudinary.com/neotericdesign/image/upload/v1580340957/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/c-button.png)
+![C-Button](c-button.png)
 
 Then, we’ll include these into our c-cta-v2 component:
 
-![CTA v-2](https://res.cloudinary.com/neotericdesign/image/upload/v1580340989/ND-2020/content/articles/modular-content-modeling-in-jamstack-with-hugo-and-forestry/images/c-cta-v2.png)
+![CTA v-2](c-cta-v2.png)
 
 Note that Included Templates have a name (“text Column”, “Button”) but these are just for our own reference — they aren’t shown to editors or in the Forestry UI. This nested approach enables an atomic, modular approach to content modeling. Once version controlled, these sub-components benefit from incremental improvement over helper text found in field descriptions, too.
 

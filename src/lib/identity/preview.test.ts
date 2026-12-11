@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { PREVIEW, SITE_IMAGE, cropBox, focusPoint, localCoverFile, previewFor } from './preview.ts';
+import { PREVIEW, SITE_IMAGE, cropBox, focusPoint, previewFor } from './preview.ts';
 
 const site = { title: 'Nick Gracilla', tagline: 'A personal field guide to specific things' };
 const yes = () => true;
@@ -15,28 +15,15 @@ describe('previewFor', () => {
 		expect(previewFor({ id: 'herb', title: 'Nine herb charm', cover }, site, yes)).toEqual({ path: '/og/herb.jpg', alt: 'Nine herb charm' });
 	});
 
-	it('gives a post with a cover under public/ its own image', () => {
-		expect(previewFor({ id: 'a', title: 'A', cover: '/img/a%20b.jpg' }, site, yes).path).toBe('/og/a.jpg');
-	});
-
-	it('gives a post with a remote cover the site image', () => {
+	it('gives a post whose cover is not a file beside it (a path or a web address) the site image', () => {
 		expect(previewFor({ id: 'a', title: 'A', cover: 'https://res.cloudinary.com/x/a.jpg' }, site, yes).path).toBe(SITE_IMAGE);
-		expect(previewFor({ id: 'a', title: 'A', cover: '//cdn.example.com/a.jpg' }, site, yes).path).toBe(SITE_IMAGE);
+		expect(previewFor({ id: 'a', title: 'A', cover: '/img/a.jpg' }, site, yes).path).toBe(SITE_IMAGE);
 	});
 
 	it('gives a post with no cover, or a missing file, the site image', () => {
 		expect(previewFor({ id: 'a', title: 'A' }, site, yes).path).toBe(SITE_IMAGE);
 		expect(previewFor({ id: 'a', title: 'A', cover: '' }, site, yes).path).toBe(SITE_IMAGE);
-		expect(previewFor({ id: 'a', title: 'A', cover: '/img/gone.jpg' }, site, no).path).toBe(SITE_IMAGE);
-	});
-});
-
-describe('localCoverFile', () => {
-	it('reads spaces written as %20 and survives a stray %', () => {
-		const seen: string[] = [];
-		localCoverFile('/img/Lake%20Superior.jpg', (p) => (seen.push(p), true));
-		localCoverFile('/img/100%.jpg', (p) => (seen.push(p), true));
-		expect(seen).toEqual(['public/img/Lake Superior.jpg', 'public/img/100%.jpg']);
+		expect(previewFor({ id: 'a', title: 'A', cover: { fsPath: '/gone.jpg' } }, site, no).path).toBe(SITE_IMAGE);
 	});
 });
 

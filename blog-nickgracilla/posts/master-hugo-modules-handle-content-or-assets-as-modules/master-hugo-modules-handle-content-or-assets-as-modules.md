@@ -50,7 +50,7 @@ For a test, I created a typographic style guide module.  It can be mounted to a 
 
 Hugo can pick up this module in a few ways. If you run your standard `hugo server` and the module isn’t yet registered, it will be — downloaded locally, with your `go.mod` file updated accordingly. If you want to test paths first,`hugo mod get` will explicitly pull the module. It’s always a fine practice to see the external dependencies: `hugo mod vendor` adds them as overrides to the `_vendor` folder, where you can see the markdown content, treated as if it were in your parent project’s `/content/style-guides/` folder.
 
-![](/uploads/modular-content-mounted.png)
+![](modular-content-mounted.png)
 
 ### Add an asset module to a Hugo project
 

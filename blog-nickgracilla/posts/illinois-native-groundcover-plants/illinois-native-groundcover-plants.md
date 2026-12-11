@@ -1,7 +1,7 @@
 ---
 favorite: 4
 categories:
-cover: /img/Asarum_canadense_4.jpg
+cover: asarum-canadense-4.jpg
 date: 2023-09-08
 description: Once established, native plants thrive without much attention.
 draft: false

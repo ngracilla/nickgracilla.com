@@ -1,5 +1,5 @@
 ---
-cover: /img/ulysses-kanban-status.png
+cover: ulysses-kanban-status.png
 date: "2020-05-22T00:00:00Z"
 description: I've used — and maybe misused — Ulysses as my primary writing app for
   years. I finally have an organizational system to support what I want it to do.
@@ -62,7 +62,7 @@ Here’s half the revolution. Rather than locating your documents in dozens of i
 
 Here’s the revolution, part two. The project status board will show you every document in the project, and its status, all by using filters.  To set this up, create a group, name it “Project Name + Status Board,” and set a meaningful icon. Next, in this group, create a filter for each of your Kanban steps established above. You’ll want to set two keyword filters: one for the name of the project, and the second for the current step; checkbox “all” to ensure both keywords apply. I also create a starter step, “Open,” which is set just to the project name, and not any of the Kanban project statuses. That captures every rough idea, thought, etc. that hasn’t yet been vetted into the writing process.
 
-![Open status](/img/ulysses-kanban-open.png)
+![Open status](ulysses-kanban-open.png)
 
 #### 5. Migrate your project documents to your document repository, tagging as you go
 
