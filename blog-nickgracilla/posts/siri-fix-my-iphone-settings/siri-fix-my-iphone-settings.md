@@ -9,6 +9,7 @@ image:
 layout:
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 
 I wish Apple would take advantage of its current AI crisis to reposition its AI implementation as a genuinely useful tool for users.  Consider iPhone configuration settings. When did these get so impossibly complex? 

@@ -14,6 +14,7 @@ tags:
   - product-management
 title: Edge cases are opportunities to excel
 url_features: false
+shortTitle:
 ---
 When I analyze software systems, I often hear, "well, that's an edge case." But edge cases define the shape of software. They embody what it can and cannot do—and what it can't do well and for whom. Here's a great example.
 

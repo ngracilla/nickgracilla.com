@@ -9,6 +9,7 @@ image:
 layout: 
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 When a project kickoff starts with a focus on requirements, dates, technical specifications and “deliverables,” I get uneasy. Such a technical jump in may work if a team already knows each other well and has an established process in place—so well they walk each other’s dogs at lunch. So, _really knows each other well_. 
 

@@ -30,6 +30,7 @@ await tp.file.move(`${newFolderPath}/${sanitizedFolderName}`);
 // Define YAML front matter
 %>---
 title: <% JSON.stringify(folderName) %>
+shortTitle:
 description:
 tags:
 date: <% tp.date.now("YYYY-MM-DD") %>

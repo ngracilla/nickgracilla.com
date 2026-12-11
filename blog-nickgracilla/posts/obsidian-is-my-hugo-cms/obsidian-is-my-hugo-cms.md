@@ -10,6 +10,7 @@ image:
 layout:
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 > TLDR: I publish my blog using Obsidian, a writer’s app for Markdown. It saves frontmatter tagged writing and images to my static site builder Hugo, where I can preview it locally on my Mac, or use git — even on iPad! — to deploy my site to Netlify. As a writer, this might be as good as it can get.
 

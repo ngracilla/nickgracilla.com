@@ -5,6 +5,7 @@ draft: false
 tags:
   - book-reviews
 title: The Clean Coder
+shortTitle:
 ---
                
 *The Clean Coder: A Code of Conduct for Professional Programmers*, by Robert C. Martin. Prentice Hall Pearson Education, 2011.

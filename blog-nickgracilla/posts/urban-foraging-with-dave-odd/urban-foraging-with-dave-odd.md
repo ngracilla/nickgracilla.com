@@ -10,6 +10,7 @@ image: ./odd-foraging.jpeg
 layout:
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 
 ![](odd-foraging.jpeg)

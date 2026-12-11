@@ -6,6 +6,7 @@ draft: false
 tags:
   - book-reviews
 title: "1493: Uncovering the New World Columbus Created"
+shortTitle:
 ---
   _1493: Uncovering the New World Columbus Created_, by Charles C. Mann
 

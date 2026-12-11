@@ -6,6 +6,7 @@ draft: false
 tags:
   - book-reviews
 title: "Book Review: Shape Up"
+shortTitle:
 ---
  _Shape Up_ is an excellent read for software teams who are looking to improve their development practices. It’s not capital-A-Agile, nor kanban, nor pair nor agile nor a mashup of methodologies: instead, it’s an organic practice developed at Basecamp over the years to address their specific needs as a software team dedicated to the development, maintenance, support, and growth of SAAS digital products.
 

@@ -8,6 +8,7 @@ image:
 layout:
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 [![Image of Map with Placemarkers](rendered-map.png)](https://www.weekendtripnotes.com/post/iceland-snæfellsnes-peninsula/)
 

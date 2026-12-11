@@ -9,6 +9,7 @@ image:
 layout: 
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 Apple's approach to AI is unique in the market. It's not a product you use directly, like an app. Rather, it's a service, infused throughout its products, that helps users get things done.
 

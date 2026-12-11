@@ -50,7 +50,7 @@ const note = (image: ImageFunction) => z.object({
 // A post's name (and URL) is its folder's name, exactly.
 const posts = defineCollection({
 	loader: glob({ base: `${VAULT}/posts`, pattern: '*/*.md', generateId: ({ entry }) => entry.split('/')[0] }),
-	schema: ({ image }) => note(image).extend({ date, favorite }),
+	schema: ({ image }) => note(image).extend({ date, favorite, shortTitle: text }),
 });
 
 const pages = defineCollection({

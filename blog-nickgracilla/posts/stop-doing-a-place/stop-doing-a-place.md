@@ -5,6 +5,7 @@ draft: false
 title: Let's all agree to stop saying we "did" a place
 tags:
   - travel
+shortTitle:
 ---
 
 Sitting in a café this week, I overheard:

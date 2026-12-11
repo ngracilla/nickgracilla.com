@@ -6,6 +6,7 @@ draft: false
 tags:
   - language-learning
 title: Six video resources for Italian diction training
+shortTitle:
 ---
 I've reached a frustrating plateau in my study of Italian recently and decided to embark on a series of deep dives on diction, translation, and grammar.  Any study of diction will inevitably start with the International Phonetic Alphabet, the IPA — the primary system of phonetic notation. Fortunately, [Italian phonology](https://en.wikipedia.org/wiki/Italian_phonology) has a much smaller subset of the full sounds the IPA represents, but still represents a significant body of work to study, especially considering the notation. "In quei giorni, un decreto di Cesare Augusto ordinava che si facesse un censimento di tutta la terra" in IPA is written as "\[iŋ ˈkwei ˈdʒorni un deˈkreːto di ˈtʃeːzare auˈɡusto ordiˈnaːva ke ssi faˈtʃesse un tʃensiˈmento di ˈtutta la ˈtɛrra." Lots of symbols to unpack there. Interestingly, the best resources for the study of Italian diction come from vocal coaches for the opera.
 

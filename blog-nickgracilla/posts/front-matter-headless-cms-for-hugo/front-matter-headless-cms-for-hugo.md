@@ -7,6 +7,7 @@ draft: false
 tags:
   - static-websites
 title: "Front Matter: a headless CMS for Hugo that runs in VS Code"
+shortTitle:
 ---
 
 [Forestry.io](https://forestry.io) is scheduled to shut down this spring. When it does, the [Jamstack world](https://jamstack.org) will lose one of the most editor-friendly, easy-to-use git-based CMSes around. [CloudCannon](https://cloudcannon.com) is a fine alternative, and run by an awsome team with whom I've worked with in the past.

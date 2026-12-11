@@ -7,6 +7,7 @@ draft: false
 tags:
   - book-reviews
 title: My Father's House
+shortTitle:
 ---
 
 *My Father's House*, by Joseph O'Connor. Europa Editions, New York, 2023.

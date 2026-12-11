@@ -6,6 +6,7 @@ tags:
   - product-management
   - user-experience
 title: Guidelines for voice-first apps
+shortTitle:
 ---
 Smart devices are everywhere — and interacting with them via voice is becoming common. Here are 4 guidelines for designing great voice-first apps.
 

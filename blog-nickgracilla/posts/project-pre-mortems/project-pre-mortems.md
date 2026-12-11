@@ -10,6 +10,7 @@ image:
 layout: 
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 Gary Klein, a cognitive psychologist and author of [Seeing What Others Don’t: The Remarkable Way We Gain Insights](http://www.amazon.com/Seeing-What-Others-Dont-Remarkable/dp/1610392515/ref=sr_1_1?ie=UTF8&qid=1402408784&sr=8-1&keywords=Seeing+What+Others+Don%E2%80%99t%3A+The+Remarkable+Ways+We+Gain+Insights), was featured on the Freakonomics podcast episode [Failure Is Your Friend](http://freakonomics.com/?s=failure+is+your+friend). The episode is the second of a two part series, investigating how we think about failure and how, in many cases, failure can just what you need to free up better opportunities.
 

@@ -6,6 +6,7 @@ tags:
   - knowledge-management
   - product-management
 title: "Yoda vs Eisenhower: frameworks to set priority on your overloaded task list"
+shortTitle:
 ---
 If you're feeling overwhelmed and underwater with too many tasks on your to-do list, try a priority framework to surface what you should do next. These frameworks weigh value differently, and help clarify what *and* why.
 

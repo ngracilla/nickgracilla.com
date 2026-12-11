@@ -5,6 +5,7 @@ draft: false
 tags:
   - product-management
 title: Write a great bug report
+shortTitle:
 ---
 
 > A great bug report can be as short as a tweet. When written well, it can be quickly addressed—and will earn you the love of your dev team.

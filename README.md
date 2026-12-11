@@ -36,6 +36,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | Property | Effect |
 | --- | --- |
 | `title`, `date` | Required (pages only need `title`) |
+| `shortTitle` | Optional shorter title for the home page and every list (posts list, topics, related). The post itself, search and feeds keep the full title. Every post carries it blank; adding it doesn't affect "Updated on". |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
 | `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`) or a path under `public/` (`/img/photo.jpg`). |
@@ -97,7 +98,6 @@ The build fails, naming the file, on a missing image, a link to a note that does
 - **Site statistics page.** Publish data on the site itself: usability, speed of delivery and other metrics (page weight, load times, accessibility scores, size of the site).
 - **AI-use ranking for writing.** A tool that rates how much AI was used in each piece of writing, with the rating shown on the post. Pair it with a blog post on AI writing and how it affects the writing and engineering of this site.
 - **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
-- **Short titles for lists.** Some titles are too long. Add an optional short title property, shown on the home page and in every list view (the full title stays on the post itself).
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.

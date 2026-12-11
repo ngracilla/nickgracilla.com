@@ -7,6 +7,7 @@ draft: false
 tags:
   - productivity
 title: Year in Review Template
+shortTitle:
 ---
 
 This is a personal annual retrospective. It is designed as an exercise, which you might work through over several days or weeks at the end of the year. By doing this work, you'll gain insights that can guide your year to come. Be open, mindful, and gentle — but also honest and rigorous.

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { favorite } from './favorite.ts';
-import { byYear, favoritePosts, relatedPosts, topTags, type Selectable } from './select.ts';
+import { byYear, favoritePosts, listTitle, relatedPosts, topTags, type Selectable } from './select.ts';
 
 const post = (id: string, date: string, data: Partial<Selectable['data']> = {}): Selectable => ({
 	id,
@@ -54,5 +54,15 @@ describe('lists', () => {
 
 	it('ranks tags by use', () => {
 		expect(topTags(posts)).toEqual(['y', 'x']);
+	});
+});
+
+describe('list titles', () => {
+	const t = (title: string, shortTitle?: string) => ({ data: { title, shortTitle } });
+	it('prefers the short title', () => expect(listTitle(t('A very long title indeed', 'Short'))).toBe('Short'));
+	it('falls back to the full title when absent, empty or blank', () => {
+		expect(listTitle(t('Full'))).toBe('Full');
+		expect(listTitle(t('Full', ''))).toBe('Full');
+		expect(listTitle(t('Full', '  '))).toBe('Full');
 	});
 });

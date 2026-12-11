@@ -9,6 +9,7 @@ tags:
   - travel
 title: Pietro's Birthday Party in Tuscany
 unlisted: true
+shortTitle:
 ---
 *Updated Friday, March 15th. Welcome!*
 

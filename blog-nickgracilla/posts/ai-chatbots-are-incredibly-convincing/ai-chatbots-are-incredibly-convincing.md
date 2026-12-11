@@ -7,6 +7,7 @@ draft: false
 tags:
   - AI
 title: AI chatbots are incredibly convincing — even when they're wrong
+shortTitle:
 ---
 
 "Why is Italian a more difficult language than English?" I asked Google Bard this week. What I received back was well-structured, convincing, and factually wrong.

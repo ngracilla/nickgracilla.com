@@ -15,6 +15,7 @@ tags:
   - website-development
 title: "Speed: how modern websites double conversions"
 url_features: false
+shortTitle:
 ---
 Unsuccessful web projects don’t consider performance until launch — when it’s too late. Despite the fact that speed has a massive impact on market success.
 

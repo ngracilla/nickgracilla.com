@@ -8,6 +8,7 @@ draft: false
 tags:
   - work-culture
 title: "Fostering innovation at work: fresh takeaways inspired from the Italian Renaissance"
+shortTitle: Renaissance inspired innovation
 ---
 700 years ago, the Medici family led Florence into a burst of prosperity and creativity that sparked the Renaissance. It was a revolution of innovation that swept the globe and established modern western civilization. The Renaissance transformed architecture, engineering, and mathematics. It gave birth to the scientific method, established modern-day bookkeeping, and created the concept of capital. It even transformed how we understand ourselves, from the relgious paradigm of the medieval age to contemporary humanism.
 

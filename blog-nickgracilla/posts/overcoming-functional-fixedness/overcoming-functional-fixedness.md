@@ -8,6 +8,7 @@ draft: false
 image: 
 layout: 
 excludeSearch: false
+shortTitle:
 ---
 Functional fixedness is a cognitive bias in which, when things have a defined function, we tend to only think of them in terms of that already defined function. I came across this idea again recently in my friend Mitch Lacey's [Certified Scrum Product Owner Training](https://www.mitchlacey.com/classes/certified-scrum-product-owner/).  Product owners and product managers often work with stakeholders, owners, and customers who are "stuck" in how they think about things. It's our job to peel back the onion, to discover new options for solutions given the tools available, and to think about how these tools can be used beyond their culturally coded function. 
 

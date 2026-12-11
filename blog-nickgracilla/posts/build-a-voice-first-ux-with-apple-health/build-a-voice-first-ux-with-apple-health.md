@@ -17,6 +17,7 @@ tags:
   - user-experience
 title: Build a voice-first UX with Shortcuts and Apple Health
 url_features: false
+shortTitle:
 ---
 (Not interested in voice-first software development?  Skip the development story and [download the Temperature Shortcut app right away](#get-the-shortcut).)
 

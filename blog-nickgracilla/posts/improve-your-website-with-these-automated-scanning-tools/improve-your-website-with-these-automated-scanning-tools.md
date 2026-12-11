@@ -10,6 +10,7 @@ overline: Quality Control
 tags:
   - website-development
 title: Improve your website with these automated scanning tools
+shortTitle:
 ---
 
 

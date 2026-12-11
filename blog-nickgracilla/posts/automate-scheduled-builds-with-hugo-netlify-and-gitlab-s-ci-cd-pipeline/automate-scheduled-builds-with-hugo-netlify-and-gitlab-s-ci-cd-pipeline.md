@@ -10,6 +10,7 @@ title: Automate scheduled builds with Hugo, Netlify, and GitLab’s CI/CD pipeli
 toc: true
 url-features: false
 use-cover-image: false
+shortTitle:
 ---
 There are many business cases where a regular, timed site build in Hugo is required. Publishers, for example, set articles to future published dates and will expect to see them when that date passes. Organizations that handle events expect upcoming event agendas to be accurate and expect past events to archive automatically. But as a static site builder, Hugo builds only when requested. So how can we schedule builds to handle these state changes that come about due to the passage of time?
 

@@ -7,6 +7,7 @@ draft: false
 tags:
 - knowledge-management
 title: How I built a Kanban writing status system inside Ulysses
+shortTitle:
 ---
 ## The challenge: where’s that draft?
 

@@ -6,6 +6,7 @@ draft: false
 tags:
   - static-websites
 title: "Front Matter CMS: debugging preview images in the dashboard"
+shortTitle:
 ---
 
 

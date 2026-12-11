@@ -9,6 +9,7 @@ image:
 layout: 
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 
 I just finished reading Kate Colquhoun's epic, [Taste: The Story of Britain Through Its Cooking](https://www.abebooks.com/servlet/BookDetailsPL?bi=31299540080&ref_=pd_hw_i_1). It is expansive: from gruels and early breads of the Iron Age through the sophistication and global marketplace of the Romans through the great wars to modern days. It lays out the many, many peaks and valleys of British cuisine. I was deeply inspired by this passage, which I quote at length, on Tudor herb gardens: 

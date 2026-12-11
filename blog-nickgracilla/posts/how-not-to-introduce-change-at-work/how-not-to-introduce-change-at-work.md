@@ -7,6 +7,7 @@ draft: false
 tags:
   - work-culture
 title: How not to introduce change at work
+shortTitle:
 ---
 
 ***Carmy**: Old school brigade. You run it.*

@@ -8,6 +8,7 @@ image:
 layout:
 excludeSearch: false
 unlisted: false
+shortTitle:
 ---
 
 INTELLECTUAL PROPERTY: 

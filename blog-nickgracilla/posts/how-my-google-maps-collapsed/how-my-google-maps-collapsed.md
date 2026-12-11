@@ -7,6 +7,7 @@ draft: false
 tags:
   - GIS
 title: How my Google Maps collapsed
+shortTitle:
 ---
 Google Maps is terrific. 
 

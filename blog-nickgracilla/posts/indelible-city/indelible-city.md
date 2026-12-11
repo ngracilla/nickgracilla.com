@@ -5,6 +5,7 @@ draft: false
 tags:
   - book-reviews
 title: Indelible City
+shortTitle:
 ---
 
 *Indelible City*, by Luisa Lim. Riverhead Books, New York, 2022.

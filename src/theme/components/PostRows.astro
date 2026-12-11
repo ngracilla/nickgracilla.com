@@ -1,5 +1,6 @@
 ---
 import { formatMonth, formatMonthYear } from '../../lib/content/format.ts';
+import { listTitle } from '../../lib/content/select.ts';
 import { postUrl, type Post } from '../../lib/content/posts.ts';
 
 /** One line per post: when, then title. */
@@ -11,7 +12,7 @@ const format = when === 'month' ? formatMonth : formatMonthYear;
 	{posts.map((post) => (
 		<li>
 			<time datetime={post.data.date.toISOString()}>{format(post.data.date)}</time>
-			<a href={postUrl(post)}>{post.data.title}</a>
+			<a href={postUrl(post)}>{listTitle(post)}</a>
 		</li>
 	))}
 </ul>
