@@ -1,6 +1,5 @@
 ---
 title: Reduce project risk before they start, with pre-mortems
-slug: project-pre-mortems
 description: How can we gain the insights of a post-mortem, before a project has even started?
 tags:
   - agile

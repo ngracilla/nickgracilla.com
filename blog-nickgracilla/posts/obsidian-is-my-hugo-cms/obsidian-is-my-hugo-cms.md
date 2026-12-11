@@ -1,6 +1,5 @@
 ---
 title: Obsidian is the perfect Hugo CMS
-slug: obsidian-is-my-hugo-cms
 description: The perfect writing app, driving the best static site generator
 tags:
   - static-websites
@@ -16,7 +15,7 @@ unlisted: false
 
 Steph Ango — [kepano](https://x.com/kepano) on X and the current CEO of [Obsidian](https://obsidian.md) — posted a summary of his Obsidian → Jekyll → Github → site publishing workflow back in December, and it made me realize it was time to upgrade my "write in Obsidian, copy and paste markdown to Visual Studio Code, edit, git deploy to Hugo site" workflow needed an immediate upgrade.
 
-{{< x user="kepano" id="1869857708394086450" >}}
+[kepano's post on X about this workflow](https://x.com/kepano/status/1869857708394086450)
 
 ## My prior Hugo workflow: thank you Front Matter CMS
 
@@ -37,7 +36,7 @@ Working within VS Code is literally working in the code environment. For me, the
 The process is so easy and fun, I've noticed an uptick in my writing *and publishing* already. Things just aren't sitting around in draft mode as they were before, waiting for a edit round in VS Code.
 ## How to integrate Obsidian as your Hugo CMS
 
-{{% steps %}}
+%% steps %%
 
 ### Migrate legacy content file structure to use page bundles
 
@@ -184,7 +183,7 @@ Go ahead and write in Obsidian. Changes are saved to the new Hugo content direct
 
 When editing is done, push the changes via git to the repo; Netlify picks them up, builds the site asynchronously, and deploys it live.
 
-{{% /steps %}}
+%% /steps %%
 
 ## Other approaches
 

@@ -1,7 +1,4 @@
 ---
-authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
 date: "2022-05-31T11:02:08-05:00"
 description: Using formulas and an override, you can easily record the date a task
   was completed.
@@ -28,4 +25,4 @@ While this works for most cases, if the record is changed later, it will update 
 
 `prop("Done") ? if(empty(prop("Date Completed Override")), prop("Last Edited"), prop("Date Completed Override")) : fromTimestamp(toNumber(""))`
 
-That's it: an easy checkbox to mark tasks as complete, that saves the moment and allow for editing, later. Let me know if you have questions about this approach; I'm on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).
+That's it: an easy checkbox to mark tasks as complete, that saves the moment and allow for editing, later.

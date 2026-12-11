@@ -1,9 +1,6 @@
 ---
 advanced_seo: true
 aliases: 
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: ""
 caption: ""
 date: 2021-03-09T15:14:38Z
@@ -16,7 +13,6 @@ image_caption: ""
 noindex: false
 overline: Voice Design
 seo_title: ""
-slug: ""
 tags:
   - user-experience
 title: Build a voice-first UX with Shortcuts and Apple Health

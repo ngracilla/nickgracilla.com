@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 date: 2024-08-16
 description: My preference going forward shall be "to visit."
 draft: false

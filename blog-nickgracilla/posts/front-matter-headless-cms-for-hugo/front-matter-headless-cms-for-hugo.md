@@ -1,13 +1,9 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 categories: ""
 cover: ""
 date: 2023-01-29T21:57:25.000Z
 description: The pending shutdown of Forestry.io had me looking for an alternative headless CMS. Front Matter runs locally, and was the perfect solution for my needs.
 draft: false
-slug: front-matter-headless-cms-for-hugo
 tags:
   - static-websites
 title: "Front Matter: a headless CMS for Hugo that runs in VS Code"
@@ -47,4 +43,3 @@ Out of the box, Front Matter "just worked." A joy! But there's plenty of room to
 
 Thank you, [Front Matter](https://twitter.com/frontmattercms), for making exactly what I needed!
 
-Questions? Comments? Send me a note on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

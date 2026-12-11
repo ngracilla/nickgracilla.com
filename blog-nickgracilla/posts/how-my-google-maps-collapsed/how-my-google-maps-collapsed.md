@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 categories: 
 cover: /img/googlemaps.png
 date: 2023-08-17T13:11:14.860Z
@@ -63,4 +60,3 @@ There are likely a dozen more use cases. Over the next few posts, I'll document 
 
 ***
 
-Questions? Comments? Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

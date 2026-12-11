@@ -1,6 +1,5 @@
 ---
-title:
-slug: ai-impacts-business-consulting
+title: "Conversations: AI Impacts in Business & Consulting"
 description:
 tags:
 date: 2026-12-11

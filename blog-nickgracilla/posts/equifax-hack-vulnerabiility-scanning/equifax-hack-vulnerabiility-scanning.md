@@ -1,9 +1,6 @@
 ---
 advanced_seo: true
 aliases: []
-authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
 date: "2021-10-09T19:46:19Z"
 description: More than 200 million customer records were stolen in the largest data
   breach in history. What's worse, the hack could have been avoided.
@@ -11,7 +8,6 @@ highlight: false
 image_caption: ""
 noindex: false
 seo_title: ""
-slug: ""
 tags:
 - Security
 title: Equifax paid a $425M settlement for an avoidable hack

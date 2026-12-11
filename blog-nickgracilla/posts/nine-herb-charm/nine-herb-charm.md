@@ -1,6 +1,5 @@
 ---
 title: A modern Hamnet herb garden
-slug: nine-herb-charm
 description: What's to learn from an ancient Anglo-Saxon herb charm?
 tags:
 date: 2026-07-10

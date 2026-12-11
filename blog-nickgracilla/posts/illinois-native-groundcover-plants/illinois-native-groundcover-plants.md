@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 categories: 
 cover: /img/Asarum_canadense_4.jpg
 date: 2023-09-08

@@ -1,6 +1,5 @@
 ---
 title: Samsung killed TV Ambient Mode
-slug: samsung-enshittification
 description: It's everything wrong with "Smart" devices
 tags:
 date: 2026-07-24

@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 cover: /img/notion-er-diagram.png
 date: 2022-06-10T17:36:28Z
 description: Clarify complex Notion apps with diagrams featuring 'just enough' ER notation to get it done.
@@ -28,6 +25,6 @@ Demo time! Let's use the quintessential example: Customers place Orders for Prod
 
 The complete documentation looks like this:
 
-{{< gist nicfits d1680b21e49b820c5b2507504006e5b0 >}}
+[See the Mermaid ER diagram documentation as a GitHub gist](https://gist.github.com/nicfits/d1680b21e49b820c5b2507504006e5b0).
 
 [Download a copy of this Notion template](https://ionized-growth-5f5.notion.site/Demo-Customers-Orders-Products-286be0e19c9a41d892b5638779130c97?pvs=73) and click on the Colophon to see the documentation diagrams. Let me know if you find this helpful!

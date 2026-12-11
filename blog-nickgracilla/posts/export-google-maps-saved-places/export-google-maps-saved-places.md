@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 categories: 
 cover: /img/takeout-google-maps-saved-places.png
 date: 2023-08-20T15:32:10.345Z
@@ -58,4 +55,3 @@ The confusingly named [Google My Maps](https://www.google.com/maps/about/mymaps/
 
 ***
 
-Questions? Comments? Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

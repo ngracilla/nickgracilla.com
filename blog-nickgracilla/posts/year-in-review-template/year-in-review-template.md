@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 categories: 
 cover: /img/IMG_5045.jpeg
 date: 2023-12-16T16:50:59.987Z

@@ -1,6 +1,5 @@
 ---
 title: Bookclub dinner ideas for The Correspondent, by Virginia Evans
-slug: book-club-dinner-ideas-for-the-correspondent
 description: You can do better than Maryland crabcakes
 tags:
   - book-reviews

@@ -1,7 +1,4 @@
 ---
-authors:
-- image: https://github.com/ngracilla.png
-  name: Nick Gracilla
 cover: /img/ulysses-kanban-status.png
 date: "2020-05-22T00:00:00Z"
 description: I've used — and maybe misused — Ulysses as my primary writing app for
@@ -80,4 +77,4 @@ Setting up individual filters is the hardest part. Since most have two tags to a
 2. **Click the Status Board Group for a quick overview**. The group will list every document at each filter stage, so you can quickly scan down the statuses and see where things are.
 3. **Set your project keywords as favorites**.  Somewhat hidden feature, but in any document -> Attachments -> Keywords -> `+` marker -> Manage Keywords brings up a modal where you can set your Favorites.  This moves your project keywords one click closer — click the +, and see them right away.
 
-How about you?  How do you keep your Ulysses writing projects sorted?  Feel free to send me a note on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).
+How about you?  How do you keep your Ulysses writing projects sorted?

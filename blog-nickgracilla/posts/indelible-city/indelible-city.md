@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 date: 2022-07-19T15:22:48Z
 description: We have no choice but to reinvent ourselves.
 draft: false

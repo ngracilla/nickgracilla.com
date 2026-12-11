@@ -1,12 +1,8 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-rapidly-develop-modules-locally/
 date: 2020-06-09T05:00:00Z
 description: With a simple configuration change, it's easy to develop modules locally, without a lot of git pulls and pushes
 mermaid: false
-slug: ""
 tags:
   - static-websites
 title: "Master Hugo modules: rapidly develop modules locally"
@@ -59,4 +55,4 @@ Thanks to this method, it becomes easy to develop and test a module using featur
 
 ## That’s it.
 
-Developing Hugo modules locally saves a ton of time in git pushes, pulls, and server latencies. Try it out, and feel free to drop me a note about your experiences. I’m at Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).
+Developing Hugo modules locally saves a ton of time in git pushes, pulls, and server latencies. Try it out.

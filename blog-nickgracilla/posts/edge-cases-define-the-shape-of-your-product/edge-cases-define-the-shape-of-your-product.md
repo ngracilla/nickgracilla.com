@@ -1,9 +1,6 @@
 ---
 advanced_seo: true
 aliases: 
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: ""
 date: 2021-03-30T14:01:24Z
 description: Edge cases embody what a software system can and cannot do—and what it can't do well and for whom. Improve your business by exploring them well.
@@ -13,7 +10,6 @@ image_caption: "The edge of town in Sorano, Italy. "
 noindex: false
 overline: Application Design
 seo_title: ""
-slug: ""
 tags:
   - product-management
 title: Edge cases are opportunities to excel

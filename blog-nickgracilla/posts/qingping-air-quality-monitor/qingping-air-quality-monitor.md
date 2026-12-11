@@ -1,5 +1,4 @@
 ---
-author: Nick Gracilla
 categories: 
 cover: ""
 date: 2025-01-26T23:50:19.614Z

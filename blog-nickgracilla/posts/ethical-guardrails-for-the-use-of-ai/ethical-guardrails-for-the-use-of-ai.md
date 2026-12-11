@@ -1,6 +1,5 @@
 ---
 title:
-slug: ethical-guardrails-for-the-use-of-ai
 description:
 tags:
 date: 2025-03-20

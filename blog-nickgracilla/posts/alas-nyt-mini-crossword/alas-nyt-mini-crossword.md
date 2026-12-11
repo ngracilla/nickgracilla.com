@@ -1,6 +1,5 @@
 ---
 title: Alas, NYT Mini Crossword
-slug: alas-nyt-mini-crossword
 description: Another case study for change management
 tags:
 date: 2025-10-30

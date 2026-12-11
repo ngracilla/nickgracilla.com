@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 categories: 
 cover: /img/Liceo artistico statale paolo toschi.JPG
 date: 2023-09-22T13:23:11.909Z
@@ -33,4 +30,3 @@ Thats it! I can often add ten or so terms a day on a new engagement or the start
 
 ***
 
-Questions? Comments? Find me on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social).

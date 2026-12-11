@@ -52,7 +52,7 @@ Sometimes, headers fall immediately after each other. This section exercises the
 
 #### Steps
 
-{{% steps %}}
+%% steps %%
 
 ### Step 1
 
@@ -62,7 +62,7 @@ This is the first step.
 
 This is the second step.
 
-{{% /steps %}}
+%% /steps %%
 
 
 
@@ -238,7 +238,7 @@ unlisted: true
 
 ## Shortcode Highlight
 
-{{< highlight html >}}
+```html
 <section id="main">
   <div>
    <h1 id="title">{{ .Title }}</h1>
@@ -247,11 +247,11 @@ unlisted: true
     {{ end }}
   </div>
 </section>
-{{< /highlight >}}
+```
 
 ## Shortcode Highlight: table option
 
-{{< highlight html "linenos=table" >}}
+```html
 <section id="main">
   <div>
    <h1 id="title">{{ .Title }}</h1>
@@ -260,11 +260,11 @@ unlisted: true
     {{ end }}
   </div>
 </section>
-{{< /highlight >}}
+```
 
 ## Go HTML template: Linenos True
 
-{{< highlight go-html-template "linenos=true" >}}
+```html
 <nav id="primary-nav" class="row" role="navigation">
   {{ if .Site.Menus.main }}
     <ul class="menu">
@@ -275,11 +275,11 @@ unlisted: true
     <hr />
   {{- end -}}
 </nav>
-{{< /highlight >}}
+```
 
 ## Go HTML template: Linenos False
 
-{{< highlight go-html-template "linenos=false" >}}
+```html
 <nav id="primary-nav" class="row" role="navigation">
   {{ if .Site.Menus.main }}
     <ul class="menu">
@@ -290,11 +290,11 @@ unlisted: true
     <hr />
   {{- end -}}
 </nav>
-{{< /highlight >}}
+```
 
 ## Go HTML template: Linenos Inline
 
-{{< highlight go-html-template "linenos=inline" >}}
+```html
 <nav id="primary-nav" class="row" role="navigation">
   {{ if .Site.Menus.main }}
     <ul class="menu">
@@ -305,4 +305,4 @@ unlisted: true
     <hr />
   {{- end -}}
 </nav>
-{{< /highlight >}}
+```

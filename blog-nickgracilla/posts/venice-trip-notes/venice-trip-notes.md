@@ -1,5 +1,4 @@
 ---
-author: Nick Gracilla
 categories: 
 cover: /img/Venice.jpg
 date: 2024-12-13T13:48:03.100Z

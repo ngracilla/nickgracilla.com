@@ -1,6 +1,5 @@
 ---
 title: Overcoming Functional Fixedness
-slug: overcoming-functional-fixedness
 description: Ways to nudge your frame of mind to see things afresh
 tags:
   - productivity

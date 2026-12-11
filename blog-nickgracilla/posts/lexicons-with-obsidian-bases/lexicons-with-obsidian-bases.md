@@ -1,6 +1,5 @@
 ---
 title: Master new terminology with Obsidian Bases
-slug: lexicons-with-obsidian-bases
 description: Obsidian's beta release of Bases makes it easy to build your own personal lexicon
 tags:
 date: 2025-05-31

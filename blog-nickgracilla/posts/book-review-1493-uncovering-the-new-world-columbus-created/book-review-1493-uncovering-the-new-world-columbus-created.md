@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 cover: /uploads/9862761.jpg
 date: 2020-06-24T05:00:00Z
 description: "A rollercoaster recounting of the impact of what is now called the Columbian Exchange: globalization V1.0"

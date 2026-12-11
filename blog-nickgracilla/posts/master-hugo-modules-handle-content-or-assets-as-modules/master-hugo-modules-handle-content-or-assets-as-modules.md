@@ -1,12 +1,8 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-handle-content-or-assets-as-modules/
 date: 2020-05-13T05:00:00Z
 description: Develop master libraries of reusable, read-only resources shared across multiple projects through easy-to-use Hugo modules.
 mermaid: false
-slug: ""
 tags:
   - static-websites
 title: "Master Hugo modules: handle content or assets as modules"
@@ -75,4 +71,4 @@ Git-based headless CMSes like [Forestry](https://www.forestry.io) and [NetlifyCM
 
 ## Up next in the Mastering Hugo Modules series
 
-Folding content and asset modules into your project workflow will help for any projects that have shared assets: brand style guides, logo assets, and more are now readily and consistently available. The next articles will consider private repos — not everything can be public after all — as well as module development time and modules and functions.  Feel free to drop me a note on Bluesky [@nickgracilla](https://bsky.app/profile/nickgracilla.bsky.social) if you have ideas or questions.
+Folding content and asset modules into your project workflow will help for any projects that have shared assets: brand style guides, logo assets, and more are now readily and consistently available. The next articles will consider private repos — not everything can be public after all — as well as module development time and modules and functions.

@@ -1,9 +1,6 @@
 ---
 advanced_seo: true
 aliases: 
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: ""
 date: 2021-10-10T19:46:19Z
 description: "What if there were a magic wand that could increase double your site conversions? There is: it's called performance, and it's typically ignored. Here's how to change that."
@@ -13,7 +10,6 @@ image_caption: ""
 noindex: false
 overline: Performance
 seo_title: ""
-slug: ""
 tags:
   - product-management
   - website-development

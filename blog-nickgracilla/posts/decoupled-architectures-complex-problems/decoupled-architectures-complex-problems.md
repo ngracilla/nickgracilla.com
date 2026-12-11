@@ -1,9 +1,6 @@
 ---
 advanced_seo: true
 aliases: 
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: ""
 date: 2021-10-11T19:46:19Z
 description: If you hang around technology folks long enough, you'll eventually hear about headless, which makes me think of chickens. In fact, it's an architecture design pattern that helps businesses handle new problems.
@@ -13,7 +10,6 @@ image_caption: ""
 noindex: false
 overline: Strategy
 seo_title: ""
-slug: ""
 tags:
   - static-websites
   - product-management

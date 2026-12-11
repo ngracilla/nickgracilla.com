@@ -1,9 +1,6 @@
 ---
 advanced_seo: true
 aliases: 
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: ""
 date: 2021-04-02T19:46:19Z
 description: Normally, we should always present information in easily consumable ways. But sometimes, you've got to stop the train. See when disruptive design helps users, and how.
@@ -12,7 +9,6 @@ highlight: true
 image_caption: ""
 noindex: false
 seo_title: ""
-slug: ""
 tags:
   - user-experience
 title: When should information design disrupt the flow?

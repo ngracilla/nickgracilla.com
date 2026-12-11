@@ -1,6 +1,5 @@
 ---
 title: Siri, please fix my iPhone settings
-slug: siri-fix-my-iphone-settings
 description: Rethinking AIs as useful tools guiding us through needless complexity
 tags:
   - AI

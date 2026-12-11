@@ -1,6 +1,5 @@
 ---
 title: "Notes: Fundamentals of Machine Learning"
-slug: fundamentals-of-machine-learning
 description: Course notes on AI studies from Datacamp
 tags:
   - AI

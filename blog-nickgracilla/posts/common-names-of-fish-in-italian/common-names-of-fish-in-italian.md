@@ -1,7 +1,4 @@
 ---
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: https://intermediateitalian.com/vocabulario/2024-04-13-fish-names/
 categories: 
 cover: /img/venice-fish-market.jpeg

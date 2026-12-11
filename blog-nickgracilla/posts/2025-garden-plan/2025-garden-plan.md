@@ -1,6 +1,5 @@
 ---
 title: A garden plan for 2025
-slug: 2025-garden-plan
 description: Plotting a modern Tudor-inspired culinary herb garden
 tags:
   - gardening

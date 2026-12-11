@@ -1,9 +1,6 @@
 ---
 advanced_seo: false
 aliases: 
-authors:
-  - image: https://github.com/ngracilla.png
-    name: Nick Gracilla
 canonical: ""
 date: 2022-02-08T04:41:07Z
 description: The application architecture of legacy CMSes creates challenges.
@@ -13,7 +10,6 @@ image_caption: The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019.
 noindex: false
 overline: Explain the web
 seo_title: ""
-slug: ""
 tags:
   - static-websites
 title: What is a legacy content management system?
