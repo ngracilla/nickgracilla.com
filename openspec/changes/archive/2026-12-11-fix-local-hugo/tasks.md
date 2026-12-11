@@ -13,4 +13,4 @@
 ## 3. Pin Netlify
 
 - [x] 3.1 Add `HUGO_VERSION` to `netlify.toml`, keeping the headers; verify the local build still succeeds
-- [ ] 3.2 (Author) Commit and push; verify the Netlify deploy succeeds and its log shows the pinned version
+- [ ] 3.2 (Author) Commit and push; verify the Netlify deploy succeeds and its log shows the pinned version (pushed in 4df3f3b on 2026-12-11; deploy not yet verified)
