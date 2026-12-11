@@ -1,8 +1,8 @@
 ## 1. Setup
 
-- [ ] 1.1 Create the `try-astro` branch and an Astro project beside the Hugo files; verify `npm run dev` serves a page
-- [ ] 1.2 Delete the ignored `public/` output, move `static/` to `public/`, and ignore `dist/` instead of `public/`; verify `git status` shows the images as moved, not lost
-- [ ] 1.3 Spike callouts, math, Mermaid and steps in Sätteri; record the processor decision in design.md with a sample page showing all four
+- [x] 1.1 Create the `try-astro` branch and an Astro project beside the Hugo files; verify `npm run dev` serves a page
+- [x] 1.2 Delete the ignored `public/` output, move `static/` to `public/`, and ignore `dist/` instead of `public/`; verify `git status` shows the images as moved, not lost
+- [x] 1.3 Spike callouts, math, Mermaid and steps in Sätteri; record the processor decision in design.md with a sample page showing all four
 
 ## 2. Content
 

@@ -31,6 +31,8 @@ Rename each post to `<slug>/<slug>.md`, where the slug is the path Hugo serves t
 ### 3. Markdown processor: Sätteri, verified first
 Use Astro's default so the weekendtripnotes plugins can be reused. It does not render callouts or math by default, so the first task is a spike covering callouts, math (KaTeX), Mermaid and steps. If any can't be done cleanly, switch to `@astrojs/markdown-remark` with the established remark/rehype plugins and port the reused ones.
 
+**Spike result (2026-12-11): staying on Sätteri.** Math parses natively (`$$` only, so prices like $5 stay text) and renders with KaTeX; callouts, steps and Mermaid each took one small plugin in `src/lib/markdown/`. The style guide page shows all four.
+
 ### 4. Mermaid renders in the browser
 Load the library only on pages that have a diagram. Build-time rendering would need a headless browser on Netlify.
 

@@ -1,6 +1,8 @@
 .DS_Store
 .hugo_build.lock
-public/
+dist/
+node_modules/
+.astro/
 # Local only: Netlify can't read asdf's "extended_" version name
 .tool-versions
 # Personal Claude Code permissions
