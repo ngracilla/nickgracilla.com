@@ -1,28 +1,78 @@
+/* "Field guide": Prairie by day, Embers by night. */
 :root {
-	--bg: #ffffff;
-	--bg-soft: #f5f6f8;
-	--text: #111827;
-	--text-soft: #4b5563;
-	--text-faint: #6b7280;
-	--border: #e5e7eb;
-	--link: #006ae0;
-	--nav-bg: rgb(255 255 255 / 0.85);
-	--font: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-	--mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-	--measure: 48rem;
+	--bg: #fcfaf5;
+	--card: #fffdf9;
+	--text: #2e261d;
+	--text-soft: #6a5c4c;
+	--text-faint: #6a5c4c;
+	--link: #9a4a24;
+	--border: #e6dccb;
+	--bg-soft: #f5efe2; /* code and other inset surfaces */
+
+	--glow-1: #f3d3a8;
+	--glow-2: #cfd8bb;
+	--glow-3: #efc4ad;
+	--glow-strength: 0.3;
+
+	--astro-code-foreground: var(--text);
+	--astro-code-background: var(--bg-soft);
+	--astro-code-token-function: #9a4a24;
+	--astro-code-token-link: #9a4a24;
+	--astro-code-token-string: #556b2f;
+	--astro-code-token-string-expression: #556b2f;
+	--astro-code-token-keyword: #7a4b7a;
+	--astro-code-token-comment: #78695a;
+	--astro-code-token-punctuation: #78695a;
+	--astro-code-token-constant: #805f00;
+	--astro-code-token-parameter: #805f00;
+
+	--callout-note: #3a6478;
+	--callout-warning: #805f00;
+	--callout-caution: #a3361f;
+	--callout-important: #7a4b7a;
+
+	/* Titles are softened: warmed toward the accent, then faded into the page. */
+	--title: color-mix(in srgb, var(--bg) 10%, color-mix(in srgb, var(--link) 35%, var(--text)));
+	--title-weight: 525;
+	--nav-bg: color-mix(in srgb, var(--bg) 82%, transparent);
+
+	--font: 'Source Serif 4 Variable', Charter, Georgia, serif;
+	--font-heading: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+	--mono: 'JetBrains Mono Variable', ui-monospace, Menlo, Consolas, monospace;
+	--measure: 44rem;
 	--page: 80rem;
 	--nav-height: 4rem;
 	color-scheme: light;
 }
 
 :root[data-theme='dark'] {
-	--bg: #111111;
-	--bg-soft: #1c1c1e;
-	--text: #f3f4f6;
-	--text-soft: #d1d5db;
-	--text-faint: #9ca3af;
-	--border: #2e2e32;
-	--link: #58a6ff;
-	--nav-bg: rgb(17 17 17 / 0.85);
+	--bg: #1a1512;
+	--card: #231d18;
+	--text: #ede4d8;
+	--text-soft: #b9a999;
+	--text-faint: #b9a999;
+	--link: #eaa675;
+	--border: #3d3229;
+	--bg-soft: #241d17;
+
+	--glow-1: #52301c;
+	--glow-2: #34391f;
+	--glow-3: #4a2620;
+	--glow-strength: 0.6;
+
+	--astro-code-token-function: #eaa675;
+	--astro-code-token-link: #eaa675;
+	--astro-code-token-string: #b9cc8a;
+	--astro-code-token-string-expression: #b9cc8a;
+	--astro-code-token-keyword: #d6a3d6;
+	--astro-code-token-comment: #a1917f;
+	--astro-code-token-punctuation: #a1917f;
+	--astro-code-token-constant: #e5c07b;
+	--astro-code-token-parameter: #e5c07b;
+
+	--callout-note: #8cbfd4;
+	--callout-warning: #e5c07b;
+	--callout-caution: #ef9a85;
+	--callout-important: #d6a3d6;
 	color-scheme: dark;
 }

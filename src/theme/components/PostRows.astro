@@ -1,0 +1,26 @@
+---
+import { formatMonth, formatMonthYear } from '../../lib/content/format.ts';
+import { postUrl, type Post } from '../../lib/content/posts.ts';
+
+/** One line per post: when, then title. */
+const { posts, when = 'month-year' } = Astro.props as { posts: Post[]; when?: 'month' | 'month-year' };
+const format = when === 'month' ? formatMonth : formatMonthYear;
+---
+
+<ul class:list={['rows', when]}>
+	{posts.map((post) => (
+		<li>
+			<time datetime={post.data.date.toISOString()}>{format(post.data.date)}</time>
+			<a href={postUrl(post)}>{post.data.title}</a>
+		</li>
+	))}
+</ul>
+
+<style>
+	ul { list-style: none; margin: 0; padding: 0; }
+	li { display: flex; gap: 1rem; padding: 0.4rem 0; }
+	time { flex: none; width: 5.5rem; color: var(--text-faint); }
+	.month time { width: 2.75rem; }
+	a { color: var(--text); text-decoration: none; }
+	a:hover { text-decoration: underline; text-decoration-color: var(--link); }
+</style>

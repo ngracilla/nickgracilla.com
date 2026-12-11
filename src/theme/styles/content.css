@@ -1,8 +1,8 @@
 /* Rendered Markdown. */
 .content { overflow-wrap: break-word; }
-.content h2 { font-size: 1.875rem; margin: 2.5rem 0 0; padding-bottom: 0.25rem; border-bottom: 1px solid var(--border); }
-.content h3 { font-size: 1.5rem; margin: 2rem 0 0; }
-.content h4 { font-size: 1.25rem; margin: 1.5rem 0 0; }
+.content h2 { font-size: 1.6rem; margin: 2.5rem 0 0; padding-bottom: 0.25rem; border-bottom: 3px double var(--border); }
+.content h3 { font-size: 1.35rem; margin: 2rem 0 0; }
+.content h4 { font-size: 1.15rem; margin: 1.5rem 0 0; }
 .content p, .content ul, .content ol, .content table, .content pre, .content blockquote, .content .callout { margin: 1.25rem 0 0; }
 .content li { margin-top: 0.35rem; }
 .content img { display: block; border-radius: 8px; }
@@ -11,31 +11,30 @@
 .content blockquote { border-left: 3px solid var(--border); padding-left: 1rem; color: var(--text-soft); font-style: italic; margin-inline: 0; }
 .content blockquote > :first-child { margin-top: 0; }
 
-.content table { display: block; overflow-x: auto; border-collapse: collapse; width: max-content; max-width: 100%; }
-.content th, .content td { border: 1px solid var(--border); padding: 0.4rem 0.8rem; vertical-align: top; }
-.content th { background: var(--bg-soft); }
+.content table { display: block; overflow-x: auto; border-collapse: collapse; width: max-content; max-width: 100%; font-size: 1rem; }
+.content th, .content td { text-align: left; border-bottom: 1px solid var(--border); padding: 0.4rem 0.8rem; vertical-align: top; }
+.content th { font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.06em; color: var(--link); border-bottom: 3px double var(--border); }
 
 .content :not(pre) > code { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 6px; padding: 0.1em 0.35em; font-size: 0.9em; }
-.content code { font-family: var(--mono); }
-.content pre { padding: 1rem; border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; font-size: 0.875rem; line-height: 1.6; }
-:root[data-theme='dark'] .astro-code,
-:root[data-theme='dark'] .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
+.content code { font-family: var(--mono); font-variant-ligatures: none; } /* commands should read as typed */
+.content pre { padding: 1rem; border: 1px solid var(--border); border-radius: 6px; overflow-x: auto; font-size: 0.8rem; line-height: 1.6; background: var(--bg-soft); }
 
 .code-block { position: relative; }
-.copy-code { position: absolute; top: 0.5rem; right: 0.5rem; padding: 0.15rem 0.6rem; font-size: 0.75rem; background: var(--bg); border: 1px solid var(--border); border-radius: 6px; opacity: 0; }
+.copy-code { position: absolute; top: 0.5rem; right: 0.5rem; padding: 0.15rem 0.6rem; font-size: 0.75rem; background: var(--card); border: 1px solid var(--border); border-radius: 6px; opacity: 0; }
 .code-block:hover .copy-code, .copy-code:focus-visible { opacity: 1; }
 @media (hover: none) { .copy-code { opacity: 1; } }
 
-.callout { border: 1px solid; border-radius: 10px; padding: 0.75rem 1rem; border-color: var(--callout); background: color-mix(in srgb, var(--callout) 10%, transparent); }
+.callout { border: 1px solid var(--callout); border-radius: 4px; padding: 0.85rem 1.1rem; background: var(--card); outline: 3px double var(--border); outline-offset: 3px; }
+.content .callout { margin-inline: 6px; }
 .callout > :first-child { margin-top: 0; }
 .content .callout > :nth-child(2) { margin-top: 0.35rem; }
-.callout-title { font-weight: 600; }
-.callout-note { --callout: #3b82f6; }
-.callout-tip { --callout: #22c55e; }
-.callout-important { --callout: #a855f7; }
-.callout-warning { --callout: #eab308; }
-.callout-caution { --callout: #ef4444; }
-.callout-icon { --callout: #f59e0b; display: grid; grid-template-columns: auto 1fr; column-gap: 0.75rem; }
+.callout-title { font-family: var(--font-heading); font-weight: 700; color: var(--callout); }
+.callout-note { --callout: var(--callout-note); }
+.callout-tip { --callout: var(--link); }
+.callout-important { --callout: var(--callout-important); }
+.callout-warning { --callout: var(--callout-warning); }
+.callout-caution { --callout: var(--callout-caution); }
+.callout-icon { --callout: var(--link); display: grid; grid-template-columns: auto 1fr; column-gap: 0.75rem; }
 .callout-icon > .callout-title { grid-row: span 20; margin: 0; }
 .content .callout-icon > :not(.callout-title) { grid-column: 2; }
 .content .callout-icon > :nth-child(2) { margin-top: 0; }

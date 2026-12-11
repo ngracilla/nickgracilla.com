@@ -9,11 +9,13 @@ Here's what goes into this site: the tools, techniques and design I use to make 
 
 ## Typography
 
-Everything is set in your device's own sans-serif (San Francisco on Apple devices, Segoe UI on Windows, Roboto on Android), so it reads crisply and loads instantly. Code is set in your device's monospace. The site follows your system's light or dark setting, and remembers if you choose otherwise with the toggle at the top of the page.
+Headings are set in [Fraunces](https://github.com/undercasetype/Fraunces), a soft old-style serif with some personality. Body text is [Source Serif 4](https://github.com/adobe-fonts/source-serif), made for comfortable reading on screens, and code is in [JetBrains Mono](https://www.jetbrains.com/lp/mono/). All three are open source and served from this site, so your browser never has to ask Google or anyone else for them.
 
 ## Design
 
-The look grew out of [Hextra](https://github.com/imfing/hextra), a Hugo theme by Xin that served this site well. When I moved to Astro I rebuilt the parts I liked (the quiet navigation, the table of contents, search, callouts and numbered steps) as my own components, so I can change anything I want.
+I think of the site as a field guide: careful detail about something specific. Warm paper and rust by day, embers by night, with a faint wash of color that drifts slowly behind the page (it holds still if your device asks for less motion). The site follows your system's light or dark setting, and remembers if you choose otherwise with the toggle at the top.
+
+It's my own theme. Its first version grew out of [Hextra](https://github.com/imfing/hextra), a Hugo theme by Xin that served this site well.
 
 ## Words
 
@@ -30,6 +32,7 @@ These packages build the site:
 - [astro](https://www.npmjs.com/package/astro): the static site generator
 - [satteri](https://www.npmjs.com/package/satteri) and [@astrojs/markdown-satteri](https://www.npmjs.com/package/@astrojs/markdown-satteri): turn the Markdown notes into pages
 - [sharp](https://www.npmjs.com/package/sharp): resizes and compresses photos
+- [@fontsource-variable/fraunces](https://www.npmjs.com/package/@fontsource-variable/fraunces), [source-serif-4](https://www.npmjs.com/package/@fontsource-variable/source-serif-4) and [jetbrains-mono](https://www.npmjs.com/package/@fontsource-variable/jetbrains-mono): the typefaces
 - [pagefind](https://www.npmjs.com/package/pagefind): search, with no server behind it
 - [katex](https://www.npmjs.com/package/katex): typesets math
 - [mermaid](https://www.npmjs.com/package/mermaid): draws diagrams

@@ -9,13 +9,30 @@ const ignoredCommits = () =>
 		readFileSync(IGNORE_FILE, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')),
 	));
 
-/** The newest date in `git log --format="%H %cI"` output whose commit isn't ignored. */
+const COMMIT = /^([0-9a-f]+) (\d{4}-\d\d-\d\dT\S+)$/;
+// Choosing a home page favorite isn't an edit to the post.
+const FAVORITE_LINE = /^[+-]favorite:/;
+
+/**
+ * The newest date in `git log --format="%H %cI" --patch --unified=0` output, skipping ignored
+ * commits and commits that only changed the `favorite` property.
+ */
 export function newestDate(log: string, skip: Set<string>): Date | undefined {
+	const commits: { sha: string; when: string; changed: string[] }[] = [];
+	let inHunk = false;
 	for (const line of log.split('\n')) {
-		const [sha, when] = line.trim().split(' ');
-		if (sha && when && !skip.has(sha)) return new Date(when);
+		const header = COMMIT.exec(line);
+		if (header) {
+			commits.push({ sha: header[1], when: header[2], changed: [] });
+			inHunk = false;
+		} else if (line.startsWith('@@')) inHunk = true;
+		else if (line.startsWith('diff --git')) inHunk = false;
+		else if (inHunk && /^[+-]/.test(line)) commits.at(-1)?.changed.push(line);
 	}
-	return undefined;
+	const edit = commits.find(
+		({ sha, changed }) => !skip.has(sha) && !(changed.length && changed.every((l) => FAVORITE_LINE.test(l))),
+	);
+	return edit && new Date(edit.when);
 }
 
 /**
@@ -24,7 +41,10 @@ export function newestDate(log: string, skip: Set<string>): Date | undefined {
  */
 export function lastUpdated(file: string): Date | undefined {
 	try {
-		const log = execFileSync('git', ['log', '--follow', '--format=%H %cI', '--', file], { encoding: 'utf8' });
+		const log = execFileSync('git', ['log', '--follow', '--format=%H %cI', '--patch', '--unified=0', '--', file], {
+			encoding: 'utf8',
+			maxBuffer: 64 * 1024 * 1024,
+		});
 		return newestDate(log, ignoredCommits());
 	} catch {
 		return undefined;

@@ -5,7 +5,7 @@ export const site: SiteConfig = {
 	description: "Nick Gracilla's blog, projects, and resume",
 	author: 'Nick Gracilla',
 	nav: [
-		{ label: 'Blog', href: '/posts/' },
+		{ label: 'Writing', href: '/posts/' },
 		{ label: 'About', href: '/about/' },
 		{ label: 'Projects', href: '/projects/' },
 	],

@@ -1,10 +1,17 @@
 const DATE = { year: 'numeric', month: 'long', day: 'numeric' } as const;
 
-/** "July 10, 2026". A bare date is read as written; a timestamp is shown in Chicago time. */
-export function formatDate(date: Date): string {
-	const bare = date.getUTCHours() === 0 && date.getUTCMinutes() === 0 && date.getUTCSeconds() === 0;
-	return date.toLocaleDateString('en-US', { ...DATE, timeZone: bare ? 'UTC' : 'America/Chicago' });
-}
+// A bare date is read as written; a timestamp is shown in Chicago time.
+const zone = (date: Date) =>
+	date.getUTCHours() === 0 && date.getUTCMinutes() === 0 && date.getUTCSeconds() === 0 ? 'UTC' : 'America/Chicago';
+const show = (date: Date, parts: Intl.DateTimeFormatOptions) => date.toLocaleDateString('en-US', { ...parts, timeZone: zone(date) });
+
+/** "July 10, 2026" */
+export const formatDate = (date: Date) => show(date, DATE);
+/** "Jul" */
+export const formatMonth = (date: Date) => show(date, { month: 'short' });
+/** "Jul 2026" */
+export const formatMonthYear = (date: Date) => show(date, { month: 'short', year: 'numeric' });
+export const yearOf = (date: Date) => show(date, { year: 'numeric' });
 
 /** A tag's URL segment: lowercase, spaces as hyphens. */
 export function tagSlug(tag: string): string {

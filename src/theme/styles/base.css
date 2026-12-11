@@ -1,15 +1,55 @@
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: calc(var(--nav-height) + 1rem); -webkit-text-size-adjust: 100%; }
+html { background: var(--bg); scroll-padding-top: calc(var(--nav-height) + 1rem); -webkit-text-size-adjust: 100%; }
 body {
 	margin: 0;
-	background: var(--bg);
+	position: relative;
+	isolation: isolate;
 	color: var(--text);
 	font-family: var(--font);
-	line-height: 1.7;
+	font-size: 1.125rem;
+	line-height: 1.65;
 }
-a { color: var(--link); text-underline-offset: 2px; }
-h1, h2, h3, h4 { line-height: 1.25; letter-spacing: -0.015em; }
+
+/* A slow, faint wash of color behind every page. Only `transform` animates, which is cheap to draw. */
+body::before {
+	content: '';
+	position: fixed;
+	inset: -25vmax;
+	z-index: -1;
+	pointer-events: none;
+	opacity: var(--glow-strength);
+	background:
+		radial-gradient(40vmax 35vmax at 28% 26%, var(--glow-1), transparent 70%),
+		radial-gradient(38vmax 40vmax at 74% 36%, var(--glow-2), transparent 70%),
+		radial-gradient(45vmax 35vmax at 50% 76%, var(--glow-3), transparent 70%);
+	animation: drift 24s ease-in-out infinite alternate;
+}
+@keyframes drift {
+	0% { transform: translate(0, 0) rotate(0deg) scale(1); }
+	50% { transform: translate(7vmax, -4vmax) rotate(12deg) scale(1.1); }
+	100% { transform: translate(-6vmax, 6vmax) rotate(-10deg) scale(0.96); }
+}
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+@media print { body::before { display: none; } }
+
+a { color: var(--link); text-underline-offset: 3px; }
+h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: var(--title-weight); color: var(--title); line-height: 1.25; }
 img { max-width: 100%; height: auto; }
 button { font: inherit; color: inherit; cursor: pointer; }
-.page-title { font-size: 2.25rem; margin: 0.5rem 0 1rem; }
-.meta { color: var(--text-faint); font-size: 0.875rem; }
+.page-title { font-size: 2.4rem; line-height: 1.2; margin: 0.5rem 0 0.75rem; text-wrap: balance; }
+.meta { color: var(--text-faint); font-size: 0.9rem; }
+@media (max-width: 36rem) { .page-title { font-size: 1.9rem; } }
+
+/* Section labels: "Start here", "Lately", "Related", years. */
+.label {
+	font-family: var(--font-heading);
+	font-weight: 700;
+	font-size: 1.15rem;
+	font-variant: small-caps;
+	text-transform: lowercase;
+	letter-spacing: 0.09em;
+	color: var(--link);
+	border-bottom: 3px double var(--border);
+	padding-bottom: 0.25rem;
+	margin: 2.75rem 0 1rem;
+}

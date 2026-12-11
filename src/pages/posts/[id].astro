@@ -1,26 +1,26 @@
 ---
 import { getEntry, render } from 'astro:content';
 import { formatDate, imageUrl } from '../../lib/content/format.ts';
-import { listedPosts, postUrl, publishedPosts, summary, type Post } from '../../lib/content/posts.ts';
+import { listedPosts, publishedPosts, summary, type Post } from '../../lib/content/posts.ts';
+import { relatedPosts } from '../../lib/content/select.ts';
 import { lastUpdated } from '../../lib/content/updated.ts';
 import { site } from '../../site/site.config.ts';
 import Enhancements from '../../theme/components/Enhancements.astro';
+import PostRows from '../../theme/components/PostRows.astro';
 import TagList from '../../theme/components/TagList.astro';
+import TocInline from '../../theme/components/TocInline.astro';
 import Base from '../../theme/layouts/Base.astro';
 import WithToc from '../../theme/layouts/WithToc.astro';
 
 export async function getStaticPaths() {
-	const listed = await listedPosts(); // newest first
-	return (await publishedPosts()).map((post) => {
-		const i = listed.findIndex((p) => p.id === post.id);
-		return {
-			params: { id: post.id },
-			props: { post, older: i >= 0 ? listed[i + 1] : undefined, newer: i > 0 ? listed[i - 1] : undefined },
-		};
-	});
+	const listed = await listedPosts();
+	return (await publishedPosts()).map((post) => ({
+		params: { id: post.id },
+		props: { post, related: relatedPosts(post, listed) },
+	}));
 }
 
-const { post, older, newer } = Astro.props as { post: Post; older?: Post; newer?: Post };
+const { post, related } = Astro.props as { post: Post; related: Post[] };
 const { Content, headings } = await render(post);
 
 const signoff = await getEntry('fragments', 'signoff');
@@ -45,18 +45,19 @@ const showUpdated = updated && updated > post.data.date && formatDate(updated) !
 				{showUpdated && <> · Updated on <time datetime={updated.toISOString()}>{formatDate(updated)}</time></>}
 			</p>
 			<div data-pagefind-ignore><TagList tags={post.data.tags} /></div>
+			{post.data.toc && <TocInline headings={headings} />}
 			<div class="content">
 				{post.data.cover && <img class="cover" src={imageUrl(post.data.cover)} alt="" />}
 				<Content />
 			</div>
+			{related.length > 0 && (
+				<section data-pagefind-ignore>
+					<h2 class="label">Related</h2>
+					<PostRows posts={related} />
+				</section>
+			)}
 			{Signoff && (
 				<aside class="signoff content" data-pagefind-ignore><Signoff /></aside>
-			)}
-			{(older || newer) && (
-				<nav class="pager" aria-label="More posts" data-pagefind-ignore>
-					{older ? <a href={postUrl(older)} rel="prev">← {older.data.title}</a> : <span />}
-					{newer && <a class="newer" href={postUrl(newer)} rel="next">{newer.data.title} →</a>}
-				</nav>
 			)}
 		</article>
 	</WithToc>
@@ -65,10 +66,7 @@ const showUpdated = updated && updated > post.data.date && formatDate(updated) !
 
 <style>
 	.cover { margin-top: 1.5rem; }
-	.signoff { margin-top: 3rem; padding: 1.25rem 0; border-block: 1px solid var(--border); color: var(--text-soft); }
+	.signoff { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border); color: var(--text-soft); }
 	.signoff :global(p:first-child) { margin-top: 0; }
 	.signoff :global(p:last-child) { margin-bottom: 0; }
-	.pager { display: flex; justify-content: space-between; gap: 2rem; margin-top: 2rem; font-size: 0.95rem; }
-	.pager a { max-width: 48%; text-decoration: none; }
-	.newer { margin-left: auto; text-align: right; }
 </style>

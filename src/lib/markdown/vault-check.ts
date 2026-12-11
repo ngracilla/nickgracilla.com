@@ -104,7 +104,9 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 			if (!found) report(`refers to a missing image: ${url}`);
 		};
 
-		if (typeof data.cover === 'string' && data.cover) checkImage(data.cover);
+		for (const image of [data.cover, data.photo]) {
+			if (typeof image === 'string' && image) checkImage(image);
+		}
 		for (const message of stepsProblems(source)) report(message);
 
 		walk(tree, (node) => {

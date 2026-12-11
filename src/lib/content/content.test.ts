@@ -7,6 +7,20 @@ describe('updated date', () => {
 		const log = 'bbb 2026-12-11T09:00:00-06:00\naaa 2025-03-29T10:00:00-05:00\n';
 		expect(newestDate(log, new Set(['bbb']))?.getUTCFullYear()).toBe(2025);
 	});
+
+	const patch = (sha: string, when: string, ...lines: string[]) =>
+		[`${sha} ${when}`, '', 'diff --git a/p.md b/p.md', '--- a/p.md', '+++ b/p.md', '@@ -3 +3 @@', ...lines].join('\n');
+	const original = patch('aaa', '2025-03-29T10:00:00-05:00', '+Hello');
+
+	it('skips a commit that only marks or reorders a favorite', () => {
+		const log = [patch('ccc', '2026-12-11T09:00:00-06:00', '-favorite: 2', '+favorite: 1'), patch('bbb', '2026-12-10T09:00:00-06:00', '+favorite: 2'), original].join('\n');
+		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2025);
+	});
+
+	it('counts a commit that edits the text as well', () => {
+		const log = [patch('bbb', '2026-12-10T09:00:00-06:00', '+favorite: 2', '+A new paragraph'), original].join('\n');
+		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2026);
+	});
 });
 
 describe('formatting', () => {

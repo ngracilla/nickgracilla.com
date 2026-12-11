@@ -3,6 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { excerpt } from '../lib/content/format.ts';
 import { site } from '../site/site.config.ts';
 import Enhancements from '../theme/components/Enhancements.astro';
+import TocInline from '../theme/components/TocInline.astro';
 import Base from '../theme/layouts/Base.astro';
 import WithToc from '../theme/layouts/WithToc.astro';
 
@@ -25,6 +26,7 @@ const { Content, headings } = await render(page);
 	<WithToc headings={page.data.toc ? headings : []}>
 	<article data-pagefind-body={page.data.excludeSearch ? undefined : true}>
 		<h1 class="page-title">{page.data.title}</h1>
+		{page.data.toc && <TocInline headings={headings} />}
 		<div class="content"><Content /></div>
 	</article>
 	</WithToc>

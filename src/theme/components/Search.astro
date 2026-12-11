@@ -8,16 +8,17 @@
 </dialog>
 
 <style>
-	.search-open { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 8px; padding: 0.2rem 0.75rem; font-size: 0.875rem; color: var(--text-faint); }
+	.search-open { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.75rem; font-family: var(--font); font-size: 0.875rem; color: var(--text-faint); }
 	kbd { font-family: var(--mono); font-size: 0.75rem; margin-left: 0.5rem; }
-	dialog { width: min(40rem, calc(100vw - 2rem)); max-height: min(36rem, 80vh); margin-top: 10vh; padding: 0.75rem; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 12px; }
+	dialog { width: min(40rem, calc(100vw - 2rem)); max-height: min(36rem, 80vh); margin-top: 10vh; padding: 0.75rem; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; box-shadow: 3px 4px 0 rgb(0 0 0 / 0.08); }
 	dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 	input { width: 100%; font: inherit; padding: 0.5rem 0.75rem; background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; }
 	.status:empty { display: none; }
 	ol { list-style: none; margin: 0.5rem 0 0; padding: 0; }
 	ol :global(a) { display: block; padding: 0.5rem 0.75rem; border-radius: 8px; color: var(--text); text-decoration: none; }
 	ol :global(a:hover), ol :global(a:focus-visible) { background: var(--bg-soft); }
-	ol :global(strong) { display: block; }
+	ol :global(strong) { display: block; font-family: var(--font-heading); font-weight: var(--title-weight); color: var(--title); }
+	ol :global(mark) { background: color-mix(in srgb, var(--link) 20%, transparent); color: inherit; }
 	ol :global(span) { display: block; font-size: 0.875rem; color: var(--text-soft); }
 </style>
 

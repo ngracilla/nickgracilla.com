@@ -26,7 +26,8 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 
 - **New post:** use the Templater "post" template. It asks for a name and creates `posts/<slug>/<slug>.md` as a draft. The folder name is the URL: `/posts/<slug>/`. Keep the post's images in the same folder, one Markdown file per folder.
 - **Pages:** `about`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
-- **Post list introduction:** `home/home.md`.
+- **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
+- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Start here" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
 - **Publish:** set `draft: false`, commit and push to `master`. Netlify builds and deploys it, using the settings in `netlify.toml`.
 
@@ -36,8 +37,9 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | --- | --- |
 | `title`, `date` | Required (pages only need `title`) |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
-| `tags` | Each gets a page and an RSS feed |
-| `cover` | Image shown above the post |
+| `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
+| `cover` | Image shown above the post, and on its card if it's a favorite |
+| `favorite` | A number: shown on the home page, in that order |
 | `draft` | Not published |
 | `unlisted` | Published, but not in lists or feeds |
 | `excludeSearch` | Left out of search |
@@ -50,6 +52,13 @@ Anything else is ignored.
 
 - **Links to other posts:** ordinary relative Markdown links, as Obsidian writes them.
 - **Callouts:** `> [!NOTE]`, also `TIP`, `IMPORTANT`, `WARNING`, `CAUTION`.
+- **The short answer:** near the top of a how-to post, give searchers the answer first:
+
+  ```markdown
+  > [!TIP] The short answer
+  > Uninstall Homebrew, install it again, then reinstall your tools.
+  ```
+
 - **Math:** between `$$`. Single dollar signs are left as text.
 - **Diagrams:** a `mermaid` code block.
 - **Numbered steps:** wrap `###` headings in these markers, each on its own line with a blank line around it. Obsidian hides them.
@@ -70,7 +79,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 ## Code layout
 
-- `src/theme/`: layouts, components and styles. Colors and widths are in `styles/tokens.css`.
+- `src/theme/`: layouts, components and styles. Colors (light and dark), fonts, title softness and widths are in `styles/tokens.css`; a test checks that the colors stay readable. The background gradient is in `styles/base.css`, and the font files are imported in `layouts/Base.astro`.
 - `src/site/`: this site's name, navigation and links (`site.config.ts`), and the commits that "Updated on" dates ignore (`updated-ignore.txt`).
 - `src/lib/`: reading the vault, feeds, Markdown plugins and build checks.
 - `src/pages/`: one file per kind of page.
@@ -78,10 +87,9 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 ## Backlog
 
-- **A real home page.** `/` only redirects to `/posts/`.
-- **Redesign.** Make it my own, now that the theme is in this repo. Try kepano's [Flexoki](https://stephango.com/flexoki) colors.
 - **Logo and favicon.** The icons are still Hextra's defaults.
 - **Mobile navigation.** Revisit how the navbar works on a phone.
+- **Optimize page weight and speed.** Resize large images (some covers are several MB, including on the home page cards) and trim or subset fonts.
 - **Move Cloudinary images into the repo.** Older posts load images from a former employer's account.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.

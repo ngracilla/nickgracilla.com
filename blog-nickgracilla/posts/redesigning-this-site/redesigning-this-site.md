@@ -59,7 +59,7 @@ Dinner for a book club, a stubborn laptop, what to plant between the sidewalk an
 **The searcher gets a good answer.** Someone with a specific question should be able to tell they're in the right place, find the part they need, and see whether it's still current. That means:
 
 - a short answer near the top of how-to posts
-- a table of contents that works on a phone (today it disappears on small screens)
+- a table of contents that works on a phone (on the old site it disappeared on small screens)
 - related posts, when there's something related
 
 **What I'm not optimizing for:** a second pageview. If you got what you came for, wonderful. Related posts are there to be useful, not to keep you here.
@@ -108,9 +108,33 @@ Trattoria had the most personality, but my favorite posts took up a whole screen
 
 ![The Field guide direction on a phone, with the short answer and table of contents above the article](mockup-field-guide-phone.png)
 
-Two things still to do: color the code samples, which the mockups left plain, and keep adjusting the palette until it feels right.
+## Colors
+
+The first mockup's cream was too strong. I wanted something paler, with a very subtle gradient that moves. I tried four palettes for daytime and four for night, and ended up with a matching pair:
+
+| | Day: Prairie | Night: Embers |
+| --- | --- | --- |
+| Paper | `#fcfaf5` | `#1a1512` |
+| Ink | `#2e261d` | `#ede4d8` |
+| Accent | `#9a4a24` rust | `#eaa675` ember orange |
+| Gradient strength | 30% | 60% |
+
+The gradient takes 24 seconds to drift one way, slow enough that you only notice it if you look away and back. If your device asks for reduced motion, it holds still. It's stronger at night because it's harder to see there.
+
+## Type
+
+I compared four pairings and chose **Fraunces** for headings with **Source Serif 4** for reading, and **JetBrains Mono** for code. Then the titles looked too black, so I softened them: a lighter weight, warmed with some of the rust, and faded slightly into the page.
+
+I didn't want to load fonts from Google, which would tell Google about every visit. The fonts are open source, so the site serves its own. They add somewhere around 135 to 175 KB to your first visit.
 
 ## After
 
-> [!NOTE]
-> To write once the new design is live: screenshots, the final colors, and what changed along the way.
+The home page introduces me, offers a few posts I picked, and stops.
+
+![The new home page in daylight: a round portrait, an introduction, and favorite posts as cards on warm paper](after-home-light.png)
+
+![The same home page at night, in dark brown with ember-orange accents](after-home-dark.png)
+
+On a phone, someone searching for that Mac error now gets the title and a list of what's on the page before the story starts. At the end, related posts appear if there are any.
+
+![An article on a phone, with a collapsed "On this page" list above the text](after-article-phone.png)

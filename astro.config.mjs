@@ -11,8 +11,6 @@ export default defineConfig({
 	site: 'https://www.nickgracilla.com',
 	trailingSlash: 'ignore',
 	build: { format: 'directory' },
-	// Netlify redirects with public/_redirects; this covers dev and preview.
-	redirects: { '/': '/posts/' },
 	// Fail the build on missing images, broken note links and unbalanced steps.
 	integrations: [vaultCheck('blog-nickgracilla')],
 	markdown: {
@@ -20,6 +18,7 @@ export default defineConfig({
 			features: { math: { singleDollarTextMath: false } },
 			mdastPlugins: [noteLinks('blog-nickgracilla'), callouts, steps, diagramsAndMath],
 		}),
-		shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' } },
+		// Code is colored from the theme's tokens (--astro-code-*), in light and dark.
+		shikiConfig: { theme: 'css-variables' },
 	},
 });

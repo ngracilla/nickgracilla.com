@@ -9,7 +9,7 @@ const path = Astro.url.pathname;
 
 <header>
 	<nav aria-label="Main">
-		<a class="home" href="/posts/">{site.title}</a>
+		<a class="home" href="/">{site.title}</a>
 		<ul>
 			{site.nav.map(({ label, href }) => (
 				<li><a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a></li>
@@ -29,7 +29,7 @@ const path = Astro.url.pathname;
 		z-index: 10;
 		background: var(--nav-bg);
 		backdrop-filter: blur(10px);
-		border-bottom: 1px solid var(--border);
+		border-bottom: 3px double var(--border);
 	}
 	nav {
 		max-width: var(--page);
@@ -41,10 +41,10 @@ const path = Astro.url.pathname;
 		align-items: center;
 		gap: 0.5rem 1.5rem;
 	}
-	.home { font-weight: 800; color: var(--text); text-decoration: none; margin-right: auto; }
+	.home { font-family: var(--font-heading); font-weight: var(--title-weight); font-size: 1.3rem; color: var(--title); text-decoration: none; margin-right: auto; }
 	ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
-	li a { color: var(--text-faint); text-decoration: none; font-size: 0.9rem; }
-	li a:hover, li a[aria-current] { color: var(--text); font-weight: 500; }
+	li a { color: var(--text-soft); text-decoration: none; font-size: 1rem; }
+	li a:hover, li a[aria-current] { color: var(--text); text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 6px; }
 	.tools { display: flex; align-items: center; gap: 0.5rem; }
 	@media (max-width: 36rem) {
 		/* Links move to their own row, so everything stays reachable without a menu. */

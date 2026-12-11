@@ -19,6 +19,9 @@
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.0",
     "@astrojs/rss": "^4.0.20",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
     "astro": "^7.5.0",
     "github-slugger": "^2.0.0",
     "js-yaml": "^5.6.0",

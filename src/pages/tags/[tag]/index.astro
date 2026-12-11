@@ -2,7 +2,7 @@
 import { tagTitle } from '../../../lib/content/format.ts';
 import { postsByTag, type Post } from '../../../lib/content/posts.ts';
 import { site } from '../../../site/site.config.ts';
-import PostList from '../../../theme/components/PostList.astro';
+import PostRows from '../../../theme/components/PostRows.astro';
 import Narrow from '../../../theme/layouts/Narrow.astro';
 
 export async function getStaticPaths() {
@@ -15,5 +15,5 @@ const { posts } = Astro.props as { posts: Post[] };
 
 <Narrow site={site} title={tagTitle(tag)} feed={`/tags/${tag}/index.xml`}>
 	<h1 class="page-title">{tagTitle(tag)}</h1>
-	<PostList posts={posts} />
+	<PostRows posts={posts} />
 </Narrow>

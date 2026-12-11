@@ -1,0 +1,61 @@
+---
+import { getEntry, render } from 'astro:content';
+import { imageUrl, tagTitle } from '../lib/content/format.ts';
+import { listedPosts } from '../lib/content/posts.ts';
+import { favoritePosts, topTags } from '../lib/content/select.ts';
+import { site } from '../site/site.config.ts';
+import PostCard from '../theme/components/PostCard.astro';
+import PostRows from '../theme/components/PostRows.astro';
+import Narrow from '../theme/layouts/Narrow.astro';
+
+const intro = await getEntry('fragments', 'home');
+if (!intro) throw new Error('blog-nickgracilla/home/home.md is missing');
+const { Content } = await render(intro);
+
+const posts = await listedPosts();
+const favorites = favoritePosts(posts);
+const topics = topTags(posts);
+---
+
+<Narrow site={site}>
+	<h1 class="sr-only">{intro.data.title ?? site.title}</h1>
+	<div class="intro">
+		{intro.data.photo && <img src={imageUrl(intro.data.photo)} alt={site.author} width="112" height="112" />}
+		<div class="content"><Content /></div>
+	</div>
+
+	{favorites.length > 0 && (
+		<section>
+			<h2 class="label">Start here</h2>
+			<div class="cards">
+				{favorites.map((post) => <PostCard post={post} />)}
+			</div>
+		</section>
+	)}
+
+	<section>
+		<h2 class="label">Lately</h2>
+		<PostRows posts={posts.slice(0, 3)} />
+		<p><a href="/posts/">All {posts.length} posts →</a></p>
+	</section>
+
+	<section>
+		<h2 class="label">Topics</h2>
+		<ul class="topics">
+			{topics.map((tag) => <li><a href={`/tags/${tag}/`}>{tagTitle(tag)}</a></li>)}
+		</ul>
+	</section>
+</Narrow>
+
+<style>
+	.intro { display: flex; align-items: center; gap: 1.5rem; margin: 0.5rem 0 0; font-size: 1.15em; }
+	.intro img { flex: none; width: 7rem; height: 7rem; object-fit: cover; border-radius: 50%; border: 4px solid var(--card); outline: 1px solid var(--border); }
+	.intro :global(.content > :first-child) { margin-top: 0; }
+	.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+	.topics { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+	@media (max-width: 36rem) {
+		.intro { gap: 1rem; font-size: 1em; }
+		.intro img { width: 4.5rem; height: 4.5rem; }
+		.cards { grid-template-columns: 1fr; }
+	}
+</style>
