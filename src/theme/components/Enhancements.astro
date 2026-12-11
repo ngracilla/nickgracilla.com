@@ -1,0 +1,32 @@
+<!-- Copy buttons on code blocks, and Mermaid diagrams (loaded only where a page has one). -->
+<script>
+	for (const pre of document.querySelectorAll<HTMLPreElement>('.content pre:not(.mermaid)')) {
+		const wrapper = document.createElement('div');
+		wrapper.className = 'code-block';
+		pre.replaceWith(wrapper);
+		const button = Object.assign(document.createElement('button'), { type: 'button', className: 'copy-code', textContent: 'Copy' });
+		button.setAttribute('aria-label', 'Copy code');
+		button.addEventListener('click', async () => {
+			await navigator.clipboard.writeText(pre.querySelector('code')?.textContent ?? pre.textContent ?? '');
+			button.textContent = 'Copied';
+			setTimeout(() => (button.textContent = 'Copy'), 1500);
+		});
+		wrapper.append(pre, button);
+	}
+
+	const diagrams = [...document.querySelectorAll<HTMLElement>('pre.mermaid')];
+	if (diagrams.length) {
+		const sources = diagrams.map((el) => el.textContent ?? '');
+		const { default: mermaid } = await import('mermaid');
+		const draw = async () => {
+			diagrams.forEach((el, i) => {
+				el.removeAttribute('data-processed');
+				el.textContent = sources[i];
+			});
+			mermaid.initialize({ startOnLoad: false, theme: document.documentElement.dataset.theme === 'dark' ? 'dark' : 'default' });
+			await mermaid.run({ nodes: diagrams });
+		};
+		document.addEventListener('themechange', draw);
+		await draw();
+	}
+</script>

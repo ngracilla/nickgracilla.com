@@ -8,6 +8,11 @@ export function stepsProblems(markdown: string): string[] {
 	let fence: string | undefined;
 	let openLine: number | undefined;
 	const lines = markdown.split(/\r?\n/);
+	// Blank out the frontmatter, keeping line numbers.
+	if (lines[0] === '---') {
+		const end = lines.indexOf('---', 1);
+		if (end > 0) lines.fill('', 0, end + 1);
+	}
 	lines.forEach((line, i) => {
 		const mark = /^\s*(`{3,}|~{3,})/.exec(line)?.[1];
 		if (fence) {

@@ -1,0 +1,15 @@
+---
+import { tagTitle } from '../../lib/content/format.ts';
+import { postsByTag } from '../../lib/content/posts.ts';
+import { site } from '../../site/site.config.ts';
+import Narrow from '../../theme/layouts/Narrow.astro';
+
+const tags = await postsByTag();
+---
+
+<Narrow site={site} title="Tags">
+	<h1 class="page-title">Tags</h1>
+	<ul>
+		{[...tags].map(([slug, posts]) => <li><a href={`/tags/${slug}/`}>{tagTitle(slug)}</a> ({posts.length})</li>)}
+	</ul>
+</Narrow>

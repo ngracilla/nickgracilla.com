@@ -1,8 +1,9 @@
 This license covers the site's own code in this repository. It does not cover:
-- the posts, photos and other content in blog-nickgracilla/ and static/, which are all rights
+- the posts, photos and other content in blog-nickgracilla/ and public/, which are all rights
   reserved (CONTENT-LICENSE.md);
 - third-party software, such as the Obsidian plugins in blog-nickgracilla/.obsidian/plugins/,
-  which keeps its authors' licenses.
+  which keeps its authors' licenses, and the favicons in public/, which come from the Hextra theme
+  (MIT, Copyright (c) 2023 Xin).
 
 MIT License
 

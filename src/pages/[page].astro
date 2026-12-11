@@ -1,0 +1,32 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { excerpt } from '../lib/content/format.ts';
+import { site } from '../site/site.config.ts';
+import Enhancements from '../theme/components/Enhancements.astro';
+import Base from '../theme/layouts/Base.astro';
+import WithToc from '../theme/layouts/WithToc.astro';
+
+export async function getStaticPaths() {
+	const pages = await getCollection('pages', ({ data }) => !(import.meta.env.PROD && data.draft));
+	return pages.map((page) => ({ params: { page: page.id }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: CollectionEntry<'pages'> };
+const { Content, headings } = await render(page);
+---
+
+<Base
+	site={site}
+	title={page.data.title}
+	description={page.data.description ?? (excerpt(page.body ?? '') || undefined)}
+	canonical={page.data.canonical}
+	noindex={page.data.noindex}
+>
+	<WithToc headings={page.data.toc ? headings : []}>
+	<article data-pagefind-body={page.data.excludeSearch ? undefined : true}>
+		<h1 class="page-title">{page.data.title}</h1>
+		<div class="content"><Content /></div>
+	</article>
+	</WithToc>
+	<Enhancements />
+</Base>

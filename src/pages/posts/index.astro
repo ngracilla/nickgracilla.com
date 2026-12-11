@@ -1,0 +1,18 @@
+---
+import { getEntry, render } from 'astro:content';
+import { listedPosts } from '../../lib/content/posts.ts';
+import { site } from '../../site/site.config.ts';
+import PostList from '../../theme/components/PostList.astro';
+import Narrow from '../../theme/layouts/Narrow.astro';
+
+const intro = await getEntry('fragments', 'home');
+if (!intro) throw new Error('blog-nickgracilla/home/home.md is missing');
+const { Content } = await render(intro);
+const title = intro.data.title ?? 'Posts';
+---
+
+<Narrow site={site} title={title}>
+	<h1 class="page-title">{title}</h1>
+	<div class="content"><Content /></div>
+	<PostList posts={await listedPosts()} />
+</Narrow>

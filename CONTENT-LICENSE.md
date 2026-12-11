@@ -1,6 +1,6 @@
 # Content license
 
-The posts, photos and other content in `blog-nickgracilla/` and `static/`, and the content of the published site at www.nickgracilla.com, are
+The posts, photos and other content in `blog-nickgracilla/`, `public/img/` and `public/uploads/`, and the content of the published site at www.nickgracilla.com, are
 
 Copyright (c) Nick Gracilla. All rights reserved.
 

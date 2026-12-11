@@ -1,0 +1,23 @@
+---
+import type { MarkdownHeading } from 'astro';
+import Toc from '../components/Toc.astro';
+
+/** A reading column, with a table of contents beside it on wide screens. */
+const { headings } = Astro.props as { headings: MarkdownHeading[] };
+const toc = headings.filter((h) => h.depth >= 2 && h.depth <= 4);
+---
+
+<div class="layout">
+	<div class="column"><slot /></div>
+	{toc.length > 0 && <div class="toc"><Toc headings={toc} /></div>}
+</div>
+
+<style>
+	.layout { max-width: var(--page); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, var(--measure)) minmax(0, 1fr); gap: 0 2rem; }
+	.column { grid-column: 2; }
+	.toc { grid-column: 3; grid-row: 1; justify-self: start; max-width: 16rem; position: sticky; top: calc(var(--nav-height) + 1.5rem); align-self: start; max-height: calc(100vh - var(--nav-height) - 3rem); overflow-y: auto; }
+	@media (max-width: 75rem) {
+		.layout { display: block; max-width: var(--measure); }
+		.toc { display: none; }
+	}
+</style>

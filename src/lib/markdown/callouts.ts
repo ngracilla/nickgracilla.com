@@ -14,6 +14,8 @@ export function parseCalloutMarker(text: string) {
 		type: TYPES.includes(written) ? written : 'note',
 		title: match[2].trim() || written[0].toUpperCase() + written.slice(1),
 		length: match[0].length,
+		// A title with no letters or digits (an emoji) sits beside the text instead of above it.
+		icon: !/[\p{L}\p{N}]/u.test(match[2].trim() || written),
 	};
 }
 
@@ -29,12 +31,15 @@ export const callouts = defineMdastPlugin({
 		if (!marker) return;
 
 		const rest = first.value.slice(marker.length);
-		if (rest || paragraph.children.length > 1) ctx.setProperty(first, 'value', rest);
+		if (rest || paragraph.children.length > 1) ctx.setField(first, 'value', rest);
 		else ctx.removeNode(paragraph);
 
-		ctx.setProperty(node, 'data', {
+		ctx.setField(node, 'data', {
 			hName: 'div',
-			hProperties: { className: ['callout', `callout-${marker.type}`], role: 'note' },
+			hProperties: {
+				className: ['callout', `callout-${marker.type}`, ...(marker.icon ? ['callout-icon'] : [])],
+				role: 'note',
+			},
 		});
 		ctx.prependChild(node, { type: 'html', value: `<p class="callout-title">${escapeHtml(marker.title)}</p>` });
 	},

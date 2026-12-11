@@ -1,5 +1,5 @@
 ---
-title:
+title: Ethical guardrails for the use of AI
 description:
 tags:
 date: 2025-03-20

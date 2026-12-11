@@ -1,0 +1,45 @@
+const DATE = { year: 'numeric', month: 'long', day: 'numeric' } as const;
+
+/** "July 10, 2026". A bare date is read as written; a timestamp is shown in Chicago time. */
+export function formatDate(date: Date): string {
+	const bare = date.getUTCHours() === 0 && date.getUTCMinutes() === 0 && date.getUTCSeconds() === 0;
+	return date.toLocaleDateString('en-US', { ...DATE, timeZone: bare ? 'UTC' : 'America/Chicago' });
+}
+
+/** A tag's URL segment: lowercase, spaces as hyphens. */
+export function tagSlug(tag: string): string {
+	return tag.trim().toLowerCase().replace(/\s+/g, '-').replace(/[^\p{L}\p{N}_.-]/gu, '');
+}
+
+/** "book-reviews" -> "Book Reviews", for tag page headings. */
+export function tagTitle(slug: string): string {
+	return slug.split('-').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+}
+
+/** A plain-text opening of a note's body, for posts without a description. */
+export function excerpt(markdown: string, length = 220): string {
+	const plain = markdown
+		.replace(/^(```|~~~)[\s\S]*?^\1.*$/gm, ' ')
+		.replace(/^%%.*%%$/gm, ' ')
+		.replace(/\$\$[\s\S]*?\$\$/g, ' ')
+		.replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+		.replace(/\[\^[^\]]+\]/g, '')
+		.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+		.replace(/<[^>]+>/g, ' ')
+		.replace(/^\s*>\s*(\[![a-z]+\][+-]?)?/gim, '')
+		.replace(/^#{1,6}\s.*$/gm, ' ')
+		.replace(/[*_`|]/g, '')
+		.replace(/\s+/g, ' ')
+		.trim();
+	if (plain.length <= length) return plain;
+	return `${plain.slice(0, plain.lastIndexOf(' ', length))}…`;
+}
+
+/** A cover path as a URL, whether or not it was written with `%20` for spaces. */
+export function imageUrl(path: string): string {
+	try {
+		return encodeURI(decodeURI(path));
+	} catch {
+		return encodeURI(path);
+	}
+}

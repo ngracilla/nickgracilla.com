@@ -1,0 +1,78 @@
+<button type="button" class="search-open" aria-haspopup="dialog">
+	Search <kbd>/</kbd>
+</button>
+<dialog class="search" aria-label="Search">
+	<input type="search" placeholder="Search..." autocomplete="off" aria-label="Search the site" />
+	<p class="status meta" role="status"></p>
+	<ol></ol>
+</dialog>
+
+<style>
+	.search-open { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 8px; padding: 0.2rem 0.75rem; font-size: 0.875rem; color: var(--text-faint); }
+	kbd { font-family: var(--mono); font-size: 0.75rem; margin-left: 0.5rem; }
+	dialog { width: min(40rem, calc(100vw - 2rem)); max-height: min(36rem, 80vh); margin-top: 10vh; padding: 0.75rem; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 12px; }
+	dialog::backdrop { background: rgb(0 0 0 / 0.5); }
+	input { width: 100%; font: inherit; padding: 0.5rem 0.75rem; background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; }
+	.status:empty { display: none; }
+	ol { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+	ol :global(a) { display: block; padding: 0.5rem 0.75rem; border-radius: 8px; color: var(--text); text-decoration: none; }
+	ol :global(a:hover), ol :global(a:focus-visible) { background: var(--bg-soft); }
+	ol :global(strong) { display: block; }
+	ol :global(span) { display: block; font-size: 0.875rem; color: var(--text-soft); }
+</style>
+
+<script>
+	const dialog = document.querySelector<HTMLDialogElement>('dialog.search')!;
+	const input = dialog.querySelector('input')!;
+	const status = dialog.querySelector<HTMLElement>('.status')!;
+	const list = dialog.querySelector('ol')!;
+	let pagefind: any;
+	let latest = 0;
+
+	function open() {
+		dialog.showModal();
+		input.select();
+	}
+
+	document.querySelector('.search-open')?.addEventListener('click', open);
+	dialog.addEventListener('click', (event) => event.target === dialog && dialog.close());
+	document.addEventListener('keydown', (event) => {
+		const typing = (event.target as HTMLElement).closest('input, textarea, [contenteditable]');
+		if ((event.key === '/' && !typing) || (event.key === 'k' && (event.metaKey || event.ctrlKey))) {
+			event.preventDefault();
+			if (!dialog.open) open();
+		}
+	});
+
+	input.addEventListener('input', async () => {
+		const request = ++latest;
+		const query = input.value.trim();
+		list.replaceChildren();
+		status.textContent = '';
+		if (!query) return;
+		try {
+			// Pagefind writes this file after the build, so it can't be bundled.
+			const path = '/pagefind/pagefind.js';
+			pagefind ??= await import(/* @vite-ignore */ path);
+		} catch {
+			status.textContent = 'Search works in a built site: npm run build, then npm run preview.';
+			return;
+		}
+		const { results } = await pagefind.search(query);
+		const found = await Promise.all(results.slice(0, 8).map((r: any) => r.data()));
+		if (request !== latest) return;
+		if (!found.length) status.textContent = 'No results found.';
+		list.replaceChildren(
+			...found.map((page) => {
+				const item = document.createElement('li');
+				const link = Object.assign(document.createElement('a'), { href: page.url });
+				const title = Object.assign(document.createElement('strong'), { textContent: page.meta.title });
+				const excerpt = document.createElement('span');
+				excerpt.innerHTML = page.excerpt; // Pagefind escapes the text and adds <mark>.
+				link.append(title, excerpt);
+				item.append(link);
+				return item;
+			}),
+		);
+	});
+</script>

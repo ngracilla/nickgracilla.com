@@ -1,0 +1,15 @@
+---
+import type { SiteConfig } from '../config.ts';
+const { site } = Astro.props as { site: SiteConfig };
+---
+
+<footer>
+	<p>© {new Date().getFullYear()} {site.author}.</p>
+	<p>{site.footerLinks.map(({ label, href }) => <a href={href}>{label}</a>)}</p>
+</footer>
+
+<style>
+	footer { border-top: 1px solid var(--border); background: var(--bg-soft); padding: 1.5rem; text-align: center; font-size: 0.875rem; color: var(--text-faint); }
+	p { margin: 0.25rem 0; }
+	a { margin: 0 0.5rem; }
+</style>

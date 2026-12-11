@@ -1,0 +1,9 @@
+---
+import { site } from '../site/site.config.ts';
+import Narrow from '../theme/layouts/Narrow.astro';
+---
+
+<Narrow site={site} title="Page not found" noindex>
+	<h1 class="page-title">Page not found</h1>
+	<p>That page isn't here. Try the <a href="/posts/">latest posts</a>, or search.</p>
+</Narrow>

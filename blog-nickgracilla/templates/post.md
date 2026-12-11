@@ -24,19 +24,17 @@ const newFolderPath = `${basePath}/${sanitizedFolderName}`;
 // Create the folder
 await app.vault.createFolder(newFolderPath);
 
-// move the default untitled file
-await tp.file.move(newFolderPath + '/index');
+// move the default untitled file, naming it for the slug
+await tp.file.move(`${newFolderPath}/${sanitizedFolderName}`);
 
 // Define YAML front matter
 %>---
-title:
-slug: <% sanitizedFolderName %>
+title: <% JSON.stringify(folderName) %>
 description:
 tags:
 date: <% tp.date.now("YYYY-MM-DD") %>
 draft: true
-image:
-layout:
+cover:
 excludeSearch: false
 unlisted: false
 ---
