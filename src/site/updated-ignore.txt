@@ -1,0 +1,4 @@
+# Commits that only moved or reformatted content for the Astro migration.
+# "Updated on" dates skip them. One full SHA per line.
+ea44c6bfe498c34f585e18038dda36c939ccc3c9
+b36b6025203ddd4b3ea727d6e45afc0af2a2771b
