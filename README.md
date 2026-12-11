@@ -10,6 +10,8 @@
 
 `asdf exec hugo server`, then open <http://localhost:1313/posts/>. Plain `hugo` may run a newer version that can't build this site.
 
+On a new machine, first run `asdf plugin add hugo https://github.com/NeoHsu/asdf-hugo.git`, `asdf install hugo extended_0.147.7` and `asdf set hugo extended_0.147.7`. The `.tool-versions` file this creates stays out of git, because Netlify can't read it; Netlify's version is set in `netlify.toml`.
+
 ## Backlog
 
 - **Fix the empty RSS feed.** `/posts/index.xml` contains no posts. The Astro migration is planned to fix this.

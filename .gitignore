@@ -1,4 +1,6 @@
 .DS_Store
 .hugo_build.lock
 public/
+# Local only: Netlify can't read asdf's "extended_" version name
+.tool-versions
 blog-nickgracilla/.obsidian/*
