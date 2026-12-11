@@ -15,5 +15,6 @@
 
 ## 3. Finish
 
-- [ ] 3.1 (Author) Update Working Copy on iPad and any other clones; verify a test edit from the iPad deploys
-- [ ] 3.2 (Author) Archive the GitLab repository; verify it shows as read-only
+3.1 (updating Working Copy on iPad and other clones) was moved to the README backlog by the author on 2026-12-11.
+
+- [x] 3.2 (Author) Archive the GitLab repository; verify it shows as read-only
