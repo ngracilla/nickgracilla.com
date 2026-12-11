@@ -1,3 +1,7 @@
+[build.environment]
+  # Must match .tool-versions. Hugo 0.156+ cannot build this site.
+  HUGO_VERSION = "0.147.7"
+
 [[headers]]
   for = "/*"
   [headers.values]
