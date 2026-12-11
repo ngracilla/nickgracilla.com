@@ -1,7 +1,7 @@
 ## 1. Prepare the branch
 
-- [ ] 1.1 Set the build command, publish folder and Node version in `netlify.toml` and remove `HUGO_VERSION`, keeping the headers; verify `npm run build` succeeds and writes `dist/`
-- [ ] 1.2 Remove `hugo.yaml`, `go.mod`, `go.sum`, `archetypes/`, `i18n/`, `layouts/` and the Hugo lines in `.gitignore`; verify tests, `npm run check`, build and `npm run check:urls` pass from a fresh clone
+- [x] 1.1 Set the build command, publish folder and Node version in `netlify.toml` and remove `HUGO_VERSION`, keeping the headers; verify `npm run build` succeeds and writes `dist/`
+- [x] 1.2 Remove `hugo.yaml`, `go.mod`, `go.sum`, `archetypes/`, `i18n/`, `layouts/` and the Hugo lines in `.gitignore`; verify tests, `npm run check`, build and `npm run check:urls` pass from a fresh clone
 
 ## 2. Preview
 
