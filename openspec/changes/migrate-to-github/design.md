@@ -31,8 +31,8 @@ Change the linked repository in the project's settings, which keeps the domain, 
 ### 4. Licenses follow weekendtripnotes
 `LICENSE` (MIT) and `CONTENT-LICENSE.md`.
 
-### 5. Commit planning files, hold the AI draft
-`openspec/` and `.claude/` are committed (not `.claude/settings.local.json`). The AI consulting draft stays uncommitted until the author decides to publish it.
+### 5. Commit planning files and the AI draft
+`openspec/` and `.claude/` are committed, but not `.claude/settings.json` or `settings.local.json`. The AI consulting draft is committed as a draft, at the author's choice (2026-12-11).
 
 ## Risks / Trade-offs
 

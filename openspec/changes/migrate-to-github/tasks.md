@@ -1,11 +1,11 @@
 ## 1. Prepare
 
-- [ ] 1.1 (Author) Add a non-GitLab login to Netlify; verify by signing out and back in with it
+- [x] 1.1 (Author) Add a non-GitLab login to Netlify; verify by signing out and back in with it
 - [x] 1.2 Scan the full history of `master` for secrets with a dedicated scanner such as gitleaks; verify there are no live findings
-- [ ] 1.3 (Author) Confirm the drafts, unlisted posts and commit email address are acceptable to publish
+- [x] 1.3 (Author) Confirm the drafts, unlisted posts and commit email address are acceptable to publish
 - [x] 1.4 Add `LICENSE` and `CONTENT-LICENSE.md`; verify the content license names `blog-nickgracilla/` and `static/`
 - [x] 1.5 Remove account and login details from `README.md`; verify no email address or login method remains
-- [x] 1.6 Commit these with `openspec/` and `.claude/`; verify the AI consulting draft and local settings are not included
+- [x] 1.6 Commit these with `openspec/` and `.claude/`; verify local settings are not included (the AI consulting draft is committed as a draft, at the author's choice)
 
 ## 2. Move
 
