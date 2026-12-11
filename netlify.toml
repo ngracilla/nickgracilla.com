@@ -1,6 +1,10 @@
+# These override the settings in the Netlify dashboard.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
 [build.environment]
-  # Hugo 0.156+ cannot build this site.
-  HUGO_VERSION = "0.147.7"
+  NODE_VERSION = "26.12.1"
 
 [[headers]]
   for = "/*"
