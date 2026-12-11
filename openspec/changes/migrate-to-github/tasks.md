@@ -9,9 +9,9 @@
 
 ## 2. Move
 
-- [ ] 2.1 (Author approves) Create public `ngracilla/nickgracilla.com` and push `master`; verify the commit count matches
-- [ ] 2.2 Point `origin` at GitHub; verify `git fetch` and `git push` work
-- [ ] 2.3 (Author) Relink the Netlify project to the GitHub repository; verify a deploy succeeds and the live site is unchanged
+- [x] 2.1 (Author approves) Create public `ngracilla/nickgracilla.com` and push `master`; verify the commit count matches
+- [x] 2.2 Point `origin` at GitHub; verify `git fetch` and `git push` work
+- [x] 2.3 (Author) Relink the Netlify project to the GitHub repository; verify a deploy succeeds and the live site is unchanged
 
 ## 3. Finish
 
