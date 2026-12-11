@@ -1,14 +1,13 @@
 ---
-import { imageUrl } from '../../lib/content/format.ts';
 import { postUrl, summary, type Post } from '../../lib/content/posts.ts';
+import Cover from './Cover.astro';
 
 const { post } = Astro.props as { post: Post };
-const image = post.data.cover ? imageUrl(post.data.cover) : undefined;
 ---
 
 <a class="card" href={postUrl(post)}>
-	{image
-		? <img src={image} alt="" width="640" height="320" loading="lazy" />
+	{post.data.cover
+		? <Cover cover={post.data.cover} loading="lazy" />
 		: <span class="placeholder" aria-hidden="true">❦</span>}
 	<h3>{post.data.title}</h3>
 	<p>{summary(post)}</p>

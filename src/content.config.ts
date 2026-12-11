@@ -1,4 +1,4 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, type ImageFunction } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { favorite } from './lib/content/favorite.ts';
@@ -16,12 +16,20 @@ const tags = z
 	.nullish()
 	.transform((v) => [v ?? []].flat().filter((t): t is string => Boolean(t)));
 
+// A cover is either a site path (`/img/photo.jpg`, in public/), an address, or a file beside the note
+// (`photo.jpg`), which Astro finds and publishes. Obsidian may write the last without a leading ./
+const localCover = (v: unknown) =>
+	typeof v === 'string' && v && !/^([a-z][a-z0-9+.-]*:|\/|\.)/i.test(v) ? `./${decodeURI(v)}` : v;
+const isBesideNote = (v: string) => v.startsWith('./') || v.startsWith('../');
+const cover = (image: ImageFunction) =>
+	z.preprocess(localCover, z.union([z.string().refine(isBesideNote).pipe(image()), text]));
+
 // Unknown properties (left over from earlier CMSs) are ignored.
-const note = z.object({
+const note = (image: ImageFunction) => z.object({
 	title: z.string(),
 	description: text,
 	tags,
-	cover: text,
+	cover: cover(image),
 	canonical: text,
 	toc: z.boolean().nullish().transform((v) => v ?? true),
 	draft: flag,
@@ -33,12 +41,12 @@ const note = z.object({
 // A post's name (and URL) is its folder's name, exactly.
 const posts = defineCollection({
 	loader: glob({ base: `${VAULT}/posts`, pattern: '*/*.md', generateId: ({ entry }) => entry.split('/')[0] }),
-	schema: note.extend({ date, favorite }),
+	schema: ({ image }) => note(image).extend({ date, favorite }),
 });
 
 const pages = defineCollection({
 	loader: glob({ base: VAULT, pattern: `{${PAGE_NAMES.join(',')}}/*.md`, generateId: ({ entry }) => entry.split('/')[0] }),
-	schema: note,
+	schema: ({ image }) => note(image),
 });
 
 // Pieces shown inside other pages: the home page's introduction and the sign-off.

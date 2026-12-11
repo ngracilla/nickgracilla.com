@@ -38,7 +38,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | `title`, `date` | Required (pages only need `title`) |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
-| `cover` | Image shown above the post, and on its card if it's a favorite |
+| `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`) or a path under `public/` (`/img/photo.jpg`). |
 | `favorite` | A number: shown on the home page, in that order |
 | `draft` | Not published |
 | `unlisted` | Published, but not in lists or feeds |
@@ -87,6 +87,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 ## Backlog
 
+- **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
 - **Logo and favicon.** The icons are still Hextra's defaults.
 - **Mobile navigation.** Revisit how the navbar works on a phone.
 - **Optimize page weight and speed.** Resize large images (some covers are several MB, including on the home page cards) and trim or subset fonts.
