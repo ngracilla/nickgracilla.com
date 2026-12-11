@@ -55,7 +55,7 @@ I’m a fan of establishing the project vision using variations on the Dan Sulli
 - Imagine its three years in the future again—but this project was a disaster so bad, they’ll one day teach it in business school. What happened? Why did it fail?
 - What obstacles stand in our way that we should be aware of now?
 
-Although not dissimilar to a SWOT analysis, the Sullivan Questions first establish a future state of success. By using **_prospective hindsight_** , they help generate explanations for future events, as if they had already happened—see [project pre-mortems](../project-pre-mortems/index.md) for more.
+Although not dissimilar to a SWOT analysis, the Sullivan Questions first establish a future state of success. By using **_prospective hindsight_** , they help generate explanations for future events, as if they had already happened—see [project pre-mortems](../project-pre-mortems/project-pre-mortems.md) for more.
 
 ### That’s a wrap
 
