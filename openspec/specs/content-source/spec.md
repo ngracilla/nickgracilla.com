@@ -118,11 +118,19 @@ The Obsidian post template SHALL include an empty `shortTitle` property, and eve
 - **THEN** its properties include an empty `shortTitle`
 
 ### Requirement: Pictures live beside their posts
-Every picture a note shows (in its text, as its `cover`, or as a page's `photo`) SHALL be a file in the same folder as that note. Notes MUST NOT point at `/img/...`, `/uploads/...` or any other file under `public/`, and MUST NOT use a picture hosted on the web. The folder `public/` SHALL hold only site files (icons, link-preview images and the like), never post pictures. A picture used by more than one note SHALL be a copy in each note's folder.
+Every picture a note shows (in its text, as its `cover`, or as a page's `photo`) SHALL be a file in the same folder as that note. Notes MUST NOT point at `/img/...`, `/uploads/...` or any other file under `public/`, and MUST NOT use a picture hosted on the web. The folder `public/` SHALL hold only site files (icons, link-preview images and the like), never post pictures. A picture used by more than one note SHALL be a copy in each note's folder. The vault SHALL NOT hold a picture file anywhere but in a post's or page's folder.
 
 #### Scenario: A picture dropped into public
 - **WHEN** a note refers to `/img/photo.jpg`, or a picture is added under `public/img` or `public/uploads`
 - **THEN** the build fails and names the note or file and says pictures belong beside the post
+
+#### Scenario: A picture outside the note's folder
+- **WHEN** a note shows a picture by a path that leaves its folder, such as `../../photo.jpg`
+- **THEN** the build fails, naming the note and the path
+
+#### Scenario: A loose picture
+- **WHEN** a picture file is in the vault but not in a post's or page's folder
+- **THEN** the build fails and names the file
 
 #### Scenario: A picture on the web
 - **WHEN** a note shows a picture from a web address

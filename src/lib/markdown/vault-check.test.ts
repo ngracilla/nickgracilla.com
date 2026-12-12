@@ -58,6 +58,25 @@ describe('vault check', () => {
 		expect(check()).toEqual([]);
 	});
 
+	it('rejects a picture that sits outside the note\'s folder, in text, as HTML, and as a cover', () => {
+		write('vault/posts/b/b.jpg');
+		post('b', 'Hi');
+		post('a', '![](../b/b.jpg)\n\n<img src="../b/b.jpg" alt="">', 'cover: ../b/b.jpg\n');
+		expect(check().filter((p) => p.includes('outside its own folder'))).toHaveLength(3);
+	});
+
+	it('rejects a picture that is in no post or page folder, ignoring Obsidian\'s own files', () => {
+		post('a', 'Hi');
+		write('vault/loose.jpg');
+		write('vault/posts/stray.png');
+		write('vault/templates/t.gif');
+		write('vault/.obsidian/icon.png');
+		write('vault/posts/a/nested/ok.jpg');
+		write('vault/about/me.jpg');
+		const problems = check().filter((p) => p.includes('is a picture outside'));
+		expect(problems.map((p) => p.split(' ')[0]).sort()).toEqual(['loose.jpg', 'posts/stray.png', 'templates/t.gif']);
+	});
+
 	it('rejects pictures in public/ except the site\'s own files', () => {
 		post('a', 'Hi');
 		write('public/img/old.jpg');

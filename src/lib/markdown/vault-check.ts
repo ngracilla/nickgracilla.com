@@ -1,4 +1,4 @@
-// Checks the vault before a build: one note per post folder, every picture is a file beside its note,
+// Checks the vault before a build: one note per post folder, every picture is a file in its note's folder,
 // links between notes resolve, and steps markers are balanced.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, posix } from 'node:path';
@@ -105,8 +105,11 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 			if (url.startsWith('/')) {
 				return report(`refers to a picture by a site path: ${url}. Pictures belong in the post's folder; use its file name`);
 			}
-			const file = decodeReference(url.split(/[?#]/)[0]);
-			if (!existsExactCase(vaultDir, posix.join(posix.dirname(path), file))) report(`refers to a missing image: ${url}`);
+			const file = posix.join(posix.dirname(path), decodeReference(url.split(/[?#]/)[0]));
+			if (!file.startsWith(`${posix.dirname(path)}/`)) {
+				return report(`shows a picture from outside its own folder: ${url}. Copy it into the post's folder and use its file name`);
+			}
+			if (!existsExactCase(vaultDir, file)) report(`refers to a missing image: ${url}`);
 		};
 
 		for (const image of [data.cover, data.photo]) {
@@ -130,7 +133,7 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 			}
 		});
 	}
-	problems.push(...publicPictures(options.publicDir));
+	problems.push(...loosePictures(vaultDir), ...publicPictures(options.publicDir));
 	return problems;
 }
 
@@ -143,9 +146,30 @@ export function aiWarnings(vaultDir: string): Problem[] {
 	});
 }
 
-const PICTURE = /\.(jpe?g|png|gif|webp|avif|svg)$/i;
+const PICTURE = /\.(jpe?g|png|gif|webp|avif|svg|heic|bmp|tiff?)$/i;
 /** Pictures in public/ that belong to the site itself: icons, and the link-preview images. */
 const SITE_FILE = /^(favicon[^/]*|apple-touch-icon\.png|android-chrome-[^/]+\.png|og\/.+)$/i;
+
+const NOTE_FOLDER = new RegExp(`^(posts/[^/]+|${[...PAGE_NAMES, 'home', 'signoff'].join('|')})/`);
+
+/** Problems for every picture in the vault that isn't in a post's or page's folder. Hidden folders are Obsidian's. */
+export function loosePictures(vaultDir: string): Problem[] {
+	const problems: Problem[] = [];
+	const walkDir = (prefix: string) => {
+		const dir = join(vaultDir, prefix);
+		if (!existsSync(dir)) return;
+		for (const entry of readdirSync(dir, { withFileTypes: true })) {
+			if (entry.name.startsWith('.')) continue;
+			const rel = `${prefix}${entry.name}`;
+			if (entry.isDirectory()) walkDir(`${rel}/`);
+			else if (PICTURE.test(entry.name) && !NOTE_FOLDER.test(rel)) {
+				problems.push({ note: rel, message: `is a picture outside any post's folder. Move it into the folder of the post that shows it` });
+			}
+		}
+	};
+	walkDir('');
+	return problems;
+}
 
 /** Problems for every picture under public/ other than the site's own files. */
 export function publicPictures(publicDir: string): Problem[] {

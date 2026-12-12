@@ -99,7 +99,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 ## Pictures
 
-**The rule: a picture goes in the folder of the post that shows it, next to the note. Nowhere else.** The build makes every picture beside a note the right size for each screen (several widths, WebP), and it enforces the rule: it **fails**, naming the note or file, if a note points at `/img/...` or any other site path, shows a picture from a web address, or if a picture is added to `public/`.
+**The rule: a picture goes in the folder of the post that shows it, next to the note. Nowhere else.** The build makes every picture beside a note the right size for each screen (several widths, WebP), and it enforces the rule: it **fails**, naming the note or file, if a note points at `/img/...` or any other site path, shows a picture from a web address or from outside its own folder (`../`), or if a picture file sits anywhere in the vault other than a post's or page's folder, or in `public/`.
 
 - **In a post:** put the file in the post's folder and insert it as usual, `![](photo.jpg)`. In Obsidian, set *Settings, Files and links, Default location for new attachments* to **Same folder as current file** (on the iPad too), so pasted and dragged pictures land there on their own. If several posts use the same picture, each gets its own copy.
 - **As the cover:** `cover: photo.jpg` (the file's name, no path), and `coverFocus` if the subject isn't centered.
@@ -143,7 +143,6 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Add the color system to the style guide.** Show the site's colors in light and dark, what each is used for, and the accent colors beyond the link rust.
 - **Version the icon links.** Safari keeps old favicons in its own store; adding a version tag (`favicon.ico?v=2`) to the icon links would make it fetch the new ones.
-- **Fail the build on any picture outside its post's folder.** The check now rejects web addresses, site paths and missing files, but not a path that climbs out of the folder (`../`). One picture does: `garden-2025-04-13.jpg` in the vault root, used by `2025-garden-plan`; move it beside the post.
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
 - **Clean up old post properties** left over from earlier CMSs.
