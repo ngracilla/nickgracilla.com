@@ -1,19 +1,19 @@
 ---
-import { tagTitle } from '../../../lib/content/format.ts';
-import { postsByTag, type Post } from '../../../lib/content/posts.ts';
+import { postsByTag, tagTopics, type Post } from '../../../lib/content/posts.ts';
 import { site } from '../../../site/site.config.ts';
 import PostRows from '../../../theme/components/PostRows.astro';
 import Narrow from '../../../theme/layouts/Narrow.astro';
 
 export async function getStaticPaths() {
-	return [...(await postsByTag())].map(([tag, posts]) => ({ params: { tag }, props: { posts } }));
+	const names = await tagTopics();
+	return [...(await postsByTag())].map(([tag, posts]) => ({ params: { tag }, props: { posts, name: names.get(tag)!.name } }));
 }
 
 const { tag } = Astro.params as { tag: string };
-const { posts } = Astro.props as { posts: Post[] };
+const { posts, name } = Astro.props as { posts: Post[]; name: string };
 ---
 
-<Narrow site={site} title={tagTitle(tag)} feed={`/tags/${tag}/index.xml`}>
-	<h1 class="page-title">{tagTitle(tag)}</h1>
+<Narrow site={site} title={name} feed={`/tags/${tag}/index.xml`}>
+	<h1 class="page-title">{name}</h1>
 	<PostRows posts={posts} />
 </Narrow>

@@ -1,7 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
 import { formatWarnings, pictureWarnings } from '../images/warnings.ts';
-import { aiWarnings, checkVault, formatProblems } from './vault-check.ts';
+import { aiWarnings, checkVault, formatProblems, tagWarnings } from './vault-check.ts';
 
 /** `astro build` fails with every vault problem listed; `astro dev` warns and starts anyway. Heavy pictures only warn. */
 export function vaultCheck(vaultDir: string): AstroIntegration {
@@ -19,7 +19,8 @@ export function vaultCheck(vaultDir: string): AstroIntegration {
 					if (command === 'build') throw new Error(formatProblems(problems));
 					logger.warn(formatProblems(problems));
 				}
-				for (const { note, message } of aiWarnings(`${root}/${vaultDir}`)) logger.warn(`${note} ${message}`);
+				const vault = `${root}/${vaultDir}`;
+				for (const { note, message } of [...aiWarnings(vault), ...tagWarnings(vault)]) logger.warn(`${note} ${message}`);
 				const heavy = await pictureWarnings(`${root}/${vaultDir}`);
 				if (heavy.length > 0) logger.warn(formatWarnings(heavy));
 			},

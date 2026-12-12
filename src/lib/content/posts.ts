@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { excerpt, tagSlug } from './format.ts';
+import { topics, type Topic } from './tags.ts';
 
 export type Post = CollectionEntry<'posts'>;
 
@@ -25,6 +26,11 @@ export async function postsByTag(): Promise<Map<string, Post[]>> {
 		}
 	}
 	return new Map([...tags].sort(([a], [b]) => a.localeCompare(b)));
+}
+
+/** The name and section of each tag used by a published post. */
+export async function tagTopics(): Promise<Map<string, Topic>> {
+	return topics((await publishedPosts()).flatMap((post) => post.data.tags));
 }
 
 export const postUrl = (post: Post) => `/posts/${post.id}/`;

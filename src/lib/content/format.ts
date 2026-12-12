@@ -15,14 +15,9 @@ export const formatMonth = (date: Date) => show(date, { month: 'short' });
 export const formatMonthYear = (date: Date) => show(date, { month: 'short', year: 'numeric' });
 export const yearOf = (date: Date) => show(date, { year: 'numeric' });
 
-/** A tag's URL segment: lowercase, spaces as hyphens. */
+/** A tag's URL segment: the last part of a nested tag, lowercase, spaces as hyphens. */
 export function tagSlug(tag: string): string {
-	return tag.trim().toLowerCase().replace(/\s+/g, '-').replace(/[^\p{L}\p{N}_.-]/gu, '');
-}
-
-/** "book-reviews" -> "Book Reviews", for tag page headings. */
-export function tagTitle(slug: string): string {
-	return slug.split('-').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+	return (tag.split('/').filter(Boolean).at(-1) ?? '').trim().toLowerCase().replace(/\s+/g, '-').replace(/[^\p{L}\p{N}_.-]/gu, '');
 }
 
 /** A plain-text opening of a note's body, for posts without a description. */

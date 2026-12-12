@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { aiLevel, isUnknownAi } from './ai.ts';
 import { excerpt, formatDate, formatShortDate, tagSlug } from './format.ts';
+import { tagProblems, tagSections, topics } from './tags.ts';
 import { newestDate } from './updated.ts';
 
 describe('updated date', () => {
@@ -79,5 +80,38 @@ describe('AI label', () => {
 		}
 		expect(isUnknownAi('ai-drafted')).toBe(false);
 		expect(isUnknownAi(undefined)).toBe(false);
+	});
+});
+
+describe('tags', () => {
+	it('uses the last part of a nested tag as its address', () => {
+		expect(tagSlug('technology/DevOps')).toBe('devops');
+		expect(tagSlug('travel')).toBe('travel');
+	});
+
+	it('takes each name and section from the tags as written', () => {
+		const all = topics(['technology/ai', 'technology/AI', 'books/book-reviews', 'travel']);
+		expect(all.get('ai')).toEqual({ slug: 'ai', name: 'AI', area: 'technology' });
+		expect(all.get('book-reviews')?.name).toBe('Book reviews');
+		expect(all.get('travel')?.area).toBe('travel');
+	});
+
+	it('sections the topics alphabetically', () => {
+		const sections = tagSections(topics(['work/agile', 'technology/maps', 'technology/astro', 'food/culinary']).values());
+		expect(sections.map((s) => [s.name, s.topics.map((t) => t.name)])).toEqual([
+			['Food', ['Culinary']],
+			['Technology', ['Astro', 'Maps']],
+			['Work', ['Agile']],
+		]);
+	});
+
+	it('reports no tags, too many, and a tag filed two ways', () => {
+		const messages = (tags: string[]) =>
+			tagProblems([{ note: 'a', tags: ['technology/astro'] }, { note: 'b', tags: ['technology/astro'] }, { note: 'c', tags }])
+				.map((p) => p.message);
+		expect(messages(['travel'])).toEqual([]);
+		expect(messages([])).toEqual(['has no tags']);
+		expect(messages(['astro'])).toEqual(['has the tag astro; other posts write it as technology/astro']);
+		expect(messages(['a/w', 'a/x', 'a/y', 'a/z'])).toEqual(['has 4 tags; use one to three']);
 	});
 });

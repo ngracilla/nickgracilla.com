@@ -2,12 +2,13 @@
 title: Redesigning this site for people who came for one thing
 description: What my analytics told me about who reads this site, what I decided to optimize for, and how I chose a new look.
 tags:
-  - website-development
-  - user-experience
+  - technology/website-development
+  - work/user-experience
+  - technology/astro
 date: 2026-12-11
 draft: true
 cover:
-ai: human-written
+ai: ai-drafted
 ai_note:
 excludeSearch: false
 unlisted: false
@@ -145,6 +146,35 @@ I looked for a way to crop intelligently and compared the options on real covers
 No single rule won, so I did two things. The cards use a taller 3:2 shape, which crops less to begin with. And each post can say where its subject is, with a `coverFocus` property: `top`, `center 20%`, or `30% 15%`. A small script, `npm run crops -- <post>`, writes a contact sheet like the one above so I can pick by eye. For the herb garden post, `coverFocus: top` was enough.
 
 The lesson: the computer can't tell which part of a photo matters to me, but it can show me the options quickly.
+
+## Tags
+
+My tags had grown by accident: twenty of them in one flat list, two that meant nearly the same thing, mixed capitals, and seven posts with none at all. I wanted two levels, a section and a subject, without filling in two properties on every post.
+
+Obsidian already does this with **nested tags**. A slash puts one tag under another, so a single tag carries both levels:
+
+```yaml
+tags:
+  - technology/website-development
+  - technology/AI
+```
+
+The section is only there to group things. A post shows `#ai`, not `#technology/ai`, the address is `/tags/ai/`, and the [Topics](/tags/) page is where the sections appear, as headings. Short addresses meant that most existing topic pages and feeds kept working.
+
+### How it works in Astro
+
+The notes are the only list of tags. There is nothing to keep in step: the Topics page is built from whatever the posts say. The part before the slash becomes the section, and the part after it becomes the name, so typing `DevOps` or `AI` with capitals is all it takes to have the site spell them that way. The address is the same part in lowercase:
+
+```ts
+const tagSlug = (tag: string) => tag.split('/').filter(Boolean).at(-1)!.toLowerCase();
+
+const properName = (part: string) => {
+	const words = part.replace(/-/g, ' ');
+	return words.charAt(0).toUpperCase() + words.slice(1);
+};
+```
+
+A tag written without a slash, like `travel`, is its own section. A check that runs with the build warns me about a post with no tags, or a tag I filed two different ways. It warns rather than fails, because a slip in a tag shouldn't stop me publishing. The one thing it can't catch is a typo, which simply shows up as a new topic.
 
 ## After
 

@@ -46,7 +46,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | `title`, `date` | Required (pages only need `title`) |
 | `shortTitle` | Optional shorter title for the home page and every list (posts list, topics, related). The post itself, search and feeds keep the full title. Every post carries it blank; adding it doesn't affect "Updated". |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
-| `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
+| `tags` | One to three, nested under a section (`technology/astro`), or bare where the tag is its own section (`travel`). Notes are the only list of tags: the Topics page takes its sections from the part before the slash and each name from the part after it (hyphens as spaces, first letter capitalized, other capitals as typed, so `technology/AI`). Addresses and post headers use the last part, lowercased (`#ai`, `/tags/ai/`). Each tag gets a page and an RSS feed; posts sharing tags are listed as "Related". The build warns about a post with no tags or more than three, and a tag filed two ways. |
 | `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`); see [Pictures](#pictures). |
 | `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%`. Run `npm run crops -- <post>` to compare options. |
 | `favorite` | A number: shown on the home page, in that order |
@@ -144,7 +144,6 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Add the color system to the style guide.** Show the site's colors in light and dark, what each is used for, and the accent colors beyond the link rust.
 - **Version the icon links.** Safari keeps old favicons in its own store; adding a version tag (`favicon.ico?v=2`) to the icon links would make it fetch the new ones.
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
-- **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
 

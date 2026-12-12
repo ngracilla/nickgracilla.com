@@ -1,15 +1,26 @@
 ---
-import { tagTitle } from '../../lib/content/format.ts';
-import { postsByTag } from '../../lib/content/posts.ts';
+import { postsByTag, tagTopics } from '../../lib/content/posts.ts';
+import { tagSections } from '../../lib/content/tags.ts';
 import { site } from '../../site/site.config.ts';
 import Narrow from '../../theme/layouts/Narrow.astro';
 
 const tags = await postsByTag();
+const sections = tagSections((await tagTopics()).values());
 ---
 
-<Narrow site={site} title="Tags">
-	<h1 class="page-title">Tags</h1>
-	<ul>
-		{[...tags].map(([slug, posts]) => <li><a href={`/tags/${slug}/`}>{tagTitle(slug)}</a> ({posts.length})</li>)}
-	</ul>
+<Narrow site={site} title="Topics">
+	<h1 class="page-title">Topics</h1>
+	{sections.map(({ name, topics }) => (
+		<section>
+			<h2 class="label">{name}</h2>
+			<ul>
+				{topics.map(({ slug, name }) => <li><a href={`/tags/${slug}/`}>{name}</a> <span>{tags.get(slug)!.length}</span></li>)}
+			</ul>
+		</section>
+	))}
 </Narrow>
+
+<style>
+	ul { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; list-style: none; margin: 0; padding: 0; }
+	span { color: var(--text-faint); font-size: 0.85em; }
+</style>

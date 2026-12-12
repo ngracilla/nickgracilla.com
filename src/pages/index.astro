@@ -2,8 +2,7 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { getEntry, render } from 'astro:content';
-import { tagTitle } from '../lib/content/format.ts';
-import { listedPosts } from '../lib/content/posts.ts';
+import { listedPosts, tagTopics } from '../lib/content/posts.ts';
 import { favoritePosts, topTags } from '../lib/content/select.ts';
 import { site } from '../site/site.config.ts';
 import PostCard from '../theme/components/PostCard.astro';
@@ -18,7 +17,8 @@ const { Content } = await render(intro);
 const photo = typeof intro.data.photo === 'object' ? (intro.data.photo as ImageMetadata) : undefined;
 const posts = await listedPosts();
 const favorites = favoritePosts(posts);
-const topics = topTags(posts);
+const names = await tagTopics();
+const topics = topTags(posts).map((slug) => names.get(slug)!);
 ---
 
 <Narrow site={site}>
@@ -46,7 +46,7 @@ const topics = topTags(posts);
 	<section>
 		<h2 class="label">Topics</h2>
 		<ul class="topics">
-			{topics.map((tag) => <li><a href={`/tags/${tag}/`}>{tagTitle(tag)}</a></li>)}
+			{topics.map(({ slug, name }) => <li><a href={`/tags/${slug}/`}>{name}</a></li>)}
 		</ul>
 	</section>
 </Narrow>

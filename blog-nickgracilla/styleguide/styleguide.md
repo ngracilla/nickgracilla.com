@@ -211,7 +211,7 @@ const listTitle = (post: Post) => post.shortTitle || post.title;
 ```yaml
 title: Style Guide
 tags:
-  - website-development
+  - technology/website-development
 draft: false
 ```
 
@@ -283,7 +283,7 @@ Properties go at the top of a note, between `---` lines. Anything not listed her
 | `title`, `date` | Required for posts; pages need only a title |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `shortTitle` | A shorter title for the home page and every list. The post itself, search and feeds keep the full title |
-| `tags` | Each gets a page and a feed, and posts sharing tags are listed as related |
+| `tags` | One to three, nested under a section (`technology/astro`). The post shows `#astro`, and the section is its heading on the Topics page. Posts sharing tags are listed as related |
 | `cover` | Image above the post and on its card. Name a file in the post's folder |
 | `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%` |
 | `favorite` | A number: shown under Highlights on the home page, in that order |
@@ -299,7 +299,7 @@ title: Native plantings for Chicago urban parkways
 shortTitle: Native plants for urban parkways
 description: Once established, native plants thrive without much attention.
 tags:
-  - gardening
+  - garden/gardening
 cover: florence.jpg
 coverFocus: top
 favorite: 4

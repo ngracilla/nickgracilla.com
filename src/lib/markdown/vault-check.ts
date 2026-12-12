@@ -5,6 +5,7 @@ import { join, posix } from 'node:path';
 import { load } from 'js-yaml';
 import { markdownToMdast } from 'satteri';
 import { AI_LEVELS, isUnknownAi } from '../content/ai.ts';
+import { tagProblems } from '../content/tags.ts';
 import { decodeReference, isRelativeReference, PAGE_NAMES, resolveNoteLink } from './references.ts';
 import { stepsProblems } from './steps-syntax.ts';
 
@@ -144,6 +145,15 @@ export function aiWarnings(vaultDir: string): Problem[] {
 		const { ai } = readNote(vaultDir, path).data;
 		return isUnknownAi(ai) ? [{ note: path, message: `has ai: ${String(ai)}, which is shown as Human-written. Use one of ${allowed}` }] : [];
 	});
+}
+
+/** Published posts with no tags, too many, or one filed differently from other posts. This only warns. */
+export function tagWarnings(vaultDir: string): Problem[] {
+	const posts = listNotes(vaultDir).notes.filter((path) => path.startsWith('posts/')).flatMap((note) => {
+		const { tags, draft } = readNote(vaultDir, note).data;
+		return draft === true ? [] : [{ note, tags: [tags ?? []].flat().filter(Boolean).map(String) }];
+	});
+	return tagProblems(posts);
 }
 
 const PICTURE = /\.(jpe?g|png|gif|webp|avif|svg|heic|bmp|tiff?)$/i;

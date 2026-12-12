@@ -1,11 +1,12 @@
 ---
 import { tagSlug } from '../../lib/content/format.ts';
 const { tags } = Astro.props as { tags: string[] };
+const slugs = [...new Set(tags.map(tagSlug).filter(Boolean))];
 ---
 
-{tags.length > 0 && (
+{slugs.length > 0 && (
 	<ul aria-label="Tags">
-		{tags.map((tag) => <li><a href={`/tags/${tagSlug(tag)}/`}>#{tag}</a></li>)}
+		{slugs.map((slug) => <li><a href={`/tags/${slug}/`}>#{slug}</a></li>)}
 	</ul>
 )}
 
