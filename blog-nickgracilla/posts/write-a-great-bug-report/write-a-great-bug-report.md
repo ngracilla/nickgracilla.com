@@ -3,7 +3,8 @@ date: 2022-06-20T15:01:54-05:00
 description: A great bug report can be as short as a tweet.
 draft: false
 tags:
-  - product-management
+  - work/product-management
+  - work/agile
 title: Write a great bug report
 shortTitle:
 ai: human-written

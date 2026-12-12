@@ -5,6 +5,7 @@ coverFocus: top
 title: A modern Hamnet herb garden
 description: What's to learn from an ancient Anglo-Saxon herb charm?
 tags:
+  - garden/gardening
 date: 2026-07-10
 draft: false
 image:

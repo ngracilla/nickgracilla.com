@@ -6,7 +6,7 @@ date: 2023-03-04T19:15:17.896Z
 description: How did the Medicis lead Florence to be the center of innovation?
 draft: false
 tags:
-  - work-culture
+  - work/work-culture
 title: "Fostering innovation at work: fresh takeaways inspired from the Italian Renaissance"
 shortTitle: Renaissance inspired innovation
 ai: human-written

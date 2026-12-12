@@ -4,7 +4,7 @@ date: 2020-06-24T05:00:00Z
 description: "A rollercoaster recounting of the impact of what is now called the Columbian Exchange: globalization V1.0"
 draft: false
 tags:
-  - book-reviews
+  - books/book-reviews
 title: "1493: Uncovering the New World Columbus Created"
 shortTitle:
 ai: human-written

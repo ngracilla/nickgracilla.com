@@ -2,6 +2,7 @@
 title: "Conversations: AI Impacts in Business & Consulting"
 description: How the value of human judgement is greater than ever.
 tags:
+  - technology/AI
 date: 2026-12-11
 draft: false
 image:

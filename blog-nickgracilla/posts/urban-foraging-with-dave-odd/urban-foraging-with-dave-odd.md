@@ -2,8 +2,9 @@
 title: Urban Foraging with Dave Odd's Eat the Neighborhood Tour
 description: A reframe of how you see the every day all around you
 tags:
-  - culinary
-  - gardening
+  - garden/gardening
+  - garden/foraging
+  - food/culinary
 date: 2025-09-28
 draft: false
 image: ./odd-foraging.jpeg

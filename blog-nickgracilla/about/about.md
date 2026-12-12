@@ -21,7 +21,7 @@ I'm Nick. I work as a management and technology consultant (here's my [resume](.
 
 This is my blog.
 
-On the technical side I write about project management, [knowledge management](/tags/knowledge-management), [agile ways of working](/tags/agile), [product management](/tags/product-management/), [user experience](/tags/user-experience/), [static sites](/tags/static-websites) and more.
+On the technical side I write about project management, [knowledge management](/tags/knowledge-management), [agile ways of working](/tags/agile), [product management](/tags/product-management/), [user experience](/tags/user-experience/), [static sites](/tags/website-development) and more.
 
 On the personal side I write [book reviews](/tags/book-reviews), maintain some [language learning](/tags/language-learning) resources and think about [gardening](/tags/gardening).
 

@@ -6,8 +6,9 @@ date: 2024-02-09T13:30:20.921Z
 description: A somewhat comprehensive list of seafood words in Italian.
 draft: false
 tags:
-  - Italian
-  - language-learning
+  - languages/italian
+  - languages/language-learning
+  - food/culinary
 title: Common names of fish in Italian
 shortTitle:
 ai: human-written

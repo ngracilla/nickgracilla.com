@@ -4,7 +4,8 @@ date: 2023-01-31T04:25:36.856Z
 description: Three steps to debug Front Matter CMS dashboard article dashboard images.
 draft: false
 tags:
-  - static-websites
+  - technology/website-development
+  - technology/hugo
 title: "Front Matter CMS: debugging preview images in the dashboard"
 shortTitle:
 ai: human-written

@@ -5,8 +5,8 @@ date: 2022-08-19T19:52:29.914Z
 description: Deliver value by breaking it down.
 draft: false
 tags:
-  - agile
-  - product-management
+  - work/product-management
+  - work/agile
 title: "Launch in two weeks: thoughts on agile Minimum Marketable Features"
 shortTitle:
 ai: human-written

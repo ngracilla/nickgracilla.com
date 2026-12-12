@@ -5,7 +5,7 @@ date: 2023-05-19T20:48:12.659Z
 description: Change is hard. Don't be Carmy.
 draft: false
 tags:
-  - work-culture
+  - work/work-culture
 title: How not to introduce change at work
 shortTitle:
 ai: human-written

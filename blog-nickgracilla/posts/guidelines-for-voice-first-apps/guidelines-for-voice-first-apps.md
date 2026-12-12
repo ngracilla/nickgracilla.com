@@ -3,8 +3,8 @@ date: 2022-05-24T09:23:49-05:00
 description: Four ideas, learned through experience, on how to build better voice-first apps.
 draft: false
 tags:
-  - product-management
-  - user-experience
+  - work/user-experience
+  - work/product-management
 title: Guidelines for voice-first apps
 shortTitle:
 ai: human-written

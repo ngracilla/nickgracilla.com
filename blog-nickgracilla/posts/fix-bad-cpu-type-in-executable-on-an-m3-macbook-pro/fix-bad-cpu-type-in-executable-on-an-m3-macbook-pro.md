@@ -5,7 +5,7 @@ date: 2024-02-04T19:49:24.720Z
 description: After upgrading from an Intel to an M3 MacBook Pro, everything from git to ruby to Homebrew needed TLC.
 draft: false
 tags:
-  - DevOps
+  - technology/DevOps
 title: Fix 'Bad CPU type in executable' on an M3 MacBook Pro
 shortTitle:
 ai: human-written

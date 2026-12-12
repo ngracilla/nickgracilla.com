@@ -9,7 +9,7 @@ image_caption: ""
 noindex: false
 seo_title: ""
 tags:
-- Security
+  - technology/security
 title: Equifax paid a $425M settlement for an avoidable hack
 url_features: false
 shortTitle:

@@ -14,7 +14,7 @@ noindex: false
 overline: Voice Design
 seo_title: ""
 tags:
-  - user-experience
+  - work/user-experience
 title: Build a voice-first UX with Shortcuts and Apple Health
 url_features: false
 shortTitle:

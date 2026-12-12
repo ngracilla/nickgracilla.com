@@ -6,6 +6,7 @@ description: My ever-evolving list of Venice favorites and recommendations
 draft: false
 tags:
   - travel
+  - food/culinary
 title: Venice Trip Notes
 shortTitle:
 ai: human-written

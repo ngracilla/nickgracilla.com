@@ -5,7 +5,8 @@ date: 2023-01-29T21:57:25.000Z
 description: The pending shutdown of Forestry.io had me looking for an alternative headless CMS. Front Matter runs locally, and was the perfect solution for my needs.
 draft: false
 tags:
-  - static-websites
+  - technology/website-development
+  - technology/hugo
 title: "Front Matter: a headless CMS for Hugo that runs in VS Code"
 shortTitle:
 ai: human-written

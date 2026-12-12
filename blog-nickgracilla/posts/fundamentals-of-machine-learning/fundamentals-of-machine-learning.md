@@ -2,7 +2,7 @@
 title: "Notes: Fundamentals of Machine Learning"
 description: Course notes on AI studies from Datacamp
 tags:
-  - AI
+  - technology/AI
 date: 2025-02-22
 draft: false
 image: 

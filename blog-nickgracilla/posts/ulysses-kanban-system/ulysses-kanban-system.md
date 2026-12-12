@@ -5,7 +5,8 @@ description: I've used — and maybe misused — Ulysses as my primary writing a
   years. I finally have an organizational system to support what I want it to do.
 draft: false
 tags:
-- knowledge-management
+  - work/knowledge-management
+  - work/productivity
 title: How I built a Kanban writing status system inside Ulysses
 shortTitle:
 ai: human-written

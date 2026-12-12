@@ -5,7 +5,7 @@ date: 2023-09-22T13:23:11.909Z
 description: OneNote isn't my favorite tool, but it's enough to build a powerful glossary.
 draft: false
 tags:
-  - knowledge-management
+  - work/knowledge-management
 title: Build a Lexicon of Acronyms, Abbreviations and Terms in Microsoft OneNote
 shortTitle:
 ai: human-written

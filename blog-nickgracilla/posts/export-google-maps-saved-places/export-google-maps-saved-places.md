@@ -6,7 +6,7 @@ date: 2023-08-20T15:32:10.345Z
 description: Google makes it hard, but you can export your Saved Places.
 draft: false
 tags:
-  - GIS
+  - technology/maps
 title: Export Google Maps Saved Places Lists
 shortTitle: Export Google Maps Saved Places
 ai: human-written

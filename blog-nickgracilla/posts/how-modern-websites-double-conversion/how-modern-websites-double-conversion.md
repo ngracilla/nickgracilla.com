@@ -11,8 +11,8 @@ noindex: false
 overline: Performance
 seo_title: ""
 tags:
-  - product-management
-  - website-development
+  - technology/website-development
+  - work/product-management
 title: "Speed: how modern websites double conversions"
 url_features: false
 shortTitle:

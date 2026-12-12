@@ -3,8 +3,8 @@ date: 2022-06-15T14:48:45-05:00
 description: Master concepts, vocabulary, syntax and more, easily, given time.
 draft: false
 tags:
-  - language-learning
-  - knowledge-management
+  - languages/language-learning
+  - work/knowledge-management
 title: Master Complicated Subjects With Spaced Repetition
 shortTitle:
 ai: human-written

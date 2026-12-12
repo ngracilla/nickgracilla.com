@@ -4,7 +4,7 @@ date: 2020-07-07T05:00:00Z
 description: ""
 draft: false
 tags:
-  - book-reviews
+  - books/book-reviews
 title: "Book Review: Shape Up"
 shortTitle:
 ai: human-written

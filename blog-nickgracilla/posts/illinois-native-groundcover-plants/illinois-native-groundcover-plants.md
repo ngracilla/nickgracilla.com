@@ -6,7 +6,7 @@ date: 2023-09-08
 description: Once established, native plants thrive without much attention.
 draft: false
 tags:
-  - gardening
+  - garden/gardening
 title: Native plantings for Chicago urban parkways
 shortTitle: Native plants for urban parkways
 ai: human-written

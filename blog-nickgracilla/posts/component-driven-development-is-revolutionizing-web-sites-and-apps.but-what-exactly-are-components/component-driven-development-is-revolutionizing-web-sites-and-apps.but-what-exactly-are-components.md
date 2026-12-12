@@ -11,8 +11,8 @@ image_caption: ""
 noindex: false
 seo_title: ""
 tags:
-  - product-management
-  - website-development
+  - technology/website-development
+  - work/product-management
 title: Component-driven development is transforming the web
 url_features: false
 shortTitle:

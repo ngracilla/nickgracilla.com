@@ -11,7 +11,7 @@ noindex: false
 overline: Application Design
 seo_title: ""
 tags:
-  - product-management
+  - work/product-management
 title: Edge cases are opportunities to excel
 url_features: false
 shortTitle:

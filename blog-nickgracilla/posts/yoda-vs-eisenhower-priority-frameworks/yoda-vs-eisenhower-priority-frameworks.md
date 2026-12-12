@@ -3,8 +3,9 @@ date: 2022-06-07T09:07:47-05:00
 description: Even Yoda had a to-do list.
 draft: false
 tags:
-  - knowledge-management
-  - product-management
+  - work/productivity
+  - work/agile
+  - work/product-management
 title: "Yoda vs Eisenhower: frameworks to set priority on your overloaded task list"
 shortTitle:
 ai: human-written

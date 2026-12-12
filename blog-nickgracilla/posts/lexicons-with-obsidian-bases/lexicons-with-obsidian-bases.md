@@ -2,6 +2,7 @@
 title: Master new terminology with Obsidian Bases
 description: Obsidian's beta release of Bases makes it easy to build your own personal lexicon
 tags:
+  - work/knowledge-management
 date: 2025-05-31
 draft: false
 image:

@@ -11,7 +11,7 @@ noindex: false
 overline: Explain the web
 seo_title: ""
 tags:
-  - static-websites
+  - technology/website-development
 title: What is a legacy content management system?
 url_features: false
 shortTitle:

@@ -2,7 +2,7 @@
 title: Host a human-centered project kickoff for project health and happiness
 description: Establish a tone of trust for the working team—more than as the initial logistics of today’s collaborative work environment.
 tags:
-  - project-management
+  - work/project-management
 date: 2025-03-05
 draft: false
 image: 

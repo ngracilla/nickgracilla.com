@@ -4,8 +4,7 @@ date: 2022-06-10T17:36:28Z
 description: Clarify complex Notion apps with diagrams featuring 'just enough' ER notation to get it done.
 draft: false
 tags:
-  - knowledge-management
-  - product-management
+  - work/data-engineering
 title: Document Notion databases With ER models in Mermaid
 shortTitle:
 ai: human-written

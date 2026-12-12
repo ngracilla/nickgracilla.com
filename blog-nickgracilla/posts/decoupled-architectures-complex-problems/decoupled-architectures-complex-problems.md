@@ -11,9 +11,8 @@ noindex: false
 overline: Strategy
 seo_title: ""
 tags:
-  - static-websites
-  - product-management
-  - website-development
+  - technology/website-development
+  - work/product-management
 title: How decoupled architectures help manage complex business problems
 url_features: false
 shortTitle:

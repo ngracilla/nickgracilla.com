@@ -2,7 +2,7 @@
 title: Overcoming Functional Fixedness
 description: Ways to nudge your frame of mind to see things afresh
 tags:
-  - productivity
+  - work/productivity
 date: 2025-02-10
 draft: false
 image: 

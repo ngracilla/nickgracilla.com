@@ -4,8 +4,9 @@ description: Scheduled Hugo builds—on an hourly or daily basis—can be handle
 draft: false
 mermaid: false
 tags:
-  - DevOps
-  - static-websites
+  - technology/website-development
+  - technology/DevOps
+  - technology/hugo
 title: Automate scheduled builds with Hugo, Netlify, and GitLab’s CI/CD pipeline
 toc: true
 url-features: false

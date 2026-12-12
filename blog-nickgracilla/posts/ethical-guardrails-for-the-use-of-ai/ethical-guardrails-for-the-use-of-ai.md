@@ -2,6 +2,7 @@
 title: Ethical guardrails for the use of AI
 description:
 tags:
+  - technology/AI
 date: 2025-03-20
 draft: true
 image:

@@ -2,8 +2,8 @@
 title: Obsidian is the perfect Hugo CMS
 description: The perfect writing app, driving the best static site generator
 tags:
-  - static-websites
-  - website-development
+  - technology/website-development
+  - technology/hugo
 date: 2025-03-07
 draft: false
 image:

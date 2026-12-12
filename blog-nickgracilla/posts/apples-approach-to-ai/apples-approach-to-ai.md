@@ -2,7 +2,7 @@
 title: "Apple's approach to AI: observations from the World Wide Developers Conference 2024"
 description: "It's not a product: it's a service"
 tags:
-  - AI
+  - technology/AI
 date: 2024-06-28
 draft: false
 image: 

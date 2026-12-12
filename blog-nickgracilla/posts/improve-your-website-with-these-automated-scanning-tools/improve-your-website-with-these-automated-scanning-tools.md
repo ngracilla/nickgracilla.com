@@ -8,7 +8,7 @@ name: featured_image
 omit_header_text: true
 overline: Quality Control
 tags:
-  - website-development
+  - technology/website-development
 title: Improve your website with these automated scanning tools
 shortTitle:
 ai: human-written

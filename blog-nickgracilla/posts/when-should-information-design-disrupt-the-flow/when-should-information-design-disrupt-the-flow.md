@@ -10,7 +10,7 @@ image_caption: ""
 noindex: false
 seo_title: ""
 tags:
-  - user-experience
+  - work/user-experience
 title: When should information design disrupt the flow?
 url_features: false
 shortTitle:

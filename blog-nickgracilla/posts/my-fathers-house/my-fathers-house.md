@@ -5,7 +5,7 @@ date: 2023-03-29T22:50:59.806Z
 description: The story of the Catholic resistance to Nazism.
 draft: false
 tags:
-  - book-reviews
+  - books/book-reviews
 title: My Father's House
 shortTitle:
 ai: human-written

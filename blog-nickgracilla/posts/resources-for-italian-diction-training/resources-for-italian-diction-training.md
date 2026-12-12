@@ -4,7 +4,8 @@ date: 2020-06-14T05:00:00Z
 description: ""
 draft: false
 tags:
-  - language-learning
+  - languages/language-learning
+  - languages/italian
 title: Six video resources for Italian diction training
 shortTitle:
 ai: human-written

@@ -5,7 +5,7 @@ date: 2023-12-01T14:08:25.572Z
 description: Could I build a reliable, open home automation system?
 draft: false
 tags:
-  - home-automation
+  - technology/home-automation
 title: "My Home Automation Journey: the Vision"
 shortTitle:
 ai: human-written

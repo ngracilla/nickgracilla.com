@@ -2,6 +2,9 @@
 title: Publish Maps from Obsidian Map View to Hugo
 description: Interactive embedded maps made easy
 tags:
+  - technology/maps
+  - technology/website-development
+  - technology/hugo
 date: 2025-10-09
 draft: false
 image:

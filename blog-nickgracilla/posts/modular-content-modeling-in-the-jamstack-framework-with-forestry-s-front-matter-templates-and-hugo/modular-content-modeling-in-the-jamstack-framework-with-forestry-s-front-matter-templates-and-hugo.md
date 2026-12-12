@@ -3,7 +3,8 @@ date: 2020-01-20T06:00:00Z
 description: Front Matter Templates make it straightforward to develop modular content models that govern both content structure and content behaviors. FMT sub-components enable an Atomic Design approach to modeling, ensuring consistency while reducing effort.
 mermaid: false
 tags:
-  - static-websites
+  - technology/website-development
+  - technology/hugo
 title: Modular content modeling in the JAMstack framework with Forestry's Front Matter Templates and Hugo
 shortTitle:
 ai: human-written

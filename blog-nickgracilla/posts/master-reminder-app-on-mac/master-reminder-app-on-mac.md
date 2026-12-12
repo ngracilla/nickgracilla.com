@@ -5,8 +5,8 @@ description: You've always had the power my dear, you just had to learn it for y
 draft: false
 title: Master the Reminder app for weekly planning
 tags:
-  - knowledge-management
-  - productivity
+  - work/productivity
+  - work/knowledge-management
 shortTitle:
 ai: human-written
 ai_note:

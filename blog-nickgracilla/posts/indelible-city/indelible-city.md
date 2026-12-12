@@ -3,7 +3,7 @@ date: 2022-07-19T15:22:48Z
 description: We have no choice but to reinvent ourselves.
 draft: false
 tags:
-  - book-reviews
+  - books/book-reviews
 title: Indelible City
 shortTitle:
 ai: human-written

@@ -4,7 +4,7 @@ description: Using formulas and an override, you can easily record the date a ta
   was completed.
 draft: false
 tags:
-- knowledge-management
+  - work/knowledge-management
 title: 'Notion: two ways to automatically add a date stamp to tasks marked as done'
 shortTitle:
 ai: human-written

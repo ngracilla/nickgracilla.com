@@ -4,7 +4,8 @@ date: 2020-06-09T05:00:00Z
 description: With a simple configuration change, it's easy to develop modules locally, without a lot of git pulls and pushes
 mermaid: false
 tags:
-  - static-websites
+  - technology/website-development
+  - technology/hugo
 title: "Master Hugo modules: rapidly develop modules locally"
 toc: true
 shortTitle:

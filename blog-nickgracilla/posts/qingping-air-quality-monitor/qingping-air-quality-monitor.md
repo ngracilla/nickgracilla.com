@@ -5,7 +5,7 @@ date: 2025-01-26T23:50:19.614Z
 description: The Qingping is small, affordable, and just works.
 draft: false
 tags:
-  - home-automation
+  - technology/home-automation
 title: Air quality monitor for smart homes
 shortTitle:
 ai: human-written

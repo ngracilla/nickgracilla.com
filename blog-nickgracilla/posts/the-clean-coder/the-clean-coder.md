@@ -3,7 +3,8 @@ date: 2022-07-19T14:04:13Z
 description: Martin's book is both a code of conduct for professional developers and a history of computing technology.
 draft: false
 tags:
-  - book-reviews
+  - books/book-reviews
+  - technology/software-engineering
 title: The Clean Coder
 shortTitle:
 ai: human-written

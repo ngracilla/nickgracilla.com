@@ -4,7 +4,8 @@ date: 2020-04-19T05:00:00Z
 description: ""
 mermaid: false
 tags:
-  - static-websites
+  - technology/website-development
+  - technology/hugo
 title: "Master Hugo modules: managing themes as modules"
 toc: true
 url-features: true

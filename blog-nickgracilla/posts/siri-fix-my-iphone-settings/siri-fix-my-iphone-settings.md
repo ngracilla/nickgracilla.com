@@ -2,7 +2,8 @@
 title: Siri, please fix my iPhone settings
 description: Rethinking AIs as useful tools guiding us through needless complexity
 tags:
-  - AI
+  - technology/AI
+  - work/user-experience
 date: 2025-09-05
 draft: false
 image:
