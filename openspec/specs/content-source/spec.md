@@ -108,7 +108,7 @@ A post SHALL accept an optional `shortTitle` property, used only where posts are
 
 #### Scenario: Not an edit
 - **WHEN** the only change to a post is to its `shortTitle` property, including adding it blank
-- **THEN** the post's "Updated on" date does not change
+- **THEN** the post's "Updated" date does not change
 
 ### Requirement: New posts start with a blank short title
 The Obsidian post template SHALL include an empty `shortTitle` property, and every existing post SHALL carry one, so the property is visible to fill in.
@@ -138,3 +138,22 @@ The build SHALL warn, naming each file, about a picture beside a note that `npm 
 #### Scenario: A camera original
 - **WHEN** a 4000-pixel photo is added beside a post
 - **THEN** the build succeeds and lists the file as heavy, with the command that shrinks it
+
+### Requirement: AI label properties
+A post or page SHALL accept an optional `ai` property (one of the four levels) and an optional `ai_note` property (one short line). Empty values MUST be treated as absent. The Obsidian post template SHALL include both, empty, and the page properties SHALL be documented in the README. Setting or changing either MUST NOT change the post's "Updated" date.
+
+#### Scenario: Labelling a post
+- **WHEN** the author sets `ai: ai-drafted` and `ai_note: First pass from my outline` on a post
+- **THEN** the build succeeds and the post's header shows that level and note
+
+#### Scenario: Not an edit
+- **WHEN** the only change to a post is to its `ai` or `ai_note` property
+- **THEN** the post's "Updated" date does not change
+
+#### Scenario: Starting a post
+- **WHEN** the author creates a post from the template
+- **THEN** its properties include an empty `ai` and an empty `ai_note`
+
+#### Scenario: Page labels
+- **WHEN** a page such as the colophon sets `ai`
+- **THEN** its header shows the badge

@@ -1,0 +1,32 @@
+---
+import { AI_LEVELS, type AiLevel } from '../../lib/content/ai.ts';
+
+interface Props {
+	level: AiLevel;
+	note?: string;
+}
+
+const { level, note } = Astro.props;
+const { name, meaning, bars } = AI_LEVELS.find((l) => l.id === level)!;
+// Always four bars, filled by how much of the writing is the author's.
+const segments = [0, 1, 2, 3].map((i) => i < bars);
+---
+
+<p class="ai-badge" data-pagefind-ignore>
+	<span class="meter" aria-hidden="true">{segments.map((on) => <i class:list={{ on }}></i>)}</span>
+	<span class="level">{name}</span><span class="sr-only">: {meaning}.</span>
+	{note && <span class="note">{note}</span>}
+	<a href="/ai/">about<span class="sr-only"> this AI label</span></a>
+</p>
+
+<style>
+	.ai-badge { margin: 0.35rem 0 0.5rem; font-size: 0.75rem; line-height: 1.4; color: var(--text-faint); }
+	.meter { display: inline-flex; gap: 2px; vertical-align: middle; margin-right: 6px; }
+	.meter i { width: 8px; height: 3px; background: var(--border); }
+	.meter i.on { background: var(--sage); }
+	.level { font-size: 0.9rem; font-weight: 600; font-variant: all-small-caps; letter-spacing: 0.08em; color: var(--text-soft); }
+	/* Dots are drawn here so HTML whitespace collapsing can't close up their spacing. */
+	.note::before, a::before { content: '·'; display: inline-block; margin: 0 0.35em; }
+	a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 2px; }
+	a:hover { color: var(--link); text-decoration-color: currentColor; }
+</style>

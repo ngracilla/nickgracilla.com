@@ -6,6 +6,8 @@ date: 2025-10-30
 draft: false
 image:
 layout:
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:

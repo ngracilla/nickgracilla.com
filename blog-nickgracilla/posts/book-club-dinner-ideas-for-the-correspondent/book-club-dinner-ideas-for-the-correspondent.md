@@ -7,6 +7,8 @@ date: 2026-04-27
 draft: false
 image:
 layout:
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:

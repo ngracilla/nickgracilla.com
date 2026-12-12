@@ -8,6 +8,8 @@ tags:
 title: "Master Hugo modules: rapidly develop modules locally"
 toc: true
 shortTitle:
+ai: human-written
+ai_note:
 ---
 > This is the third of a series of articles on Hugo’s Modules. The first, [Managing Themes as Modules](https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/), introduces modules and how to use them. The second, [Handle Content or Assets as Modules](https://www.hugofordevelopers.com/articles/master-hugo-modules-handle-content-or-assets-as-modules/), discusses handling external content libraries as modules.
 

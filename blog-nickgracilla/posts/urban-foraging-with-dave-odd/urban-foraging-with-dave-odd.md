@@ -8,6 +8,8 @@ date: 2025-09-28
 draft: false
 image: ./odd-foraging.jpeg
 layout:
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:

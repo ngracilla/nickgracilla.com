@@ -7,6 +7,8 @@ tags:
   - knowledge-management
 title: Master Complicated Subjects With Spaced Repetition
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 [Spaced repetition](https://en.wikipedia.org/wiki/Spaced_repetition) is a study technique that dramatically improves learning outcomes. It strengthens memory by using flashcards to show new and unlearned information more often than older, already learned topics.

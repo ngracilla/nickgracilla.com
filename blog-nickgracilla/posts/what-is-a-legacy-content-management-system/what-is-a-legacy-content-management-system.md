@@ -15,6 +15,8 @@ tags:
 title: What is a legacy content management system?
 url_features: false
 shortTitle:
+ai: human-written
+ai_note:
 ---
 > _Explain it to me like I’m 5 (ELI5) is an article series where I apply the_ [_Feynman Technique_](https://sahilbloom.substack.com/p/the-feynman-technique) _to explain technical topics in web and web application development from first principles: clear, simple, and hype-free._
 

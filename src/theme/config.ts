@@ -1,3 +1,5 @@
+import type { AiLevel } from '../lib/content/ai.ts';
+
 export interface Link {
 	label: string;
 	href: string;
@@ -13,7 +15,10 @@ export interface SiteConfig {
 	/** The site's account on X, with the @, for link-preview cards. */
 	handle?: string;
 	nav: Link[];
+	/** The footer's second line, "About this site". */
 	footerLinks: Link[];
+	/** The AI level of a post that doesn't set `ai`. Pages without `ai` show no label. */
+	aiDefault: AiLevel;
 	/** Loaded on production pages only. */
 	analyticsScript?: string;
 }

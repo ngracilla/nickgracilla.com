@@ -8,6 +8,8 @@ tags:
   - DevOps
 title: Fix 'Bad CPU type in executable' on an M3 MacBook Pro
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 ## Summary

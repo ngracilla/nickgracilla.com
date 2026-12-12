@@ -8,6 +8,8 @@ tags:
   - knowledge-management
 title: Build a Lexicon of Acronyms, Abbreviations and Terms in Microsoft OneNote
 shortTitle:
+ai: human-written
+ai_note:
 ---
 Whether you're onboarding to a new job, learning a new skill, or studying a technical field like a programming language or anatomy, you've seen them. *Acronyms*. Tenured folks will rattle them off without batting an eye, rapidly flitting from project to process, team to software, division to tools.
 

@@ -6,6 +6,8 @@ title: Let's all agree to stop saying we "did" a place
 tags:
   - travel
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 Sitting in a café this week, I overheard:

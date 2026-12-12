@@ -16,6 +16,8 @@ tags:
 title: Component-driven development is transforming the web
 url_features: false
 shortTitle:
+ai: human-written
+ai_note:
 ---
 The web is undergoing a transformation: it was once page-based but is increasingly interactive and component-based. **What, exactly, are components?**
 

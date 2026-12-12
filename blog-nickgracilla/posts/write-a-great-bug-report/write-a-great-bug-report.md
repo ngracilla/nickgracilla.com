@@ -6,6 +6,8 @@ tags:
   - product-management
 title: Write a great bug report
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 > A great bug report can be as short as a tweet. When written well, it can be quickly addressed—and will earn you the love of your dev team.

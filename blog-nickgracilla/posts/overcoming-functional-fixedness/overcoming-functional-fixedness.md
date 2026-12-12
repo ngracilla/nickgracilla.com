@@ -7,6 +7,8 @@ date: 2025-02-10
 draft: false
 image: 
 layout: 
+ai: human-written
+ai_note:
 excludeSearch: false
 shortTitle:
 ---

@@ -11,6 +11,8 @@ tags:
   - website-development
 title: Improve your website with these automated scanning tools
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 

@@ -1,6 +1,7 @@
 import { defineCollection, type ImageFunction } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { aiLevel } from './lib/content/ai.ts';
 import { favorite } from './lib/content/favorite.ts';
 import { PAGE_NAMES } from './lib/markdown/references.ts';
 
@@ -11,6 +12,8 @@ const VAULT = './blog-nickgracilla';
 const text = z.string().nullish().transform((v) => v || undefined);
 const flag = z.boolean().nullish().transform((v) => v ?? false);
 const date = z.preprocess((v) => v ?? undefined, z.coerce.date());
+// An unrecognized level never fails the build; the vault check warns about it.
+const ai = z.unknown().nullish().transform(aiLevel);
 const tags = z
 	.union([z.array(z.string().nullable()), z.string()])
 	.nullish()
@@ -45,6 +48,8 @@ const note = (image: ImageFunction) => z.object({
 	unlisted: flag,
 	excludeSearch: flag,
 	noindex: flag,
+	ai,
+	ai_note: text,
 });
 
 // A post's name (and URL) is its folder's name, exactly.
@@ -55,7 +60,8 @@ const posts = defineCollection({
 
 const pages = defineCollection({
 	loader: glob({ base: VAULT, pattern: `{${PAGE_NAMES.join(',')}}/*.md`, generateId: ({ entry }) => entry.split('/')[0] }),
-	schema: ({ image }) => note(image),
+	// A page's `date` is shown only if git has no date for the note.
+	schema: ({ image }) => note(image).extend({ date: z.preprocess((v) => v ?? undefined, z.coerce.date().optional()) }),
 });
 
 // Pieces shown inside other pages: the home page's introduction and the sign-off.

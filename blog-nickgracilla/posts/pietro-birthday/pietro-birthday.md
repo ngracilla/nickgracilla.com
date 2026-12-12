@@ -4,6 +4,8 @@ cover: pietro-tuscany.jpg
 date: 2024-02-05T19:14:23.454Z
 description: ""
 draft: false
+ai: human-written
+ai_note:
 excludeSearch: true
 tags:
   - travel

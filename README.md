@@ -1,5 +1,7 @@
 # nickgracilla.com
 
+*This README is [AI-written](https://www.nickgracilla.com/ai/).*
+
 My blog, projects and resume: [www.nickgracilla.com](https://www.nickgracilla.com). Written in Obsidian, built with [Astro](https://astro.build), hosted on Netlify. The story of how it's made is on the [colophon](https://www.nickgracilla.com/colophon/) (source: `blog-nickgracilla/colophon/colophon.md`).
 
 - Analytics: simpleanalytics.com
@@ -29,10 +31,11 @@ Node 22.23.4 or later. Run `npm install` once, then:
 The vault is `blog-nickgracilla/`, and the site reads it in place.
 
 - **New post:** use the Templater "post" template. It asks for a name and creates `posts/<slug>/<slug>.md` as a draft. The folder name is the URL: `/posts/<slug>/`. Keep the post's images in the same folder, one Markdown file per folder (see [Pictures](#pictures)).
-- **Pages:** `about`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
+- **Pages:** `about`, `ai`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
 - **Style guide:** `styleguide/styleguide.md` shows every style and writing feature, linked from the colophon. When you add a content feature (a photo gallery, say), add an example to it **and** an entry to `src/lib/content/features.ts`; a test fails if the guide lacks an example for any listed feature.
 - **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
-- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated on" date. Neither do `shortTitle`, `cover` or `coverFocus`.
+- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated" date. Neither do `shortTitle`, `cover`, `coverFocus`, `ai` or `ai_note`.
+- **AI disclosure:** every post shows a small label under its date saying how AI was involved in the writing, linking to `/ai/` (`ai/ai.md`). A post without `ai` is Human-written (`aiDefault` in `src/site/site.config.ts`); a page shows a label only when it has `ai`. The levels, read from the top, first true one wins: `human-written`, `ai-edited`, `ai-drafted`, `ai-written`. It covers the words, not pictures.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
 - **Publish:** set `draft: false`, commit and push to `master`. Netlify builds and deploys it, using the settings in `netlify.toml`.
 
@@ -41,13 +44,15 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | Property | Effect |
 | --- | --- |
 | `title`, `date` | Required (pages only need `title`) |
-| `shortTitle` | Optional shorter title for the home page and every list (posts list, topics, related). The post itself, search and feeds keep the full title. Every post carries it blank; adding it doesn't affect "Updated on". |
+| `shortTitle` | Optional shorter title for the home page and every list (posts list, topics, related). The post itself, search and feeds keep the full title. Every post carries it blank; adding it doesn't affect "Updated". |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `tags` | Each gets a page and an RSS feed. Posts sharing tags are listed as "Related". |
 | `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`); see [Pictures](#pictures). |
 | `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%`. Run `npm run crops -- <post>` to compare options. |
 | `favorite` | A number: shown on the home page, in that order |
 | `draft` | Not published |
+| `ai` | How AI was involved in the writing: `human-written`, `ai-edited`, `ai-drafted` or `ai-written`. Blank means Human-written on a post and no label on a page. An unrecognized value shows as Human-written, with a build warning. |
+| `ai_note` | One short line shown beside the label, such as `AI tightened my draft` |
 | `unlisted` | Published, but not in lists or feeds |
 | `excludeSearch` | Left out of search |
 | `toc: false` | No table of contents |
@@ -135,7 +140,10 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
 - **Mobile navigation.** Revisit how the navbar works on a phone.
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
-- **AI-use ranking for writing.** A tool that rates how much AI was used in each piece of writing, with the rating shown on the post. Pair it with a blog post on AI writing and how it affects the writing and engineering of this site.
+- **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
+- **Add the color system to the style guide.** Show the site's colors in light and dark, what each is used for, and the accent colors beyond the link rust.
+- **Version the icon links.** Safari keeps old favicons in its own store; adding a version tag (`favicon.ico?v=2`) to the icon links would make it fetch the new ones.
+- **Fail the build on any picture outside its post's folder.** The check now rejects web addresses, site paths and missing files, but not a path that climbs out of the folder (`../`). One picture does: `garden-2025-04-13.jpg` in the vault root, used by `2025-garden-plan`; move it beside the post.
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Retag all content.** Review and rework the tags on every post so topics are consistent and useful.
 - **Clean up old post properties** left over from earlier CMSs.

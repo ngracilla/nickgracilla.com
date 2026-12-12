@@ -7,6 +7,8 @@ title: Nick’s “Birthday” Winter Getaway in Holbox
 tags:
   - travel
 shortTitle:
+ai: human-written
+ai_note:
 ---
 > **Anni, amori e bicchieri di vino, nun se contano mai. — Years, lovers, and glasses of wine: these things must not be counted**.
 

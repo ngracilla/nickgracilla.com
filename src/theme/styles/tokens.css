@@ -6,6 +6,7 @@
 	--text-soft: #6a5c4c;
 	--text-faint: #6a5c4c;
 	--link: #9a4a24;
+	--sage: #5f7d55; /* the AI label's meter */
 	--border: #e6dccb;
 	--bg-soft: #f5efe2; /* code and other inset surfaces */
 
@@ -54,6 +55,7 @@
 	--text-soft: #b9a999;
 	--text-faint: #b9a999;
 	--link: #eaa675;
+	--sage: #9fc08f;
 	--border: #3d3229;
 	--bg-soft: #241d17;
 

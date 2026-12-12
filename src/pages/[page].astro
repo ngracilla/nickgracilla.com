@@ -1,7 +1,9 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
-import { excerpt, hasMath } from '../lib/content/format.ts';
+import { excerpt, formatShortDate, hasMath } from '../lib/content/format.ts';
+import { lastUpdated } from '../lib/content/updated.ts';
 import { site } from '../site/site.config.ts';
+import AiBadge from '../theme/components/AiBadge.astro';
 import Enhancements from '../theme/components/Enhancements.astro';
 import TocInline from '../theme/components/TocInline.astro';
 import Base from '../theme/layouts/Base.astro';
@@ -14,6 +16,7 @@ export async function getStaticPaths() {
 
 const { page } = Astro.props as { page: CollectionEntry<'pages'> };
 const { Content, headings } = await render(page);
+const updated = (page.filePath ? lastUpdated(page.filePath) : undefined) ?? page.data.date;
 ---
 
 <Base
@@ -27,9 +30,15 @@ const { Content, headings } = await render(page);
 	<WithToc headings={page.data.toc ? headings : []}>
 	<article data-pagefind-body={page.data.excludeSearch ? undefined : true}>
 		<h1 class="page-title">{page.data.title}</h1>
+		{updated && <p class="meta">Updated <time datetime={updated.toISOString()}>{formatShortDate(updated)}</time></p>}
+		{page.data.ai && <AiBadge level={page.data.ai} note={page.data.ai_note} />}
 		{page.data.toc && <TocInline headings={headings} />}
 		<div class="content"><Content /></div>
 	</article>
 	</WithToc>
 	<Enhancements />
 </Base>
+
+<style>
+	.meta { margin: 0; }
+</style>

@@ -56,7 +56,7 @@ The deployed site SHALL answer unknown addresses with the site's "not found" pag
 - **THEN** they include the frame, content-type and permissions protections defined in the repository
 
 ### Requirement: Deployed dates match history
-"Updated on" dates in the deployed site SHALL match those of a build made from the full git history.
+"Updated" dates in the deployed site SHALL match those of a build made from the full git history.
 
 #### Scenario: Old post
 - **WHEN** a post not edited since before the migration is viewed on the deployed site

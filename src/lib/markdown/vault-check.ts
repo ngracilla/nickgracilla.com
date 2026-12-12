@@ -4,6 +4,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, posix } from 'node:path';
 import { load } from 'js-yaml';
 import { markdownToMdast } from 'satteri';
+import { AI_LEVELS, isUnknownAi } from '../content/ai.ts';
 import { decodeReference, isRelativeReference, PAGE_NAMES, resolveNoteLink } from './references.ts';
 import { stepsProblems } from './steps-syntax.ts';
 
@@ -131,6 +132,15 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 	}
 	problems.push(...publicPictures(options.publicDir));
 	return problems;
+}
+
+/** Notes whose `ai` value is not a level. They are shown as Human-written, so this only warns. */
+export function aiWarnings(vaultDir: string): Problem[] {
+	const allowed = AI_LEVELS.map((level) => level.id).join(', ');
+	return listNotes(vaultDir).notes.flatMap((path) => {
+		const { ai } = readNote(vaultDir, path).data;
+		return isUnknownAi(ai) ? [{ note: path, message: `has ai: ${String(ai)}, which is shown as Human-written. Use one of ${allowed}` }] : [];
+	});
 }
 
 const PICTURE = /\.(jpe?g|png|gif|webp|avif|svg)$/i;

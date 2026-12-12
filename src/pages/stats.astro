@@ -1,7 +1,9 @@
 ---
 import metrics from '../site/metrics.json';
+import { formatShortDate } from '../lib/content/format.ts';
 import { bytesLabel, compare, msLabel, secondsLabel, type Metric, type Run } from '../lib/content/stats.ts';
 import { site } from '../site/site.config.ts';
+import AiBadge from '../theme/components/AiBadge.astro';
 import ScoreGauge from '../theme/components/ScoreGauge.astro';
 import Narrow from '../theme/layouts/Narrow.astro';
 
@@ -31,6 +33,8 @@ const paint = bars('lcp', secondsLabel);
 
 <Narrow site={site} title="Site statistics" description="How fast and accessible this site is, measured with Lighthouse.">
 	<h1 class="page-title">Site statistics</h1>
+	<p class="meta">Updated <time datetime={latest.date}>{formatShortDate(new Date(latest.date))}</time></p>
+	<AiBadge level="ai-written" />
 	<div class="content">
 		<p>How this site performs. Speed and quality are measured with <a href="https://developer.chrome.com/docs/lighthouse/overview">Lighthouse</a> on a handful of pages, on its phone settings (a mid-range phone on a slow connection) and its desktop settings. The latest run was on {latest.date} with Lighthouse {latest.lighthouse}. Where a figure has changed since the first run on {baseline.date}, before this site's images and fonts were slimmed down, the earlier figure is shown as “was”.</p>
 
@@ -91,6 +95,7 @@ const paint = bars('lcp', secondsLabel);
 </Narrow>
 
 <style>
+	.meta { margin: 0; }
 	:global(:root) { --good: #1a7f4b; --ok: #a85d00; --bad: #b3261e; }
 	:global([data-theme='dark']) { --good: #5cc58a; --ok: #e0a04a; --bad: #ef7b72; }
 	.gauges { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 1.25rem 0; }

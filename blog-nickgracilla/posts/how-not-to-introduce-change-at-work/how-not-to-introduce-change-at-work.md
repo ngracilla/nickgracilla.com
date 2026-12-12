@@ -8,6 +8,8 @@ tags:
   - work-culture
 title: How not to introduce change at work
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 ***Carmy**: Old school brigade. You run it.*

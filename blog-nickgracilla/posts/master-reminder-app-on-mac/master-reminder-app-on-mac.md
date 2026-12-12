@@ -8,6 +8,8 @@ tags:
   - knowledge-management
   - productivity
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 I admit: I'm a productivity geek. I love getting things done; the battle between my morning and evening selves; the interplay between big life goals and the mundane bits of everyday habits. I love tinkering around with productivity systems and have likely tried them all, from paper notebooks to apps. Trying out different systems helps me to understand what works well, for me, what my requirements are, and how I might do better.

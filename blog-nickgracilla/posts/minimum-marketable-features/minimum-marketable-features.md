@@ -9,6 +9,8 @@ tags:
   - product-management
 title: "Launch in two weeks: thoughts on agile Minimum Marketable Features"
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 >A Minimum Marketable Feature is a small, self-contained feature that can be developed quickly, and delivers significant value to the user.

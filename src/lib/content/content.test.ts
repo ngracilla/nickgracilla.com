@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { excerpt, formatDate, tagSlug } from './format.ts';
+import { aiLevel, isUnknownAi } from './ai.ts';
+import { excerpt, formatDate, formatShortDate, tagSlug } from './format.ts';
 import { newestDate } from './updated.ts';
 
 describe('updated date', () => {
@@ -32,6 +33,11 @@ describe('updated date', () => {
 		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2025);
 	});
 
+	it('skips a commit that only sets the AI label', () => {
+		const log = [patch('bbb', '2026-12-10T09:00:00-06:00', '-ai:', '+ai: ai-edited', '+ai_note: AI tightened my draft'), original].join('\n');
+		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2025);
+	});
+
 	it('counts a commit that edits the text as well', () => {
 		const log = [patch('bbb', '2026-12-10T09:00:00-06:00', '+favorite: 2', '+A new paragraph'), original].join('\n');
 		expect(newestDate(log, new Set())?.getUTCFullYear()).toBe(2026);
@@ -43,11 +49,35 @@ describe('formatting', () => {
 		expect(formatDate(new Date('2026-07-10'))).toBe('July 10, 2026');
 	});
 
+	it('writes a short date', () => {
+		expect(formatShortDate(new Date('2025-02-22'))).toBe('2/22/2025');
+	});
+
 	it('lowercases tag URLs', () => {
 		expect(tagSlug('DevOps')).toBe('devops');
 	});
 
 	it('makes a plain excerpt', () => {
 		expect(excerpt('## Title\n\n> [!NOTE]\n> A [link](x.md) and **bold**.\n\n```js\ncode()\n```')).toBe('A link and bold.');
+	});
+});
+
+describe('AI label', () => {
+	it('reads a level, whatever its case', () => {
+		expect(aiLevel('ai-edited')).toBe('ai-edited');
+		expect(aiLevel(' AI-Written ')).toBe('ai-written');
+	});
+
+	it('treats an empty value as absent', () => {
+		for (const empty of [undefined, null, '', '  ']) expect(aiLevel(empty)).toBeUndefined();
+	});
+
+	it('counts an unknown value as Human-written and flags it', () => {
+		for (const value of ['ai-writen', 4, true]) {
+			expect(aiLevel(value)).toBe('human-written');
+			expect(isUnknownAi(value)).toBe(true);
+		}
+		expect(isUnknownAi('ai-drafted')).toBe(false);
+		expect(isUnknownAi(undefined)).toBe(false);
 	});
 });

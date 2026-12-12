@@ -51,4 +51,7 @@ export const contentFeatures: Feature[] = [
 	{ name: 'Property: unlisted', marker: 'unlisted' },
 	{ name: 'Property: excludeSearch', marker: 'excludeSearch' },
 	{ name: 'Property: toc', marker: 'toc' },
+	{ name: 'Property: ai', marker: 'ai: ' },
+	{ name: 'Property: ai_note', marker: 'ai_note' },
+	{ name: 'AI label levels', marker: '`ai-drafted`' },
 ];

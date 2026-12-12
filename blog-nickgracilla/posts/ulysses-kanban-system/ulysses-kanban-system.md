@@ -8,6 +8,8 @@ tags:
 - knowledge-management
 title: How I built a Kanban writing status system inside Ulysses
 shortTitle:
+ai: human-written
+ai_note:
 ---
 ## The challenge: where’s that draft?
 

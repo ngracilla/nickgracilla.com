@@ -14,7 +14,7 @@ A page that shows every typographic style and content feature the site offers, k
 
 #### Scenario: Content features
 - **WHEN** a reader opens the style guide
-- **THEN** they see each type of callout, the short answer, numbered steps, a footnote, math, a diagram, a code block in several languages, an image, a link to another note, and the page properties an author can set
+- **THEN** they see each type of callout, the short answer, numbered steps, a footnote, math, a diagram, a code block in several languages, an image, a link to another note, the page properties an author can set, and the AI label properties with the four levels
 
 #### Scenario: Result and source together
 - **WHEN** the guide shows a feature

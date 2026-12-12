@@ -17,6 +17,8 @@ tags:
 title: How decoupled architectures help manage complex business problems
 url_features: false
 shortTitle:
+ai: human-written
+ai_note:
 ---
 A hallmark of modern websites and web applications is a _decoupled architecture,_ sometimes called “headless.” Let's see what that means and unpack the value it brings. 
 

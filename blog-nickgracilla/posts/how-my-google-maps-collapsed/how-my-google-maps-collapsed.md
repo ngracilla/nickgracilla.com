@@ -8,6 +8,8 @@ tags:
   - GIS
 title: How my Google Maps collapsed
 shortTitle:
+ai: human-written
+ai_note:
 ---
 Google Maps is terrific. 
 

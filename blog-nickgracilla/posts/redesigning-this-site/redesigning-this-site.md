@@ -7,6 +7,8 @@ tags:
 date: 2026-12-11
 draft: true
 cover:
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:

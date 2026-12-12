@@ -1,4 +1,6 @@
-# Commits that only moved or reformatted content for the Astro migration.
-# "Updated on" dates skip them. One full SHA per line.
+# Commits that only moved or reformatted content (the Astro migration, moving pictures beside posts).
+# "Updated" dates skip them. One full SHA per line.
 ea44c6bfe498c34f585e18038dda36c939ccc3c9
 b36b6025203ddd4b3ea727d6e45afc0af2a2771b
+35ab953fa32e11e26a7805fc0352ccd05e21d448
+d68ce80e8c10d0a0a2c01c40d6fde4a95994aaf4

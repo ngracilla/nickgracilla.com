@@ -36,6 +36,8 @@ tags:
 date: <% tp.date.now("YYYY-MM-DD") %>
 draft: true
 cover:
+ai:
+ai_note:
 excludeSearch: false
 unlisted: false
 ---

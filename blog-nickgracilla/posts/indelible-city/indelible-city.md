@@ -6,6 +6,8 @@ tags:
   - book-reviews
 title: Indelible City
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 *Indelible City*, by Luisa Lim. Riverhead Books, New York, 2022.

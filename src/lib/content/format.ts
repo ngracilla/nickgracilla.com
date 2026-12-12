@@ -7,6 +7,8 @@ const show = (date: Date, parts: Intl.DateTimeFormatOptions) => date.toLocaleDat
 
 /** "July 10, 2026" */
 export const formatDate = (date: Date) => show(date, DATE);
+/** "2/22/2025" */
+export const formatShortDate = (date: Date) => show(date, { month: 'numeric', day: 'numeric', year: 'numeric' });
 /** "Jul" */
 export const formatMonth = (date: Date) => show(date, { month: 'short' });
 /** "Jul 2026" */

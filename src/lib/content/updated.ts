@@ -10,13 +10,13 @@ const ignoredCommits = () =>
 	));
 
 const COMMIT = /^([0-9a-f]+) (\d{4}-\d\d-\d\dT\S+)$/;
-// Choosing a favorite, a list title or a cover (and where it crops) isn't an edit to the post's text.
-const LISTING_LINE = /^[+-](favorite|shortTitle|cover|coverFocus|categories):/;
+// Choosing a favorite, a list title, a cover (and where it crops) or an AI label isn't an edit to the post's text.
+const LISTING_LINE = /^[+-](favorite|shortTitle|cover|coverFocus|ai|ai_note|categories):/;
 const BLANK_LINE = /^[+-]\s*$/;
 
 /**
  * The newest date in `git log --format="%H %cI" --patch --unified=0` output, skipping ignored
- * commits and commits that only changed the `favorite`, `shortTitle`, `cover`, `coverFocus` or old `categories` property (or blank lines).
+ * commits and commits that only changed the `favorite`, `shortTitle`, `cover`, `coverFocus`, `ai`, `ai_note` or old `categories` property (or blank lines).
  */
 export function newestDate(log: string, skip: Set<string>): Date | undefined {
 	const commits: { sha: string; when: string; changed: string[] }[] = [];

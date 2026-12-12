@@ -8,6 +8,8 @@ tags:
   - travel
 title: Venice Trip Notes
 shortTitle:
+ai: human-written
+ai_note:
 ---
 
 My ever-evolving list of Venice favorites and recommendations, last updated 10/25/2024.

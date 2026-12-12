@@ -6,6 +6,8 @@ date: 2026-12-11
 draft: false
 image:
 layout:
+ai: ai-edited
+ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:

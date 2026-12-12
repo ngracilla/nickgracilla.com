@@ -8,6 +8,8 @@ tags:
 title: "Master Hugo modules: handle content or assets as modules"
 toc: true
 shortTitle:
+ai: human-written
+ai_note:
 ---
 _This is part two of the Master Hugo Modules series. Be sure you’ve completed part one,_ [_Managing Themes as Modules_](https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/)_: this article requires that your parent project already be set up as a Hugo module._
 

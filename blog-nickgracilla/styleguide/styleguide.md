@@ -291,6 +291,8 @@ Properties go at the top of a note, between `---` lines. Anything not listed her
 | `unlisted` | Published, but not in lists or feeds |
 | `excludeSearch` | Left out of search |
 | `toc: false` | No table of contents |
+| `ai` | How AI was involved in the writing (the levels are below). Blank means Human-written on a post, and no label on a page |
+| `ai_note` | One short line shown beside the label |
 
 ```yaml
 title: Native plantings for Chicago urban parkways
@@ -306,4 +308,20 @@ draft: false
 unlisted: false
 excludeSearch: false
 toc: false
+```
+
+## AI labels
+
+A small label under the date says how AI was involved in the words, not the pictures. It links to the [AI disclosure](../ai/ai.md). This page's label is under its title. Read from the top; the first level that's true is the one to use.
+
+| `ai` | Label | Meaning |
+| --- | --- | --- |
+| `human-written` | Human-written | I wrote every word; spelling and grammar tools are fine |
+| `ai-edited` | AI-edited | I wrote it; AI critiqued, tightened or rewrote some sentences |
+| `ai-drafted` | AI-drafted | AI wrote a draft from my notes; I rewrote it |
+| `ai-written` | AI-written | AI wrote it on my direction; I reviewed it and stand behind it |
+
+```yaml
+ai: ai-edited
+ai_note: AI tightened my draft
 ```

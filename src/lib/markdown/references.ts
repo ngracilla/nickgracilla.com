@@ -4,7 +4,7 @@ import { posix } from 'node:path';
 import { slug } from 'github-slugger';
 
 /** Standalone pages, each `<name>/<name>.md` in the vault and published at `/<name>/`. */
-export const PAGE_NAMES = ['about', 'colophon', 'projects', 'resume', 'styleguide'];
+export const PAGE_NAMES = ['about', 'ai', 'colophon', 'projects', 'resume', 'styleguide'];
 
 /** True for a path relative to the note: not a URL with a scheme, not site-absolute, not a bare fragment. */
 export function isRelativeReference(url: string): boolean {

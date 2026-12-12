@@ -7,6 +7,8 @@ tags:
   - website-development
 title: 4 ways modern sites and apps help businesses find product market fit
 shortTitle:
+ai: human-written
+ai_note:
 ---
 When businesses or startups need a website, the job usually falls under marketing: grab a plug-and-play template, work on "brand storytelling," apply the latest graphic trends, and launch it. That's what a website is, right?
 

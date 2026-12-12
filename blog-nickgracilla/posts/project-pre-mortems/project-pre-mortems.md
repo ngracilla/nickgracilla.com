@@ -8,6 +8,8 @@ date: 2025-05-05
 draft: false
 image: 
 layout: 
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
