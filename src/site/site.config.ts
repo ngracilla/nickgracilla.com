@@ -14,6 +14,7 @@ export const site: SiteConfig = {
 	footerLinks: [
 		{ label: 'Colophon', href: '/colophon/' },
 		{ label: 'AI disclosure', href: '/ai/' },
+		{ label: 'Statistics', href: '/stats/' },
 	],
 	aiDefault: 'human-written',
 	analyticsScript: 'https://scripts.simpleanalyticscdn.com/latest.js',

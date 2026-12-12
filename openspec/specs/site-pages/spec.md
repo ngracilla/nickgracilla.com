@@ -102,7 +102,7 @@ Every page SHALL declare a preview image and the tags that social sites and chat
 - **THEN** its preview image is still under 1 MB
 
 ### Requirement: Statistics page
-The site SHALL have a statistics page at `/stats/` that publishes how the site performs: Lighthouse scores and timings before and after optimization, and the weight of key pages. It SHALL NOT report counts about the content (posts, words, pictures). Every figure SHALL show the date it was measured, and the page SHALL say that these are lab measurements, not those of real visitors. It SHALL be linked from the colophon (not from the footer), appear in the sitemap, and its numbers MUST come from the recorded results, not be typed in.
+The site SHALL have a statistics page at `/stats/` that publishes how the site performs: Lighthouse scores and timings before and after optimization, and the weight of key pages. It SHALL NOT report counts about the content (posts, words, pictures). Every figure SHALL show the date it was measured, and the page SHALL say that these are lab measurements, not those of real visitors. It SHALL be linked from the colophon and the footer, appear in the sitemap, and its numbers MUST come from the recorded results, not be typed in.
 
 #### Scenario: Reading the results
 - **WHEN** a reader opens the statistics page

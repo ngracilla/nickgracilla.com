@@ -15,7 +15,7 @@ export interface SiteConfig {
 	/** The site's account on X, with the @, for link-preview cards. */
 	handle?: string;
 	nav: Link[];
-	/** The footer's second line, "About this site". */
+	/** The footer's links: the site's technical pages (the header's links are not repeated). */
 	footerLinks: Link[];
 	/** The AI level of a post that doesn't set `ai`. Pages without `ai` show no label. */
 	aiDefault: AiLevel;

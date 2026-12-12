@@ -138,7 +138,7 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 
 - **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
 - **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
-- **Mobile navigation.** Revisit how the navbar works on a phone.
+- **Redesign the primary navigation.** How the header works on desktop and phone, including where Topics belongs now that the footer is only for copyright and technical pages.
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Add the color system to the style guide.** Show the site's colors in light and dark, what each is used for, and the accent colors beyond the link rust.

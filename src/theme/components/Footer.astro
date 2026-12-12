@@ -1,25 +1,31 @@
 ---
 import type { SiteConfig } from '../config.ts';
 const { site } = Astro.props as { site: SiteConfig };
-const links = [...site.nav, { label: 'Topics', href: '/tags/' }];
 ---
 
 <footer>
-	<span>© {new Date().getFullYear()} {site.author} · <em>{site.tagline}</em></span>
-	<nav aria-label="Site">
-		{links.map(({ label, href }) => <a href={href}>{label}</a>)}
-	</nav>
-	<nav class="about-site" aria-label="About this site">
-		<span aria-hidden="true">About this site:</span>
-		{site.footerLinks.map(({ label, href }) => <a href={href}>{label}</a>)}
-	</nav>
+	<p class="tagline"><em>{site.tagline}</em></p>
+	<div class="fine">
+		<span>© {new Date().getFullYear()} {site.author}</span>
+		<nav aria-label="Site">
+			{site.footerLinks.map(({ label, href }) => <a href={href}>{label}</a>)}
+		</nav>
+	</div>
 </footer>
 
 <style>
-	footer { border-top: 3px double var(--border); padding: 0.875rem 1rem; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0.25rem 1.5rem; font-size: 0.875rem; color: var(--text-faint); }
-	nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.25rem; }
-	nav a { color: var(--text-soft); text-decoration: none; padding: 0.25rem 0; }
-	nav a:hover { color: var(--link); text-decoration: underline; }
-	.about-site { flex-basis: 100%; align-items: baseline; font-size: 0.75rem; font-style: italic; }
-	.about-site a { color: var(--text-faint); }
+	footer { border-top: 3px double var(--border); padding: 0.875rem 1.5rem; color: var(--text-faint); }
+	/* The reading column's width and centring, so the footer starts on the same edge as the text above it. */
+	footer > * { max-width: var(--measure); margin-inline: auto; }
+	.tagline { margin-block: 0 0.25rem; font-size: 1rem; color: var(--text-soft); text-wrap: balance; }
+	.fine { display: flex; flex-wrap: wrap; align-items: baseline; font-size: 0.8rem; }
+	nav { display: flex; flex-wrap: wrap; }
+	/* Each dot trails the item before it, so a wrapped line never starts with one. */
+	.fine > span::after, a:not(:last-child)::after { content: '·'; display: inline-block; margin: 0 0.5em; color: var(--text-faint); }
+	a { color: var(--text-soft); text-decoration: none; padding: 0.25rem 0; }
+	a:hover { color: var(--link); text-decoration: underline; }
+	@media (max-width: 36rem) {
+		.fine { flex-direction: column; align-items: flex-start; }
+		.fine > span::after { display: none; }
+	}
 </style>
