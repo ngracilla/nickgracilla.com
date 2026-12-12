@@ -1,8 +1,13 @@
 ---
 title: Style Guide
+shortTitle:
 description: Every typographic style and content feature on this site, with the Markdown that makes each one.
+tags:
 date: 2025-02-11
 draft: false
+cover:
+ai: ai-written
+ai_note:
 excludeSearch: true
 unlisted: true
 ---

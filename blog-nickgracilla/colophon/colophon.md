@@ -1,7 +1,13 @@
 ---
 title: Colophon
+shortTitle:
 description: How this site is made, from type and design to site generator and content management.
+tags:
 date: 2025-02-11
+draft: false
+cover:
+ai: ai-written
+ai_note:
 excludeSearch: true
 unlisted: true
 ---

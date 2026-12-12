@@ -1,14 +1,15 @@
 ---
 title: Projects
-description: 
-tags: 
+shortTitle:
+description:
+tags:
 date: 2025-02-11
 draft: false
-image: 
-layout: 
+cover:
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
-weight: 5
 ---
 I work on various side projects that interest me.
 ## Active

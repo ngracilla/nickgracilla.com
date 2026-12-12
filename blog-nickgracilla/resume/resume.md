@@ -1,8 +1,16 @@
 ---
-date: 2024-08-17T15:17:13-05:00
 title: Resume
+shortTitle:
+description:
+tags:
+date: 2024-08-17T15:17:13-05:00
+draft: false
+cover:
+ai: human-written
+ai_note:
+excludeSearch: false
+unlisted: false
 toc: false
-weight: 15
 ---
 
 ## Nicholas Gracilla

@@ -1,14 +1,15 @@
 ---
 title: About
-description: 
-tags: 
+shortTitle:
+description:
+tags:
 date: 2025-02-10
 draft: false
-image: 
-layout: 
+cover:
+ai: human-written
+ai_note:
 excludeSearch: false
 unlisted: false
-weight: 10
 ---
 ## Hello there.
 
