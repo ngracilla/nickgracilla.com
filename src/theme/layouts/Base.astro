@@ -10,6 +10,7 @@ import '../styles/content.css';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { previewFor, type Preview } from '../../lib/identity/preview.ts';
+import { versioned } from '../../lib/identity/version.ts';
 import type { SiteConfig } from '../config.ts';
 
 interface Props {
@@ -59,10 +60,10 @@ const image = new URL(preview.path, Astro.site).href;
 		<meta name="twitter:card" content="summary_large_image" />
 		{site.handle && <meta name="twitter:site" content={site.handle} />}
 		<link rel="alternate" type="application/rss+xml" title={site.title} href={feed} />
-		<link rel="icon" href="/favicon.ico" sizes="any" />
-		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-		<link rel="manifest" href="/site.webmanifest" />
+		<link rel="icon" href={versioned('/favicon.ico')} sizes="any" />
+		<link rel="icon" href={versioned('/favicon.svg')} type="image/svg+xml" />
+		<link rel="apple-touch-icon" href={versioned('/apple-touch-icon.png')} />
+		<link rel="manifest" href={versioned('/site.webmanifest')} />
 		<!-- Set the color theme before anything paints. -->
 		<script is:inline>
 			(() => {

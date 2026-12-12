@@ -130,7 +130,7 @@ When to run it: after a change that could affect speed (new fonts or scripts, a 
 
 ## Mark, icons and link previews
 
-The mark is drawn once, in `src/site/mark.ts`. The header draws it inline. Every icon in `public/` (favicons, home-screen and app icons) and the site's link-preview image `public/og/site.jpg` are made from it by `npm run identity`, which also reads the name and tagline in `src/site/site.config.ts`. After changing the mark, the palette, the name or the tagline, run it and commit the files it writes. `site.webmanifest` is written by hand and holds the palette colors.
+The mark is drawn once, in `src/site/mark.ts`. The header draws it inline. Every icon in `public/` (favicons, home-screen and app icons) and the site's link-preview image `public/og/site.jpg` are made from it by `npm run identity`, which also reads the name and tagline in `src/site/site.config.ts`. After changing the mark, the palette, the name or the tagline, run it and commit the files it writes. `site.webmanifest` is written by hand and holds the palette colors. The build tags the favicon, home-screen icon and manifest links from each file's contents (`?v=…`), so a changed icon has a new address and Safari's favicon store doesn't keep showing the old one.
 
 A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` with a small badge, and made during the build as `/og/<post>.jpg`. Posts with no cover, or a cover that is a web address, share the site image. `npm run crops` shows how a cover crops on a card.
 
@@ -142,7 +142,6 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Add the color system to the style guide.** Show the site's colors in light and dark, what each is used for, and the accent colors beyond the link rust.
-- **Version the icon links.** Safari keeps old favicons in its own store; adding a version tag (`favicon.ico?v=2`) to the icon links would make it fetch the new ones.
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
