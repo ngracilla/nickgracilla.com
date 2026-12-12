@@ -33,16 +33,6 @@ export function relatedPosts<T extends Selectable>(post: Selectable, listed: T[]
 		.map(({ other }) => other);
 }
 
-/** The most used tag slugs. */
-export function topTags(listed: Selectable[], limit = 8): string[] {
-	const counts = new Map<string, number>();
-	for (const post of listed) for (const tag of slugs(post)) counts.set(tag, (counts.get(tag) ?? 0) + 1);
-	return [...counts]
-		.sort(([a, x], [b, y]) => y - x || a.localeCompare(b))
-		.slice(0, limit)
-		.map(([tag]) => tag);
-}
-
 /** Posts grouped by year, newest year and post first. */
 export function byYear<T extends Selectable>(posts: T[]): [string, T[]][] {
 	const years = new Map<string, T[]>();

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { favorite } from './favorite.ts';
-import { byYear, favoritePosts, listTitle, relatedPosts, topTags, type Selectable } from './select.ts';
+import { byYear, favoritePosts, listTitle, relatedPosts, type Selectable } from './select.ts';
 
 const post = (id: string, date: string, data: Partial<Selectable['data']> = {}): Selectable => ({
 	id,
@@ -50,10 +50,6 @@ describe('lists', () => {
 
 	it('groups by year, newest first, each post once', () => {
 		expect(byYear(posts).map(([year, list]) => [year, ids(list)])).toEqual([['2026', ['b']], ['2025', ['c', 'a']]]);
-	});
-
-	it('ranks tags by use', () => {
-		expect(topTags(posts)).toEqual(['y', 'x']);
 	});
 });
 

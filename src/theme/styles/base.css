@@ -38,6 +38,9 @@ img { max-width: 100%; height: auto; }
 button { font: inherit; color: inherit; cursor: pointer; }
 .page-title { font-size: 2.4rem; line-height: 1.2; margin: 0.5rem 0 0.75rem; text-wrap: balance; }
 .meta { color: var(--text-faint); font-size: 0.9rem; }
+/* A small button-like link. */
+.pill { font-size: 0.875rem; padding: 0.1rem 0.6rem; border: 1px solid var(--border); border-radius: 999px; background: var(--bg-soft); text-decoration: none; }
+.pill:hover { border-color: var(--link); }
 @media (max-width: 36rem) { .page-title { font-size: 1.9rem; } }
 
 /* Section labels: "Highlights", "Lately", "Related", years. */

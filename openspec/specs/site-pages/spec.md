@@ -17,7 +17,7 @@ Every URL in the live Hugo sitemap SHALL resolve on the new site, except `/categ
 - **THEN** the post loads
 
 ### Requirement: Tag pages
-Displayed tags SHALL link to a page listing the posts with that tag. The Topics page SHALL be titled "Topics" and divided into sections, sections and tags each in alphabetical order, with each tag's post count. The Topics page, the topic pages and the home page's topic list SHALL show each tag's name as the notes write it.
+Displayed tags SHALL link to a page listing the posts with that tag. The Topics page SHALL be titled "Topics" and divided into sections, sections and tags each in alphabetical order, with each tag's post count. The Topics page and the topic pages SHALL show each tag's name as the notes write it.
 
 #### Scenario: Selecting a tag
 - **WHEN** a reader selects a tag on a post
@@ -28,7 +28,7 @@ Displayed tags SHALL link to a page listing the posts with that tag. The Topics 
 - **THEN** tags appear under their section's heading
 
 #### Scenario: Names with capitals
-- **WHEN** a reader sees the AI topic on the home page or opens its page
+- **WHEN** a reader sees the AI topic on the Topics page or opens its page
 - **THEN** it reads "AI"
 
 ### Requirement: Feeds and sitemap
@@ -50,11 +50,15 @@ The colophon at `/colophon/` SHALL describe how the site is made, with sections 
 - **THEN** it links to `/styleguide/`
 
 ### Requirement: Home page
-`/` SHALL show, in order: the introduction written in the vault's home note with the author's photo; the favorite posts under "Highlights"; the three newest listed posts with a link to all posts; and the most used topics, each linking to its tag page. It SHALL NOT list every post.
+`/` SHALL show, in order: the introduction written in the vault's home note with the author's photo; the favorite posts under "Highlights"; and the three newest listed posts, followed by matching small buttons to all posts and to the Topics page. It SHALL NOT list every post or any individual topics.
 
 #### Scenario: Visiting the domain
 - **WHEN** a reader opens the domain
 - **THEN** they see the home page without being redirected
+
+#### Scenario: Finding topics
+- **WHEN** a reader selects the Topics button under "Lately"
+- **THEN** they reach `/tags/`
 
 #### Scenario: Favorites in order
 - **WHEN** posts are marked as favorites 1, 2 and 3

@@ -11,7 +11,7 @@ const years = byYear(await listedPosts());
 <Narrow site={site} title="Writing">
 	<div class="head">
 		<h1 class="page-title">Writing</h1>
-		<a href="/tags/">Topics →</a>
+		<a class="pill" href="/tags/">Topics →</a>
 	</div>
 	{years.map(([year, posts]) => (
 		<section>
@@ -23,6 +23,4 @@ const years = byYear(await listedPosts());
 
 <style>
 	.head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-	.head a { font-size: 0.875rem; padding: 0.1rem 0.6rem; border: 1px solid var(--border); border-radius: 999px; background: var(--bg-soft); text-decoration: none; }
-	.head a:hover { border-color: var(--link); }
 </style>
