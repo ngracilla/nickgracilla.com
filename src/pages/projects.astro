@@ -1,0 +1,224 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import { excerpt, formatShortDate } from '../lib/content/format.ts';
+import { listedPosts, postUrl } from '../lib/content/posts.ts';
+import { byStart, postLink, projectDates, projectSlug, STATUSES, themeName, themeOf } from '../lib/content/projects.ts';
+import { properName } from '../lib/content/tags.ts';
+import { lastUpdated } from '../lib/content/updated.ts';
+import { site } from '../site/site.config.ts';
+import AiBadge from '../theme/components/AiBadge.astro';
+import Enhancements from '../theme/components/Enhancements.astro';
+import ProjectCard from '../theme/components/ProjectCard.astro';
+import Base from '../theme/layouts/Base.astro';
+
+const page = await getEntry('pages', 'projects');
+if (!page) throw new Error('blog-nickgracilla/projects/projects.md is missing');
+const { Content } = await render(page);
+
+// Posts that may be listed: drafts appear only in `astro dev`, unlisted ones never.
+const posts = new Map((await listedPosts()).map((post) => [post.id, post]));
+const notes = await getCollection('projects', ({ data }) => !(import.meta.env.PROD && data.draft));
+const projects = await Promise.all(notes.map(async (note) => {
+	const { title, status, start, end } = note.data;
+	const folders = themeOf(note.id);
+	return {
+		Body: (await render(note)).Content,
+		id: projectSlug(note.id),
+		title: title ?? properName(projectSlug(note.id)),
+		vision: note.data.vision,
+		status,
+		start,
+		dates: projectDates(start, end),
+		folder: folders.join('/'),
+		theme: themeName(folders),
+		posts: note.data.posts.flatMap((entry) => {
+			const post = posts.get(postLink(entry) ?? '');
+			return post ? [{ label: post.data.title, href: postUrl(post) }] : [];
+		}),
+		filePath: note.filePath,
+	};
+}));
+projects.sort(byStart);
+// Every status, so the board keeps its four columns even when one is empty.
+const groups = STATUSES.map((status) => ({ status, list: projects.filter((p) => p.status === status.id) }));
+
+// Every theme folder, including those that only hold other folders.
+const folders = [...new Set(projects.flatMap(({ folder }) => folder ? folder.split('/').map((_, i, all) => all.slice(0, i + 1).join('/')) : []))].sort();
+const themes = folders.filter((f) => !f.includes('/'));
+const within = (theme: string) => folders.filter((f) => f.startsWith(`${theme}/`));
+
+// The page changed when its introduction or any project did.
+const changes = [page.filePath, ...projects.map((p) => p.filePath)].flatMap((file) => (file ? lastUpdated(file) ?? [] : []));
+const updated = changes.sort((a, b) => b.valueOf() - a.valueOf())[0] ?? page.data.date;
+---
+
+<Base
+	site={site}
+	title={page.data.title}
+	description={page.data.description ?? (excerpt(page.body ?? '') || undefined)}
+	canonical={page.data.canonical}
+	noindex={page.data.noindex}
+>
+	<article data-pagefind-body={page.data.excludeSearch ? undefined : true}>
+		<h1 class="page-title">{page.data.title}</h1>
+		{updated && <p class="meta">Updated <time datetime={updated.toISOString()}>{formatShortDate(updated)}</time></p>}
+		{page.data.ai && <AiBadge level={page.data.ai} note={page.data.ai_note} />}
+		<div class="content"><Content /></div>
+
+		{/* Shown by the script; without it every project is listed by status. */}
+		<div class="controls" data-pagefind-ignore hidden>
+			<div role="group" aria-label="Theme">
+				<button type="button" class="pill" data-theme-filter="" aria-pressed="true">All</button>
+				{themes.map((theme) => <button type="button" class="pill" data-theme-filter={theme} aria-pressed="false">{properName(theme)}</button>)}
+			</div>
+			{themes.filter((theme) => within(theme).length).map((theme) => (
+				<div role="group" aria-label={`Within ${properName(theme)}`} data-within={theme} hidden>
+					{within(theme).map((folder) => <button type="button" class="pill" data-theme-filter={folder} aria-pressed="false">{themeName(folder.split('/'))}</button>)}
+				</div>
+			))}
+		</div>
+
+		<div class="board">
+			{groups.map(({ status, list }) => (
+				<section data-group={status.id} class:list={{ empty: !list.length }}>
+					<h2 class="label">{status.name} <span class="count">{list.length}</span></h2>
+					<div class="cards">
+						{list.map(({ Body, filePath, ...p }) => (
+							<ProjectCard id={p.id} title={p.title} vision={p.vision} status={STATUSES.find((s) => s.id === p.status)!} dates={p.dates} folder={p.folder} theme={p.theme} posts={p.posts}>
+								<Body />
+							</ProjectCard>
+						))}
+					</div>
+				</section>
+			))}
+		</div>
+	</article>
+	<Enhancements />
+</Base>
+
+<style is:global>
+	/* The header is named too, so moving cards pass under it. */
+	header { view-transition-name: site-header; }
+	/* Clicks still land while cards are moving. */
+	::view-transition { pointer-events: none; }
+	::view-transition-group(*) { animation-duration: 0.45s; animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1); }
+</style>
+
+<style>
+	.meta { margin: 0; }
+	.controls { display: flex; flex-direction: column; gap: 0.6rem; margin: 1.5rem 0 0.5rem; }
+	.controls[hidden], [role='group'][hidden] { display: none; }
+	[role='group'] { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+	button { font: inherit; font-size: 0.875rem; color: var(--text-soft); cursor: pointer; padding-block: 0.25rem; }
+	button[aria-pressed='true'] { border-color: var(--link); color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
+	/* A lighter rule than the site's double one, so it doesn't compete with the cards. */
+	.label { border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent); }
+	.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1.1rem; align-items: start; }
+	.cards.packed { grid-auto-rows: 1px; row-gap: 0; }
+	.cards :global(.project[hidden]) { display: none; }
+	.count { margin-left: 0.35rem; font-weight: 400; color: var(--text-faint); }
+	section.empty { display: none; }
+
+	/* A board on wide screens: a column for each status, side by side. It needs no script. */
+	@media (min-width: 64rem) {
+		.board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; align-items: stretch; margin-top: 1.75rem; }
+		.board section, .board section.empty { display: block; padding: 0.75rem 0.6rem; border-radius: 12px; border-top: 4px solid var(--beacon); background: color-mix(in srgb, var(--beacon) var(--tint, 13%), var(--bg)); }
+		.board .label { display: flex; align-items: center; gap: 0.5rem; margin: 0 0.25rem 0.75rem; border: 0; padding: 0; }
+		.board .label::before { content: ''; width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--beacon); }
+		.board [data-group='active'] { --beacon: var(--good); }
+		.board [data-group='idea'] { --beacon: var(--idea); --tint: 16%; }
+		/* Done has a check mark in place of a dot, on a plain column. */
+		.board [data-group='done'] { --beacon: var(--border); --tint: 30%; }
+		.board [data-group='done'] .label::before { content: '✅'; content: '✅' / ''; width: auto; height: auto; background: none; font-size: 0.95rem; line-height: 1; }
+		.board [data-group='paused'] { --beacon: color-mix(in srgb, var(--text-faint) 55%, var(--bg)); --tint: 24%; }
+		.board [data-group='paused'] .label { color: var(--text-soft); }
+		.board .count { margin-left: auto; }
+		.board .cards { display: flex; flex-direction: column; align-items: stretch; gap: 0.6rem; }
+		/* Narrower cards: smaller type, and the column already says the status. */
+		.board :global(.project) { padding: 0.75rem 0.85rem 0.85rem; overflow-wrap: break-word; }
+		.board :global(.status) { display: none; }
+		.board :global(.about:not(:has(.theme))) { display: none; }
+		.board :global(.project h3) { font-size: 1.05rem; }
+		.board :global(.vision) { font-size: 1.05rem; }
+		.board :global(.content) { font-size: 0.875rem; line-height: 1.55; }
+		.board :global(.posts) { font-size: 0.85rem; }
+	}
+</style>
+
+<script>
+	const controls = document.querySelector<HTMLElement>('.controls')!;
+	const sections = [...document.querySelectorAll<HTMLElement>('section[data-group]')];
+	const cards = sections.flatMap((section) => [...section.querySelectorAll<HTMLElement>('.project')]);
+	let theme = '';
+	const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+	function show() {
+		for (const card of cards) {
+			const folder = card.dataset.folder!;
+			card.hidden = theme !== '' && folder !== theme && !folder.startsWith(`${theme}/`);
+		}
+		for (const section of sections) {
+			const count = section.querySelectorAll('.project:not([hidden])').length;
+			section.classList.toggle('empty', count === 0);
+			section.querySelector('.count')!.textContent = String(count);
+		}
+
+		for (const button of controls.querySelectorAll<HTMLButtonElement>('button')) {
+			button.setAttribute('aria-pressed', String(button.dataset.themeFilter === theme));
+		}
+		for (const group of controls.querySelectorAll<HTMLElement>('[data-within]')) {
+			group.hidden = theme.split('/')[0] !== group.dataset.within;
+		}
+		packAll();
+	}
+
+	// Each card goes to whichever column is shortest, so short cards leave no holes. The order in the page is unchanged,
+	// and without the script the cards sit in plain rows.
+	const lists = [...document.querySelectorAll<HTMLElement>('.cards')];
+
+	// On a wide screen each status is a column of the board, which needs no packing.
+	const wide = window.matchMedia('(min-width: 64rem)');
+	wide.addEventListener('change', () => packAll());
+
+	function pack(list: HTMLElement) {
+		if (list.offsetParent === null) return;
+		const column = wide.matches && list.closest('.board') !== null;
+		list.classList.toggle('packed', !column);
+		// An old column number would keep a column that a narrower window has no room for.
+		for (const card of list.querySelectorAll<HTMLElement>('.project')) card.style.gridColumn = card.style.gridRow = '';
+		if (column) return;
+		const { gridTemplateColumns, columnGap } = getComputedStyle(list);
+		const gap = parseFloat(columnGap);
+		const next: number[] = gridTemplateColumns.split(' ').map(() => 1);
+		for (const card of list.querySelectorAll<HTMLElement>('.project:not([hidden])')) {
+			const column = next.indexOf(Math.min(...next));
+			const rows = Math.ceil(card.offsetHeight + gap);
+			card.style.gridColumn = String(column + 1);
+			card.style.gridRow = `${next[column]} / span ${rows}`;
+			next[column] += rows;
+		}
+	}
+	const packAll = () => lists.forEach(pack);
+
+	// Pack again when the window or a card's text changes size (a font arriving, say).
+	let queued = 0;
+	const watcher = new ResizeObserver(() => {
+		cancelAnimationFrame(queued);
+		queued = requestAnimationFrame(packAll);
+	});
+	for (const element of [controls.parentElement!, ...cards]) watcher.observe(element);
+
+	controls.addEventListener('click', (event) => {
+		const button = (event.target as HTMLElement).closest('button');
+		if (!button) return;
+		theme = button.dataset.themeFilter!;
+		// Cards glide to their new places, where the browser can do it and the reader hasn't asked for less motion.
+		if (document.startViewTransition && !reduced.matches) document.startViewTransition(show);
+		else show();
+	});
+	// Naming each card and heading lets the browser follow it from the old layout to the new.
+	for (const card of cards) card.style.viewTransitionName = `project-${card.id}`;
+	for (const section of sections) section.querySelector<HTMLElement>('h2')!.style.viewTransitionName = `group-${section.dataset.group}`;
+	controls.hidden = false;
+	packAll();
+</script>

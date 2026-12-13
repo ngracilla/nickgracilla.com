@@ -5,7 +5,7 @@ import sharp from 'sharp';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { pictureWarnings } from '../images/warnings.ts';
 import { resolveNoteLink } from './references.ts';
-import { checkVault } from './vault-check.ts';
+import { checkVault, propertyWarnings, statusWarnings } from './vault-check.ts';
 
 let root: string;
 beforeEach(() => (root = mkdtempSync(join(tmpdir(), 'vault-'))));
@@ -150,5 +150,42 @@ describe('picture warnings', () => {
 		expect(warnings.join('\n')).toContain('posts/a/wide.png is 2000x100');
 		expect(warnings.join('\n')).toContain('posts/a/heavy.png');
 		expect(warnings.join('\n')).not.toContain('ok.png');
+	});
+});
+
+describe('project notes', () => {
+	const project = (path: string, front = '', body = 'Text') => write(`vault/projects/${path}.md`, `---\ntitle: T\n${front}---\n${body}\n`);
+
+	it('accepts notes at any depth that link existing posts', () => {
+		post('a', 'Hi');
+		write('vault/projects/projects.md', '---\ntitle: Projects\n---\nIntro\n');
+		project('loose');
+		project('culinary/baking/bread', 'posts:\n  - "[[a]]"\n  - "[[posts/a/a|A post]]"\n');
+		expect(check()).toEqual([]);
+	});
+
+	it('names a broken or badly written post link', () => {
+		project('tech/x', 'posts:\n  - "[[nope]]"\n  - a\n');
+		const problems = check();
+		expect(problems).toHaveLength(2);
+		expect(problems[0]).toContain('projects/tech/x.md lists a post that does not exist: [[nope]]');
+	});
+
+	it('rejects two notes with one name', () => {
+		project('a/ideas');
+		project('b/ideas');
+		expect(check()).toEqual(['projects/a/ideas.md has the same file name as projects/b/ideas.md; give each project its own']);
+	});
+
+	it('rejects pictures, written either way', () => {
+		project('tech/x', '', '![](me.jpg)\n\n![[me.jpg]]');
+		const problems = check();
+		expect(problems.filter((p) => p.includes('text only'))).toHaveLength(2);
+	});
+
+	it('warns about an unknown status and a missing property', () => {
+		project('tech/x', 'status: finished\n');
+		expect(statusWarnings(join(root, 'vault'))[0].message).toContain('has status: finished');
+		expect(propertyWarnings(join(root, 'vault')).map((p) => p.message)).toContain('is missing the property posts; add it, blank if unused');
 	});
 });

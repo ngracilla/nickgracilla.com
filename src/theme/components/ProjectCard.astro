@@ -1,0 +1,71 @@
+---
+import type { Link } from '../config.ts';
+
+interface Props {
+	id: string;
+	title: string;
+	/** What the project is for, in a line or two. */
+	vision?: string;
+	status: { id: string; label: string };
+	/** "Jan 2025 – Mar 2025", "Started Jan 2025", "Starts Jan 2027", or nothing. */
+	dates?: string;
+	/** The theme's folders, and how to write them. */
+	folder: string;
+	theme: string;
+	posts: Link[];
+}
+
+const { id, title, vision, status, dates, folder, theme, posts } = Astro.props;
+---
+
+<article class="project" id={id} data-status={status.id} data-folder={folder}>
+	{/* One line: the theme on the left, the status on the right. */}
+	<p class="about">
+		{theme && (
+			<span class="theme">
+				{theme.split(' / ').map((part, i) => <>{i > 0 && <span class="slash">/</span>}{part}</>)}
+			</span>
+		)}
+		<span class="status">{status.label}</span>
+	</p>
+	<h3><a href={`#${id}`}>{title}</a></h3>
+	{vision && <p class="vision">{vision}</p>}
+	<div class="content"><slot /></div>
+	{posts.length > 0 && (
+		<ul class="posts" aria-label={`Posts about ${title}`}>
+			{posts.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+		</ul>
+	)}
+	{dates && <p class="dates">{dates}</p>}
+</article>
+
+<style>
+	.project { min-width: 0; padding: 0.85rem 1.15rem 1.15rem; background: var(--card); border: 1px solid color-mix(in srgb, var(--border) 60%, var(--card)); border-radius: 10px; box-shadow: 0 6px 18px -12px rgb(0 0 0 / 0.18); scroll-margin-top: calc(var(--nav-height) + 1rem); overflow-wrap: anywhere; }
+	.project:target { border-color: var(--link); }
+	.about { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin: 0 0 0.45rem; font-size: 0.8rem; color: var(--text-faint); }
+	/* The theme, over the title, set like the status beside it. Real capitals: the heading face has no small ones. */
+	.theme { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); }
+	.slash { margin-inline: 0.3em; font-weight: 400; opacity: 0.6; }
+	h3 { margin: 0; font-size: 1.3rem; }
+	h3 a { color: inherit; text-decoration: none; }
+	h3 a:hover { text-decoration: underline; }
+	/* A beacon: a lit dot and its word, in the status's color. The word carries the meaning without the color. */
+	.status { --beacon: var(--text-faint); margin-left: auto; display: inline-flex; align-items: center; gap: 0.4rem; flex: none; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); }
+	.status::before { content: ''; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--beacon); box-shadow: 0 0 0 3px color-mix(in srgb, var(--beacon) 22%, transparent); }
+	[data-status='active'] .status { --beacon: var(--good); }
+	[data-status='idea'] .status { --beacon: var(--idea); }
+	/* Done is a check mark rather than a light. */
+	[data-status='done'] .status::before { content: '✅'; content: '✅' / ''; width: auto; height: auto; background: none; box-shadow: none; font-size: 0.85rem; line-height: 1; }
+	/* A paused project steps back: greyer card, quieter words. */
+	[data-status='paused'] { background: color-mix(in srgb, var(--text-faint) 9%, var(--card)); }
+	[data-status='paused'] h3, [data-status='paused'] .vision, [data-status='paused'] .content { color: var(--text-soft); }
+	/* The vision is the card's voice: the heading face in italic, larger than the text around it. */
+	.vision { margin: 0.6rem 0 0.2rem; font-family: var(--font-heading); font-style: italic; font-weight: 340; font-size: 1.35rem; line-height: 1.3; letter-spacing: -0.005em; color: color-mix(in srgb, var(--link) 70%, var(--text)); text-wrap: balance; }
+	.content { margin-top: 0.6rem; font-size: 0.975rem; }
+	.content :global(ul), .content :global(ol) { padding-left: 1.2rem; margin-inline: 0; }
+	.content :global(> :first-child) { margin-top: 0; }
+	.content :global(> :last-child) { margin-bottom: 0; }
+	.posts { list-style: none; margin: 0.8rem 0 0; padding: 0.6rem 0 0; border-top: 1px solid color-mix(in srgb, var(--border) 60%, var(--card)); font-size: 0.925rem; }
+	.posts li + li { margin-top: 0.3rem; }
+	.dates { margin: 0.8rem 0 0; padding-top: 0.55rem; border-top: 1px solid color-mix(in srgb, var(--border) 60%, var(--card)); font-size: 0.8rem; color: var(--text-faint); }
+</style>

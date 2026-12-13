@@ -35,12 +35,76 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 - **Style guide:** `styleguide/styleguide.md` shows every style and writing feature, linked from the colophon. When you add a content feature (a photo gallery, say), add an example to it **and** an entry to `src/lib/content/features.ts`; a test fails if the guide lacks an example for any listed feature.
 - **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
 - **About page:** the card at the top shows `about/about.md`'s `photo` (cropped to a circle from its center) and `description`, and its `socialLinks`: one web address per line, shown in that order and named from the site.
-- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order. Changing it doesn't affect the post's "Updated" date. Neither do `shortTitle`, `cover`, `coverFocus`, `ai` or `ai_note`.
+- **Projects:** one note per project under `projects/`; see [Projects](#projects).
+- **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order.
 - **AI disclosure:** every post shows a small label under its date saying how AI was involved in the writing, linking to `/ai/` (`ai/ai.md`). A post without `ai` is Human-written (`aiDefault` in `src/site/site.config.ts`); a page shows a label only when it has `ai`. The levels, read from the top, first true one wins: `human-written`, `ai-edited`, `ai-drafted`, `ai-written`. It covers the words, not pictures.
 - **Sign-off:** `signoff/signoff.md` appears at the end of every post. Edit it once and every post changes.
 - **Publish:** set `draft: false`, commit and push to `master`. Netlify builds and deploys it, using the settings in `netlify.toml`.
 
+### "Updated" dates
+
+A post or page's "Updated" date is the date of its last saved change in git (a **commit**), not of when you last typed in the file. Until you commit an edit, the date doesn't move.
+
+- **Posts** show "Updated" only when that date is later than the post's `date`.
+- **Pages** show it, or their `date` if no commit counts.
+- **Projects** takes the newest date from `projects.md` and the project notes.
+
+#### Changing something without moving the date
+
+Some changes never move it, so just commit them as usual:
+
+- changing only `favorite`, `shortTitle`, `cover`, `coverFocus`, `ai` or `ai_note`;
+- replacing a picture file with a new one of the same name.
+
+Anything else does: retagging, changing other properties, fixing layout, moving or renaming a note, adding a picture to a post. To stop one of these from moving the date, add the commit to a skip list, `src/site/updated-ignore.txt`. Every commit has an ID (its **hash**), and the site ignores the IDs in that list when it works out dates. It takes two commits, because the ID doesn't exist until the first one is saved:
+
+1. Commit the change on its own, with no edits that should be dated.
+2. Copy that commit's ID.
+3. Paste the ID on a new line in `src/site/updated-ignore.txt`, and commit that.
+
+Each commit publishes the site, so it may briefly show the new date until the second one has built. Don't amend or rebase the first commit afterwards: that changes its ID.
+
+#### On an iPad
+
+This all works in Safari, on [GitHub](https://github.com/ngracilla/nickgracilla.com), signed in.
+
+1. **Make the change.** Open the note (for a post: `blog-nickgracilla` → `posts` → the post's folder → the `.md` file). Tap the pencil, edit, then tap **Commit changes…**, keep "Commit directly to the `master` branch" and confirm.
+2. **Copy its ID.** Go back to the repository's front page and tap the **commits** link above the file list. Your change is at the top: tap the copy icon on its row ("Copy full SHA").
+3. **Add it to the list.** Open `src` → `site` → `updated-ignore.txt`, tap the pencil, paste the ID on a new line at the bottom, and commit the same way.
+
+Each file edited this way is its own commit, so several notes need one ID each. Make the edit on GitHub only, not in Obsidian as well. Back on the Mac, run "Pull" from the Obsidian Git plugin before editing again.
+
+#### On the Mac
+
+After committing the change, `git rev-parse HEAD` prints its ID. If `npm run dev` is running, restart it to see the new list.
+
+### Projects
+
+Each project is its own note, shown as a card on `/projects/`. Create one with the `templates/project.md` template, which asks for a name and a theme folder. `projects/projects.md` is the page's introduction.
+
+The folder a note sits in is its theme: `projects/culinary/baking/sourdough.md` shows as Culinary / Baking. Move the note to re-file it.
+
+```yaml
+title: Home Automation
+vision: A house I can talk to.
+status: active        # idea, active, paused or done
+start: 2024-01-15     # optional; shown as month and year
+end:
+posts:
+  - "[[home-automation-part-1-requirements]]"
+draft: false
+```
+
+The text below the properties is the card's description; the card shows the title, the vision, then the description.
+
+- **Status** is set by hand, and dates don't change it. The page lists Ideas, Active, Done, then Paused. A blank or unknown value counts as `idea`, with a build warning.
+- **Posts** are listed by hand as wikilinks. A link to a post that doesn't exist fails the build; draft and unlisted posts are left off.
+- **File names** must differ across all folders.
+- **Text only:** a picture in a project note fails the build.
+
 ### Properties
+
+These are for posts and pages; projects have their own, above.
 
 | Property | Effect |
 | --- | --- |
@@ -141,14 +205,12 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 ## Backlog
 
 - **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
-- **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
 - **A content section for single ideas.** A new section of the site for short pieces that each hold one idea, apart from the posts.
 - **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
-- **Refresh the About page.**
 - **Image captions.** A way to caption covers and pictures in a post's text. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS). In post text, `nick-birthday` uses italic lines under its pictures for now.
 - **Explain search in the colophon.** Show how search works, from the index the build makes to the results a reader sees.
 

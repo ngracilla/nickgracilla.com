@@ -32,6 +32,8 @@
 	--callout-caution: #a3361f;
 	--callout-important: #7a4b7a;
 
+	--idea: #3f9fe0; /* project ideas: a light blue */
+
 	/* Score rings on the statistics page. */
 	--good: #1a7f4b;
 	--ok: #a85d00;
@@ -84,6 +86,7 @@
 	--callout-caution: #ef9a85;
 	--callout-important: #d6a3d6;
 
+	--idea: #86cbf7;
 	--good: #5cc58a;
 	--ok: #e0a04a;
 	--bad: #ef7b72;

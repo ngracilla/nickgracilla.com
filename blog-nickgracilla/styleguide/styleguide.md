@@ -77,6 +77,7 @@ The three patches:
 
 ```colors
 --link: Links, section labels and the mark
+--idea: Project ideas
 --sage: The AI label's meter
 ```
 
@@ -112,7 +113,7 @@ The tip and icon callouts use the link color.
 Used on the statistics page.
 
 ```colors
---good: A score of 90 or more
+--good: A score of 90 or more, and an active project
 --ok: A score of 50 to 89
 --bad: A score below 50
 ```
@@ -456,3 +457,39 @@ A small label under the date says how AI was involved in the words, not the pict
 ai: ai-edited
 ai_note: AI tightened my draft
 ```
+
+### Projects
+
+Each project on the [Projects page](../projects/projects.md) is its own note. To start one, use the "project" template in Obsidian. It asks for a name and a theme folder.
+
+**The folder is the theme.** A note at `projects/culinary/baking/sourdough.md` shows as Culinary / Baking, and readers filter by those folders. To re-file a project, drag its note to another folder. Hyphens in a folder name show as spaces.
+
+```yaml
+title: Home Automation
+vision: A house I can talk to.
+status: active
+start: 2024-01-15
+end:
+posts:
+  - "[[home-automation-part-1-requirements]]"
+draft: false
+```
+
+Write the description below the properties. The card shows the title, then the vision, then the description.
+
+| Property | Effect |
+| --- | --- |
+| `title` | The card's heading, with your capitals and punctuation |
+| `vision` | A line or two on what the project is for, set large under the title. Blank shows nothing |
+| `status` | `idea`, `active`, `paused` or `done`, set by hand. The page lists them in the order Ideas, Active, Done, Paused. Blank or anything else counts as `idea` |
+| `start`, `end` | Optional dates, shown as month and year. They don't change the status |
+| `posts` | Posts to list on the card. Type `[[` and pick the post; keep the quotes |
+| `draft` | Not published |
+
+A few rules:
+
+- File names must be different, even in different folders.
+- A project holds text only. Put pictures in a post and list it in `posts`.
+- A link in `posts` to a post that doesn't exist stops the build. A draft or unlisted post is left off the card.
+- The text at the top of the page comes from `projects/projects.md`.
+

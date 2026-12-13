@@ -5,6 +5,7 @@ import { join, posix } from 'node:path';
 import { load } from 'js-yaml';
 import { markdownToMdast } from 'satteri';
 import { AI_LEVELS, isUnknownAi } from '../content/ai.ts';
+import { isStatus, postLink, projectSlug, STATUSES } from '../content/projects.ts';
 import { propertyProblems } from '../content/properties.ts';
 import { tagProblems } from '../content/tags.ts';
 import { colorProblems, readPalette, TOKENS } from './palette.ts';
@@ -53,6 +54,22 @@ export function existsExactCase(root: string, path: string): boolean {
 	return true;
 }
 
+const isProject = (note: string) => note.startsWith('projects/') && note !== 'projects/projects.md';
+
+/** Project notes: every Markdown file under projects/ but the page's own, however deep. */
+function projectNotes(vaultDir: string, folder = 'projects'): string[] {
+	const dir = join(vaultDir, folder);
+	if (!existsSync(dir)) return [];
+	return readdirSync(dir, { withFileTypes: true })
+		.filter((entry) => !entry.name.startsWith('.'))
+		.flatMap((entry) => {
+			const path = `${folder}/${entry.name}`;
+			if (entry.isDirectory()) return projectNotes(vaultDir, path);
+			return entry.name.endsWith('.md') && isProject(path) ? [path] : [];
+		})
+		.sort();
+}
+
 /** Every published note, and problems with how post folders are laid out. */
 export function listNotes(vaultDir: string): { notes: string[]; problems: Problem[] } {
 	const notes: string[] = [];
@@ -73,8 +90,15 @@ export function listNotes(vaultDir: string): { notes: string[]; problems: Proble
 		}
 		notes.push(...files.map((f) => `${folder}/${f}`));
 	}
-	for (const name of [...PAGE_NAMES, 'home', 'signoff']) {
+	for (const name of [...PAGE_NAMES.filter((n) => n !== 'projects'), 'home', 'signoff']) {
 		notes.push(...markdownIn(join(vaultDir, name)).map((f) => `${name}/${f}`));
+	}
+	const projects = projectNotes(vaultDir);
+	notes.push(...markdownIn(join(vaultDir, 'projects')).filter((f) => f === 'projects.md').map((f) => `projects/${f}`), ...projects);
+	const named = new Map<string, string[]>();
+	for (const note of projects) named.set(projectSlug(note), [...(named.get(projectSlug(note)) ?? []), note]);
+	for (const [first, ...others] of named.values()) {
+		if (others.length) problems.push({ note: first, message: `has the same file name as ${others.join(' and ')}; give each project its own` });
 	}
 	return { notes, problems };
 }
@@ -106,6 +130,7 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 
 		// A picture is a file in the note's own folder, so the build can size it for every screen.
 		const checkImage = (url: string) => {
+			if (isProject(path)) return report(`shows a picture: ${url}. A project note holds text only; put pictures in a post and link it`);
 			if (/^(data:|#)/i.test(url)) return;
 			if (/^([a-z][a-z0-9+.-]*:|\/\/)/i.test(url)) {
 				return report(`shows a picture from the web: ${url}. Download it into the post's folder and use its file name`);
@@ -124,6 +149,16 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 			if (typeof image === 'string' && image) checkImage(image);
 		}
 		for (const message of stepsProblems(source)) report(message);
+		// An embedded picture written Obsidian's way, which the Markdown parser reads as text.
+		if (isProject(path) && /!\[\[[^\]]+\]\]/.test(source)) report('embeds a file. A project note holds text only');
+		if (isProject(path)) {
+			for (const entry of [data.posts ?? []].flat()) {
+				const name = postLink(entry);
+				if (!name || !existsExactCase(vaultDir, `posts/${name}/${name}.md`)) {
+					report(`lists a post that does not exist: ${String(entry)}. Write it as "[[post-name]]"`);
+				}
+			}
+		}
 
 		walk(tree, (node) => {
 			if (node.type === 'code' && node.lang === 'colors') {
@@ -157,6 +192,15 @@ export function aiWarnings(vaultDir: string): Problem[] {
 	});
 }
 
+/** Projects whose `status` is blank or not a status. They are shown as ideas, so this only warns. */
+export function statusWarnings(vaultDir: string): Problem[] {
+	const allowed = STATUSES.map((status) => status.id).join(', ');
+	return projectNotes(vaultDir).flatMap((note) => {
+		const { status } = readNote(vaultDir, note).data;
+		return isStatus(status) ? [] : [{ note, message: `has status: ${String(status ?? '')}, which is shown as idea. Use one of ${allowed}` }];
+	});
+}
+
 /** Published posts with no tags, too many, or one filed differently from other posts. This only warns. */
 export function tagWarnings(vaultDir: string): Problem[] {
 	const posts = listNotes(vaultDir).notes.filter((path) => path.startsWith('posts/')).flatMap((note) => {
@@ -169,7 +213,7 @@ export function tagWarnings(vaultDir: string): Problem[] {
 /** Notes with a property the site does not use, or without one it does. This only warns. */
 export function propertyWarnings(vaultDir: string): Problem[] {
 	return listNotes(vaultDir).notes.flatMap((note) => {
-		const kind = note.startsWith('home/') ? 'home' : note.startsWith('about/') ? 'about' : note.startsWith('signoff/') ? 'signoff' : 'note';
+		const kind = isProject(note) ? 'project' : note.startsWith('home/') ? 'home' : note.startsWith('about/') ? 'about' : note.startsWith('signoff/') ? 'signoff' : 'note';
 		return propertyProblems(readNote(vaultDir, note).data, kind).map((message) => ({ note, message }));
 	});
 }

@@ -45,12 +45,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Section labels: "Highlights", "Lately", "Related", years. */
 .label {
-	font-family: var(--font-heading);
+	/* Real capitals in the body face: the fonts have no small ones, and faked ones render unevenly. */
+	font-family: var(--font);
 	font-weight: 700;
-	font-size: 1.15rem;
-	font-variant: small-caps;
-	text-transform: lowercase;
-	letter-spacing: 0.09em;
+	font-size: 0.875rem;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
 	color: var(--link);
 	border-bottom: 3px double var(--border);
 	padding-bottom: 0.25rem;

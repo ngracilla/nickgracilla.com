@@ -3,6 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { aiLevel } from './lib/content/ai.ts';
 import { favorite } from './lib/content/favorite.ts';
+import { statusOf } from './lib/content/projects.ts';
 import { PAGE_NAMES } from './lib/markdown/references.ts';
 
 // Content lives in the Obsidian vault, read in place.
@@ -65,9 +66,30 @@ const posts = defineCollection({
 });
 
 const pages = defineCollection({
-	loader: glob({ base: VAULT, pattern: `{${PAGE_NAMES.join(',')}}/*.md`, generateId: ({ entry }) => entry.split('/')[0] }),
+	// In projects/, only projects.md is the page; every other note there is a project.
+	loader: glob({
+		base: VAULT,
+		pattern: [`{${PAGE_NAMES.filter((name) => name !== 'projects').join(',')}}/*.md`, 'projects/projects.md'],
+		generateId: ({ entry }) => entry.split('/')[0],
+	}),
 	// A page's `date` is shown only if git has no date for the note. `photo` and `socialLinks` are the About page's card.
 	schema: ({ image }) => note(image).extend({ date: z.preprocess((v) => v ?? undefined, z.coerce.date().optional()), photo: cover(image), socialLinks: links }),
+});
+
+// One project per note, at any depth under projects/. The id is its path there, so the folders are its theme.
+const optionalDate = z.preprocess((v) => v ?? undefined, z.coerce.date().optional());
+const projects = defineCollection({
+	loader: glob({ base: `${VAULT}/projects`, pattern: ['**/*.md', '!projects.md'], generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
+	schema: z.object({
+		title: text,
+		vision: text,
+		status: z.unknown().transform(statusOf),
+		start: optionalDate,
+		end: optionalDate,
+		// Wikilinks to posts; the vault check fails the build for one that names no post.
+		posts: z.array(z.unknown()).nullish().transform((v) => v ?? []),
+		draft: flag,
+	}),
 });
 
 // Pieces shown inside other pages: the home page's introduction and the sign-off.
@@ -76,4 +98,4 @@ const fragments = defineCollection({
 	schema: ({ image }) => z.object({ title: text, photo: cover(image) }),
 });
 
-export const collections = { posts, pages, fragments };
+export const collections = { posts, pages, projects, fragments };

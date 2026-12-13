@@ -13,7 +13,8 @@ import Base from '../theme/layouts/Base.astro';
 import WithToc from '../theme/layouts/WithToc.astro';
 
 export async function getStaticPaths() {
-	const pages = await getCollection('pages', ({ data }) => !(import.meta.env.PROD && data.draft));
+	// The Projects page has its own file.
+	const pages = await getCollection('pages', ({ id, data }) => id !== 'projects' && !(import.meta.env.PROD && data.draft));
 	return pages.map((page) => ({ params: { page: page.id }, props: { page } }));
 }
 
