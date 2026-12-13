@@ -6,7 +6,7 @@ tags:
   - work/user-experience
   - technology/astro
 date: 2026-12-13
-draft: true
+draft: false
 cover: cover.png
 ai: ai-edited
 ai_note:
