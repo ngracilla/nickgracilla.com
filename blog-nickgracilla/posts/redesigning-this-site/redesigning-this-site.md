@@ -42,7 +42,7 @@ Top pages:
 Dinner for a book club, a technical DevOps issue, productivity... people come here for fairly deep writing on obscure topics that interest me. [Export Google Maps saved places](../export-google-maps-saved-places/export-google-maps-saved-places.md) once ranked insanely high.
 ## Spec Driven Development
 
-Working with Claude Code and driving change with OpenSpec is a new super power I didn't have six months ago. The things I can do in a morning with a hot coffee 8 years ago would take me and a team of designers, producers and engineers weeks. 
+Working with Claude Code and driving change with OpenSpec is a new super power I didn't have six months ago. The things I can do in a morning with a hot coffee, would have taken me and a team of designers, producers and engineers weeks just 8 years ago. 
 
 ## Farewell, Hugo
 
@@ -70,7 +70,7 @@ With Claude Code, I worked through three mockup concepts, based on a sense of wh
 - **Trattoria.** A good printed menu: warm white, tomato red, an elegant serif and lots of air.
 - **Field guide.** A naturalist's handbook: cream paper, leaf green, serif headings, photos with captions.
 
-And with field guide, a graphic design vocabulary was born. I'd redesign my blog to be a kind of public field guide of my personal notes, on wildly specific things.
+And with field guide, a graphic design vocabulary was born. I'd redesign my blog to be a kind of public field guide of my personal notes, on wildly specific things. From the base I iterated multiple times over color, typographic weight, navigation, and more to bring the site to where it is today.
 
 ## Type
 
