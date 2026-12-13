@@ -1,14 +1,14 @@
 ---
-title: Redesigning this site for people who came for one thing
-description: What my analytics told me about who reads this site, what I decided to optimize for, and how I chose a new look.
+title: A website redesign? For the new year? Groundbreaking.
+description: How I used spec-driven development, Claude Code, and Astro to redesign this site.
 tags:
   - technology/website-development
   - work/user-experience
   - technology/astro
-date: 2026-12-11
+date: 2026-12-13
 draft: true
-cover:
-ai: ai-drafted
+cover: cover.png
+ai: ai-edited
 ai_note:
 excludeSearch: false
 unlisted: false
@@ -19,176 +19,99 @@ toc:
 canonical:
 noindex:
 ---
-I recently moved this site from Hugo to Astro. The move kept the old look on purpose: change the engine first, then the paint. Now it's time for the paint.
+My [Hugo](https://gohugo.io) installation was broken, again. A [`brew`](https://brew.sh) update for security took my Hugo installation past what the template could handle. And frankly, after I successfully rebuilt my travel blog [Weekend Trip Notes](https://www.weekendtripnotes.com) from Hugo to [Astro](https://astro.build) as an experiment using [OpenSpec](https://openspec.dev) and [Claude Code](https://claude.com/product/claude-code), I was ready to do it again. And as long as I was under the hood, it was high time for a complete redesign: build engine, look and feel, and features. 
+## Redesign vision
 
-Before choosing colors, I wanted to know who I'm designing for.
+Frankly, I am the primary user of my site. I want a place that's fun to write and publish in -- frictionless! -- and helps to support my goals of improving my thinking through writing. I also knew I wanted to build some new features on top of what were currently just lists.
 
-## What the analytics said
+My next key users are folks who come to the site, specifically for answers to something. The analytics show they arrive, get their answer, and go. Maybe they are mostly AIs now, I don't know. For these users, I want them to know that they are in the right place, find what they need quickly, and see if it's still current. I'm not optimizing for additional page views or any of that. If a reader got what she came for, great. 
 
-I count visits with [Simple Analytics](https://simpleanalytics.com), which uses no cookies. Here's the month from November 12 to December 11, 2026:
+Finally, I wanted to move away from the stark, documentation design of [Hextra](https://github.com/imfing/hextra) and into something warm, something that looks like mine.
+## User research
 
-| | |
-| --- | --- |
-| Visitors | 616 |
-| Pageviews | 727 |
-| Average time on page | 40 seconds |
+I count visits with [Simple Analytics](https://simpleanalytics.com), which uses no cookies. Looking at the month, most people came from a search engine, mostly Google.
 
-Where people came from:
+Top pages: 
 
-| Source | Visitors |
-| --- | --- |
-| Google | 390 |
-| Direct | 166 |
-| DuckDuckGo | 25 |
-| Yahoo | 11 |
-| Bing | 9 |
-| Yandex | 6 |
+1. [Bookclub dinner ideas for The Correspondent](../book-club-dinner-ideas-for-the-correspondent/book-club-dinner-ideas-for-the-correspondent.md)
+2. [Fix "Bad CPU type in executable" on an M3 MacBook Pro](../fix-bad-cpu-type-in-executable-on-an-m3-macbook-pro/fix-bad-cpu-type-in-executable-on-an-m3-macbook-pro.md)
+3. [Master the Reminder app for weekly planning](../master-reminder-app-on-mac/master-reminder-app-on-mac.md)
+4. [Samsung killed TV Ambient Mode](../samsung-enshittification/samsung-enshittification.md)
+5. [Export Google Maps saved places](../export-google-maps-saved-places/export-google-maps-saved-places.md)
 
-About seven in ten came from a search engine, and the average visitor saw barely more than one page.
+Dinner for a book club, a technical DevOps issue, productivity... people come here for fairly deep writing on obscure topics that interest me. [Export Google Maps saved places](../export-google-maps-saved-places/export-google-maps-saved-places.md) once ranked insanely high.
+## Spec Driven Development
 
-And what they read:
+Working with Claude Code and driving change with OpenSpec is a new super power I didn't have six months ago. The things I can do in a morning with a hot coffee 8 years ago would take me and a team of designers, producers and engineers weeks. 
 
-| Post | Views |
-| --- | --- |
-| [Bookclub dinner ideas for The Correspondent](../book-club-dinner-ideas-for-the-correspondent/book-club-dinner-ideas-for-the-correspondent.md) | 184 |
-| [Fix "Bad CPU type in executable" on an M3 MacBook Pro](../fix-bad-cpu-type-in-executable-on-an-m3-macbook-pro/fix-bad-cpu-type-in-executable-on-an-m3-macbook-pro.md) | 70 |
-| [Master the Reminder app for weekly planning](../master-reminder-app-on-mac/master-reminder-app-on-mac.md) | 65 |
-| The list of all posts | 62 |
-| [Samsung killed TV Ambient Mode](../samsung-enshittification/samsung-enshittification.md) | 62 |
-| [Export Google Maps saved places](../export-google-maps-saved-places/export-google-maps-saved-places.md) | 51 |
-| [Native plantings for Chicago urban parkways](../illinois-native-groundcover-plants/illinois-native-groundcover-plants.md) | 50 |
-| [Common names of fish in Italian](../common-names-of-fish-in-italian/common-names-of-fish-in-italian.md) | 27 |
-| [Six video resources for Italian diction training](../resources-for-italian-diction-training/resources-for-italian-diction-training.md) | 26 |
-| [Master new terminology with Obsidian Bases](../lexicons-with-obsidian-bases/lexicons-with-obsidian-bases.md) | 14 |
+## Farewell, Hugo
 
-Dinner for a book club, a stubborn laptop, what to plant between the sidewalk and the street. People come here looking for deep information about something obscure.
-
-## What I'm optimizing for
-
-**The searcher gets a good answer.** Someone with a specific question should be able to tell they're in the right place, find the part they need, and see whether it's still current. That means:
-
-- a short answer near the top of how-to posts
-- a table of contents that works on a phone (on the old site it disappeared on small screens)
-- related posts, when there's something related
-
-**What I'm not optimizing for:** a second pageview. If you got what you came for, wonderful. Related posts are there to be useful, not to keep you here.
-
-**A home page that feels like me.** Few visitors see it, and I still want it to be good. It will introduce me, show a handful of posts that I've picked by hand, and list only the most recent ones. No endless scroll of everything I've ever written, and no "most popular" list assembled by a script.
-
-**It should look like mine.** And clearly different from my other site, [Weekend Trip Notes](https://www.weekendtripnotes.com).
-
-## Where I started
-
-Clean, quiet, and recognizably a documentation theme.
+Ah, Hugo. I wrote quite a lot on my Hugo site architecture. And the core notion that my content remains in simple Markdown, independent of my site, editable in [Obsidian](https://obsidian.md), still remains. I loved Hextra but its dry documentation look and feel wasn't sparking joy in me.
 
 ![The old list of posts: a headline, a callout, and widely spaced titles, each with a "Read more" link](before-post-list.png)
 
 ![An old article page, with a table of contents on the right](before-article.png)
 
-![The old list of posts on a phone, where the headline takes three lines](before-phone.png)
+## Hello, Astro
 
-## Three directions
+I had a working model of how to migrate from Hugo to Astro from my prior rebuild for Weekend Trip Notes. I also was very, very ready to move away from a deep content annoyance: Hugo required that every post be named `index.md`, which made my writing nearly impossible to find in Obsidian. Astro has no such constraints. 
 
-I mocked up the same home page three ways.
+Links remain the same; Hugo shortcodes became plain Markdown. I built in some safeguards, too, so things like missing images or broken links stop the build. 
 
-### Field guide
+## Design concepts
 
-A naturalist's handbook: cream paper, leaf green, serif headings, photos with captions.
-
-![Field guide mockup: cream background, a round portrait, and four posts as captioned cards](mockup-field-guide.png)
-
-### Trattoria
-
-A good printed menu: warm white, tomato red, an elegant serif and lots of air.
-
-![Trattoria mockup: centered type, an arched portrait, and posts listed like courses on a menu](mockup-trattoria.png)
-
-### Workbench
-
-A well-kept notebook: inky tones, monospace details, dense and practical.
+With Claude Code, I worked through three mockup concepts, based on a sense of what I write about and "who I am." 
 
 ![Workbench mockup: compact monospace labels and a tight list of pinned posts](mockup-workbench.png)
+![Trattoria mockup: centered type, an arched portrait, and posts listed like courses on a menu](mockup-trattoria.png)
+![Field guide mockup: cream background, a round portrait, and four posts as captioned cards](mockup-field-guide.png)
 
-## What I chose
+- **Workbench.** A technical, well-kept notebook: inky tones, monospace details, dense and practical.
+- **Trattoria.** A good printed menu: warm white, tomato red, an elegant serif and lots of air.
+- **Field guide.** A naturalist's handbook: cream paper, leaf green, serif headings, photos with captions.
 
-**Field guide.** A field guide is careful detail about something specific, which is what people come here for, whether it's a groundcover, a fish or an error message. It also gives my photos the most room.
-
-Trattoria had the most personality, but my favorite posts took up a whole screen and the photos disappeared. Workbench got to the answer fastest, but it could have been anyone's developer blog.
-
-![The Field guide direction on a phone, with the short answer and table of contents above the article](mockup-field-guide-phone.png)
-
-## Colors
-
-The first mockup's cream was too strong. I wanted something paler, with a very subtle gradient that moves. I tried four palettes for daytime and four for night, and ended up with a matching pair:
-
-| | Day: Prairie | Night: Embers |
-| --- | --- | --- |
-| Paper | `#fcfaf5` | `#1a1512` |
-| Ink | `#2e261d` | `#ede4d8` |
-| Accent | `#9a4a24` rust | `#eaa675` ember orange |
-| Gradient strength | 30% | 60% |
-
-The gradient takes 24 seconds to drift one way, slow enough that you only notice it if you look away and back. If your device asks for reduced motion, it holds still. It's stronger at night because it's harder to see there.
+And with field guide, a graphic design vocabulary was born. I'd redesign my blog to be a kind of public field guide of my personal notes, on wildly specific things.
 
 ## Type
 
-I compared four pairings and chose **Fraunces** for headings with **Source Serif 4** for reading, and **JetBrains Mono** for code. Then the titles looked too black, so I softened them: a lighter weight, warmed with some of the rust, and faded slightly into the page.
+While I loved the speed of all native fonts, I was ready for a change. I didn't want to load fonts from Google, which tells Google about every visit. So I compared four pairings and chose **[Fraunces](https://github.com/undercasetype/Fraunces)** for headings with **[Source Serif 4](https://github.com/adobe-fonts/source-serif)** for reading, and **[JetBrains Mono](https://www.jetbrains.com/lp/mono/)** for code. The fonts are open source, so the site serves its own. The overall cost adds 180 KB to your first visit.
 
-I didn't want to load fonts from Google, which would tell Google about every visit. The fonts are open source, so the site serves its own. They add somewhere around 135 to 175 KB to your first visit.
+## Creating a mark
 
-## Cropping photos without cutting off heads
+It was high time to create a logo for this site: a mark of my own. I worked through many dozens of iterations, from early concepts to extensive refinements. I tried a leaf, contour lines, a sprig, typographic marks, a footnote asterisk and a trail blaze. This experience was enlightening, in that AIs really have no taste at all. I was constantly nudged towards "choose D" when it was a horrible choice. 
 
-The first version of the home page cards cut my mom's head off. The cards show a wide strip of each cover, and the browser's default is to crop around the middle. That is fine for a landscape, and bad for a person standing in a portrait-shaped photo.
+I worked my way to the five-petal lotus over a light underbrace, which represents perseverance and renewal, technical sets and collections. 
 
-I looked for a way to crop intelligently and compared the options on real covers from this blog:
+![The mark three ways: rust on cream, ember orange on dark brown, and a simpler three-petal version for small sizes](mark.png)
 
-![The same photos cropped five ways: center, top, bottom, left and right, plus an automatic pick](crop-options.png)
+The mark is drawn once, in code, and every icon is made from that drawing. At the size of a browser tab it drops to three petals so it stays readable.
 
-- **Center** is the default, and it is the one that failed.
-- **Top** keeps heads in snapshots of people, but cuts the tops off buildings and portraits taken close up.
-- **Automatic** (an image library's guess at the most interesting part, which favors skin tones and detail) kept faces in my tests, but it is a guess, and it needs an image-processing step I'm saving for the optimization work.
+## New features
 
-No single rule won, so I did two things. The cards use a taller 3:2 shape, which crops less to begin with. And each post can say where its subject is, with a `coverFocus` property: `top`, `center 20%`, or `30% 15%`. A small script, `npm run crops -- <post>`, writes a contact sheet like the one above so I can pick by eye. For the herb garden post, `coverFocus: top` was enough.
+The rebuild was a chance for me to create some features I've been wanting for a long time. 
 
-The lesson: the computer can't tell which part of a photo matters to me, but it can show me the options quickly.
+### AI tags
 
-## Tags
+Every post now says how AI was involved in its writing, in a small label under the title: Human-written, AI-edited, AI-drafted or AI-written. The [AI disclosure](../../ai/ai.md) explains what each one means.
 
-My tags had grown by accident: twenty of them in one flat list, two that meant nearly the same thing, mixed capitals, and seven posts with none at all. I wanted two levels, a section and a subject, without filling in two properties on every post.
+### Style guide
 
-Obsidian already does this with **nested tags**. A slash puts one tag under another, so a single tag carries both levels:
+The [style guide](../../styleguide/styleguide.md) shows everything the site can do, from typefaces and colors to callouts, each with the Markdown that makes it. It doubles as my own how-to for writing in Obsidian.
 
-```yaml
-tags:
-  - technology/website-development
-  - technology/AI
-```
+### Performance metrics
 
-The section is only there to group things. A post shows `#ai`, not `#technology/ai`, the address is `/tags/ai/`, and the [Topics](/tags/) page is where the sections appear, as headings. Short addresses meant that most existing topic pages and feeds kept working.
+A [statistics page](/stats/) publishes how fast and accessible the site is, measured with [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview). Measuring paid off right away: slimming down images and fonts took the home page from about 11 MB to under half a megabyte on a desktop computer, and the post on native plantings from about 6 MB to about a third of a megabyte.
 
-### How it works in Astro
+### Projects
 
-The notes are the only list of tags. There is nothing to keep in step: the Topics page is built from whatever the posts say. The part before the slash becomes the section, and the part after it becomes the name, so typing `DevOps` or `AI` with capitals is all it takes to have the site spell them that way. The address is the same part in lowercase:
-
-```ts
-const tagSlug = (tag: string) => tag.split('/').filter(Boolean).at(-1)!.toLowerCase();
-
-const properName = (part: string) => {
-	const words = part.replace(/-/g, ' ');
-	return words.charAt(0).toUpperCase() + words.slice(1);
-};
-```
-
-A tag written without a slash, like `travel`, is its own section. A check that runs with the build warns me about a post with no tags, or a tag I filed two different ways. It warns rather than fails, because a slip in a tag shouldn't stop me publishing. The one thing it can't catch is a typo, which simply shows up as a new topic.
+The [Projects](/projects/) page evolved from a list to an interactive board, with a card for each project in a standard Kanban layout. Each project is its own note in Obsidian, where I set the status by hand and link to any writing about it. The ones I mark as featured also appear on the home page.
 
 ## After
 
-The home page introduces me, offers a few posts I picked, and stops.
-
-![The new home page in daylight: a round portrait, an introduction, and favorite posts as cards on warm paper](after-home-light.png)
+![The new home page in daylight: a round portrait, an introduction, the latest posts, and highlights with small pictures, on warm paper](after-home-light.png)
 
 ![The same home page at night, in dark brown with ember-orange accents](after-home-dark.png)
 
-On a phone, someone searching for that Mac error now gets the title and a list of what's on the page before the story starts. At the end, related posts appear if there are any.
+The home page introduces me, lists my latest writing, offers a few posts I picked, and points to some projects. And the core concept of separating content from design and development -- working in Obsidian, one of the greatest text editing environments ever -- remains. 
 
-![An article on a phone, with a collapsed "On this page" list above the text](after-article-phone.png)
+It's a forever work in progress, but I'm glad to be tinkering at it. 
