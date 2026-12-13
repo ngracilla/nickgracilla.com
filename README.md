@@ -95,7 +95,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 ## Code layout
 
 - `src/theme/`: layouts, components and styles. Colors (light and dark), fonts, title softness and widths are in `styles/tokens.css`; a test checks that the colors stay readable. The background gradient is in `styles/base.css`, and the font files are imported in `layouts/Base.astro`.
-- `src/site/`: this site's name, tagline, navigation and links (`site.config.ts`), the mark's drawing (`mark.ts`), and the commits that "Updated on" dates ignore (`updated-ignore.txt`).
+- `src/site/`: this site's name, tagline, navigation and links (`site.config.ts`; the header lists the links in that order, and on a narrow screen puts them in a menu), the mark's drawing (`mark.ts`), and the commits that "Updated on" dates ignore (`updated-ignore.txt`).
 - `src/lib/`: reading the vault, feeds, Markdown plugins and build checks.
 - `src/pages/`: one file per kind of page.
 - `public/`: the site's own files, served as they are: icons, `robots.txt` and the link-preview images. No post pictures; the build fails if one is added.
@@ -141,7 +141,6 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 
 - **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
 - **Projects page as a mini content library.** Redesign it so it is itself a small library of what I'm working on, not one long page.
-- **Redesign the primary navigation.** How the header works on desktop and phone, including where Topics belongs now that the footer is only for copyright and technical pages.
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
@@ -149,7 +148,8 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **A content section for single ideas.** A new section of the site for short pieces that each hold one idea, apart from the posts.
 - **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
 - **Refresh the About page.**
-- **Image captions.** A way to caption a picture in a post. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS).
+- **Image captions.** A way to caption covers and pictures in a post's text. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS). In post text, `nick-birthday` uses italic lines under its pictures for now.
+- **Explain search in the colophon.** Show how search works, from the index the build makes to the results a reader sees.
 
 ## Can't fix
 

@@ -7,9 +7,9 @@ export const site: SiteConfig = {
 	tagline: 'A personal field guide to specific things',
 	handle: '@nickgracilla',
 	nav: [
-		{ label: 'Writing', href: '/posts/' },
-		{ label: 'About', href: '/about/' },
+		{ label: 'Writing', href: '/posts/', also: ['/tags/'] },
 		{ label: 'Projects', href: '/projects/' },
+		{ label: 'About', href: '/about/' },
 	],
 	footerLinks: [
 		{ label: 'Colophon', href: '/colophon/' },

@@ -3,6 +3,8 @@ import type { AiLevel } from '../lib/content/ai.ts';
 export interface Link {
 	label: string;
 	href: string;
+	/** Other addresses that belong to this section, so the header marks it there too. */
+	also?: string[];
 }
 
 /** Everything the theme needs to know about the site using it. */

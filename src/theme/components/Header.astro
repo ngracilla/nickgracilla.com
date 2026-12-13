@@ -14,14 +14,20 @@ const path = Astro.url.pathname;
 			<svg class="mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false" set:html={markShapes({ id: 'header' })} />
 			{site.title}
 		</a>
-		<ul>
-			{site.nav.map(({ label, href }) => (
-				<li><a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a></li>
-			))}
-		</ul>
+		{/* One set of links and one color toggle: in the bar when there is room, in a menu when there isn't. */}
+		<div class="menu" id="site-menu" popover>
+			<ul>
+				{site.nav.map(({ label, href, also = [] }) => (
+					<li><a href={href} aria-current={[href, ...also].some((at) => path.startsWith(at)) ? 'page' : undefined}>{label}</a></li>
+				))}
+			</ul>
+			<ThemeToggle />
+		</div>
 		<div class="tools">
 			<Search />
-			<ThemeToggle />
+			<button type="button" class="menu-button" popovertarget="site-menu" aria-label="Menu">
+				<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+			</button>
 		</div>
 	</nav>
 </header>
@@ -47,13 +53,50 @@ const path = Astro.url.pathname;
 	}
 	.home { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--font-heading); font-weight: var(--title-weight); font-size: 1.3rem; color: var(--title); text-decoration: none; margin-right: auto; }
 	.mark { width: 2.25rem; height: 2.25rem; flex: none; color: var(--link); }
-	ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+	/* In the bar, the menu's contents sit directly in it: links, then search, then the color toggle. */
+	.menu { display: contents; }
+	ul { order: 1; display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
 	li a { color: var(--text-soft); text-decoration: none; font-size: 1rem; }
 	li a:hover, li a[aria-current] { color: var(--text); text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 6px; }
-	.tools { display: flex; align-items: center; gap: 0.5rem; }
-	@media (max-width: 36rem) {
-		/* Links move to their own row, so everything stays reachable without a menu. */
-		ul { order: 3; width: 100%; }
-		header { position: static; }
+	.tools { order: 2; display: flex; align-items: center; gap: 0.5rem; }
+	.menu :global(.theme-toggle) { order: 3; margin-left: -1rem; }
+	.menu-button { display: none; }
+
+	/* Narrower than the bar needs with four links: one row, and a menu. */
+	@media (max-width: 48rem) {
+		header { transition: transform 0.2s ease; }
+		header.away { transform: translateY(-100%); }
+		nav { flex-wrap: nowrap; gap: 0.75rem; padding-inline: 1rem; }
+		.home { font-size: 1.2rem; white-space: nowrap; }
+		.menu-button { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; background: none; border: 0; border-radius: 8px; }
+		.menu-button:hover { background: var(--bg-soft); }
+		/* The browser hides a closed popover, and gives Escape and tap-outside closing. */
+		.menu { display: block; position: fixed; inset: var(--nav-height) 0.75rem auto auto; margin: 0; padding: 0.5rem; min-width: 12rem; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; box-shadow: 3px 4px 0 rgb(0 0 0 / 0.08); }
+		.menu:not(:popover-open) { display: none; }
+		ul { flex-direction: column; gap: 0; }
+		li a { display: block; padding: 0.55rem 0.75rem; }
+		.menu :global(.theme-toggle) { display: flex; justify-content: flex-start; gap: 0.6rem; width: 100%; height: auto; margin: 0.25rem 0 0; padding: 0.7rem 0.75rem 0.5rem; border-top: 1px solid var(--border); border-radius: 0; color: var(--text-soft); }
+		.menu :global(.theme-toggle .toggle-text) { display: inline; }
 	}
+	@media (prefers-reduced-motion: reduce) { header { transition: none; } }
 </style>
+
+<script>
+	// On a narrow screen the header leaves as the reader scrolls down and returns on the way up.
+	const header = document.querySelector('header')!;
+	const narrow = window.matchMedia('(max-width: 48rem)');
+	let last = window.scrollY;
+	window.addEventListener('scroll', () => {
+		const at = window.scrollY;
+		if (Math.abs(at - last) < 6 && at > header.offsetHeight) return;
+		const held = header.querySelector(':focus-visible, :popover-open');
+		header.classList.toggle('away', narrow.matches && at > last && at > header.offsetHeight && !held);
+		last = at;
+	}, { passive: true });
+	header.addEventListener('focusin', () => header.classList.remove('away'));
+	// An open menu would keep its contents out of the bar when the window widens.
+	const menu = header.querySelector<HTMLElement>('.menu')!;
+	narrow.addEventListener('change', () => {
+		if (!narrow.matches && menu.matches(':popover-open')) menu.hidePopover();
+	});
+</script>

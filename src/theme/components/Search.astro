@@ -1,5 +1,6 @@
 <button type="button" class="search-open" aria-haspopup="dialog">
-	Search <kbd>/</kbd>
+	<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+	<span>Search</span> <kbd>/</kbd>
 </button>
 <dialog class="search" aria-label="Search">
 	<input type="search" placeholder="Search..." autocomplete="off" aria-label="Search the site" />
@@ -10,6 +11,14 @@
 <style>
 	.search-open { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.75rem; font-family: var(--font); font-size: 0.875rem; color: var(--text-faint); }
 	kbd { font-family: var(--mono); font-size: 0.75rem; margin-left: 0.5rem; }
+	.search-open svg { display: none; }
+	/* On a narrow screen, just the icon: a phone has no "/" key to hint at. The word stays for screen readers. */
+	@media (max-width: 48rem) {
+		.search-open { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0; background: none; border: 0; border-radius: 8px; color: var(--text); }
+		.search-open svg { display: block; }
+		.search-open span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+		.search-open kbd { display: none; }
+	}
 	dialog { width: min(40rem, calc(100vw - 2rem)); max-height: min(36rem, 80vh); margin-top: 10vh; padding: 0.75rem; background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; box-shadow: 3px 4px 0 rgb(0 0 0 / 0.08); }
 	dialog::backdrop { background: rgb(0 0 0 / 0.5); }
 	input { width: 100%; font: inherit; padding: 0.5rem 0.75rem; background: var(--bg-soft); color: var(--text); border: 1px solid var(--border); border-radius: 8px; }

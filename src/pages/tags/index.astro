@@ -2,6 +2,7 @@
 import { postsByTag, tagTopics } from '../../lib/content/posts.ts';
 import { tagSections } from '../../lib/content/tags.ts';
 import { site } from '../../site/site.config.ts';
+import WritingViews from '../../theme/components/WritingViews.astro';
 import Narrow from '../../theme/layouts/Narrow.astro';
 
 const tags = await postsByTag();
@@ -9,7 +10,8 @@ const sections = tagSections((await tagTopics()).values());
 ---
 
 <Narrow site={site} title="Topics">
-	<h1 class="page-title">Topics</h1>
+	<h1 class="page-title">Writing</h1>
+	<WritingViews current="topic" />
 	{sections.map(({ name, topics }) => (
 		<section>
 			<h2 class="label">{name}</h2>

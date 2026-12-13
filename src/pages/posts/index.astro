@@ -3,16 +3,15 @@ import { listedPosts } from '../../lib/content/posts.ts';
 import { byYear } from '../../lib/content/select.ts';
 import { site } from '../../site/site.config.ts';
 import PostRows from '../../theme/components/PostRows.astro';
+import WritingViews from '../../theme/components/WritingViews.astro';
 import Narrow from '../../theme/layouts/Narrow.astro';
 
 const years = byYear(await listedPosts());
 ---
 
 <Narrow site={site} title="Writing">
-	<div class="head">
-		<h1 class="page-title">Writing</h1>
-		<a class="pill" href="/tags/">Topics →</a>
-	</div>
+	<h1 class="page-title">Writing</h1>
+	<WritingViews current="date" />
 	{years.map(([year, posts]) => (
 		<section>
 			<h2 class="label">{year}</h2>
@@ -20,7 +19,3 @@ const years = byYear(await listedPosts());
 		</section>
 	))}
 </Narrow>
-
-<style>
-	.head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-</style>
