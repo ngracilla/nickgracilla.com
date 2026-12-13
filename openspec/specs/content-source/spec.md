@@ -194,7 +194,7 @@ The notes SHALL be the only list of tags: the site SHALL NOT keep a separate one
 - **THEN** no post's "Updated" date changes
 
 ### Requirement: Every note carries every property
-Every post and page (the home page included), and the Obsidian template that creates posts, SHALL have each supported property: `title`, `shortTitle`, `description`, `tags`, `date`, `draft`, `cover`, `coverFocus`, `favorite`, `ai`, `ai_note`, `toc`, `canonical`, `noindex`, `excludeSearch` and `unlisted`. The home note SHALL also have `photo`; the sign-off needs none. A blank value SHALL mean the same as leaving the property out. The build SHALL warn, naming the note, about one that is missing, and tests SHALL fail if the template lacks one.
+Every post and page (the home page included), and the Obsidian template that creates posts, SHALL have each supported property: `title`, `shortTitle`, `description`, `tags`, `date`, `draft`, `cover`, `coverFocus`, `favorite`, `ai`, `ai_note`, `toc`, `canonical`, `noindex`, `excludeSearch` and `unlisted`. The home and About notes SHALL also have `photo`, and the About note `socialLinks`; the sign-off needs none. A blank value SHALL mean the same as leaving the property out. The build SHALL warn, naming the note, about one that is missing, and tests SHALL fail if the template lacks one.
 
 #### Scenario: A new post
 - **WHEN** a post is created from the template
