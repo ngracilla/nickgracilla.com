@@ -15,6 +15,10 @@ export const formatMonth = (date: Date) => show(date, { month: 'short' });
 export const formatMonthYear = (date: Date) => show(date, { month: 'short', year: 'numeric' });
 export const yearOf = (date: Date) => show(date, { year: 'numeric' });
 
+/** The "Updated" date worth showing: none when it isn't on a later day than the publish date. */
+export const shownUpdate = (updated: Date | undefined, published: Date | undefined): Date | undefined =>
+	updated && (!published || (updated > published && formatDate(updated) !== formatDate(published))) ? updated : undefined;
+
 /** A tag's URL segment: the last part of a nested tag, lowercase, spaces as hyphens. */
 export function tagSlug(tag: string): string {
 	return (tag.split('/').filter(Boolean).at(-1) ?? '').trim().toLowerCase().replace(/\s+/g, '-').replace(/[^\p{L}\p{N}_.-]/gu, '');

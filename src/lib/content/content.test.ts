@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { aiLevel, isUnknownAi } from './ai.ts';
-import { excerpt, formatDate, formatShortDate, tagSlug } from './format.ts';
+import { excerpt, formatDate, formatShortDate, shownUpdate, tagSlug } from './format.ts';
 import { tagProblems, tagSections, topics } from './tags.ts';
 import { newestDate } from './updated.ts';
 
@@ -119,4 +119,11 @@ describe('tags', () => {
 		expect(messages(['astro'])).toEqual(['has the tag astro; other posts write it as technology/astro']);
 		expect(messages(['a/w', 'a/x', 'a/y', 'a/z'])).toEqual(['has 4 tags; use one to three']);
 	});
+});
+
+describe('shownUpdate', () => {
+	const published = new Date('2026-12-12');
+	it('hides a change made on the publish day', () => expect(shownUpdate(new Date('2026-12-12T15:00:00-06:00'), published)).toBeUndefined());
+	it('shows a change made on a later day', () => expect(shownUpdate(new Date('2026-12-13T09:00:00-06:00'), published)).toBeDefined());
+	it('shows nothing without a change', () => expect(shownUpdate(undefined, published)).toBeUndefined());
 });

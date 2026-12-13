@@ -150,7 +150,7 @@ The site SHALL serve its own favicon (SVG and ICO), PNG icons, home-screen icon 
 - **THEN** the icon shows the mark on a solid palette-colored tile and is named for the site
 
 ### Requirement: Page updated date
-Every content page other than the home page SHALL show "Updated" and a short date under its title: the date its text last changed, from git history, or the note's `date` when git has none. The statistics page SHALL show the date of its latest measurement.
+Every content page other than the home page SHALL show "Updated" and a short date under its title when its text last changed, from git history, on a later day than the note's `date`; otherwise it SHALL show no date. The statistics page SHALL show the date of its latest measurement.
 
 #### Scenario: Reading a page
 - **WHEN** a reader opens `/ai/`, `/about/`, `/projects/`, `/resume/`, `/colophon/`, `/styleguide/` or `/stats/`
@@ -193,3 +193,10 @@ On narrow screens the header SHALL move out of view as the reader scrolls down a
 #### Scenario: Going back
 - **WHEN** the reader then scrolls up a little
 - **THEN** the header returns without going to the top of the page
+
+### Requirement: Pictures in a row
+Three or more pictures written on consecutive lines of a note SHALL show side by side where the page is wide enough, and stacked on a phone, without the page scrolling sideways.
+
+#### Scenario: Three together
+- **WHEN** a post has three pictures on consecutive lines
+- **THEN** they show in one row on a computer and one above another on a phone

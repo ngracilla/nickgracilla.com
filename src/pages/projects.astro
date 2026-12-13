@@ -1,6 +1,6 @@
 ---
 import { getCollection, getEntry, render } from 'astro:content';
-import { excerpt, formatShortDate } from '../lib/content/format.ts';
+import { excerpt, formatShortDate, shownUpdate } from '../lib/content/format.ts';
 import { listedPosts, postUrl } from '../lib/content/posts.ts';
 import { byStart, postLink, projectDates, projectSlug, STATUSES, themeName, themeOf } from '../lib/content/projects.ts';
 import { properName } from '../lib/content/tags.ts';
@@ -49,7 +49,7 @@ const within = (theme: string) => folders.filter((f) => f.startsWith(`${theme}/`
 
 // The page changed when its introduction or any project did.
 const changes = [page.filePath, ...projects.map((p) => p.filePath)].flatMap((file) => (file ? lastUpdated(file) ?? [] : []));
-const updated = changes.sort((a, b) => b.valueOf() - a.valueOf())[0] ?? page.data.date;
+const updated = shownUpdate(changes.sort((a, b) => b.valueOf() - a.valueOf())[0], page.data.date);
 ---
 
 <Base

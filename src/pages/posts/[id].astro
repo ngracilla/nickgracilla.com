@@ -1,6 +1,6 @@
 ---
 import { getEntry, render } from 'astro:content';
-import { formatDate, formatShortDate, hasMath } from '../../lib/content/format.ts';
+import { formatDate, formatShortDate, hasMath, shownUpdate } from '../../lib/content/format.ts';
 import { listedPosts, publishedPosts, summary, type Post } from '../../lib/content/posts.ts';
 import { previewFor } from '../../lib/identity/preview.ts';
 import { relatedPosts } from '../../lib/content/select.ts';
@@ -37,7 +37,7 @@ const body = decode(post.body ?? '');
 const coverInText = Boolean(name) && (body.includes(`/${name}`) || body.includes(`(${name})`) || body.includes(`(./${name})`));
 
 const updated = post.filePath ? lastUpdated(post.filePath) : undefined;
-const showUpdated = updated && updated > post.data.date && formatDate(updated) !== formatDate(post.data.date);
+const showUpdated = shownUpdate(updated, post.data.date);
 ---
 
 <Base
@@ -56,7 +56,7 @@ const showUpdated = updated && updated > post.data.date && formatDate(updated) !
 			<div class="byline">
 				<p class="meta">
 					<time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
-					{showUpdated && <> · Updated <time datetime={updated.toISOString()}>{formatShortDate(updated)}</time></>}
+					{showUpdated && <> · Updated <time datetime={showUpdated.toISOString()}>{formatShortDate(showUpdated)}</time></>}
 				</p>
 				<div data-pagefind-ignore><TagList tags={post.data.tags} /></div>
 			</div>

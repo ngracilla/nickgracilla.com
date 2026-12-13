@@ -62,7 +62,7 @@ A post or page that has a level SHALL show a badge directly below the date line,
 - **THEN** posts do not match merely because they carry the badge
 
 ### Requirement: AI disclosure page
-`/ai/` SHALL be a stable, short page titled "AI Disclosure", labelled Human-written, with a short answer, why the author discloses, and the four levels in the author's own words. It SHALL show when it was last updated, and SHALL be reachable from the footer and from every badge.
+`/ai/` SHALL be a stable, short page titled "AI Disclosure", labelled Human-written, with a short answer, why the author discloses, and the four levels in the author's own words. It SHALL show when it was last updated, if that is after its publish date, and SHALL be reachable from the footer and from every badge.
 
 #### Scenario: Reaching the page
 - **WHEN** a reader selects a badge or the footer's AI disclosure link

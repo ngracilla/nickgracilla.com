@@ -45,7 +45,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 
 A post or page's "Updated" date is the date of its last saved change in git (a **commit**), not of when you last typed in the file. Until you commit an edit, the date doesn't move.
 
-- **Posts** show "Updated" only when that date is later than the post's `date`.
+- **Posts and pages** show "Updated" only when that date is on a later day than their `date`.
 - **Pages** show it, or their `date` if no commit counts.
 - **Projects** takes the newest date from `projects.md` and the project notes.
 
@@ -173,6 +173,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 - **In a post:** put the file in the post's folder and insert it as usual, `![](photo.jpg)`. In Obsidian, set *Settings, Files and links, Default location for new attachments* to **Same folder as current file** (on the iPad too), so pasted and dragged pictures land there on their own. If several posts use the same picture, each gets its own copy.
 - **As the cover:** `cover: photo.jpg` (the file's name, no path), and `coverFocus` if the subject isn't centered.
+- **In a row:** put three or more pictures on consecutive lines, with no blank line between them. They sit side by side on a computer and stack on a phone.
 - **Pictures on the web:** download them into the post's folder first.
 - **Size:** a camera original is fine to drop in. The build **warns** (never fails) about a picture it can shrink; run `npm run images` before committing and it resizes anything wider than 1600 px. It is safe to rerun. `npm run check:images` lists pictures over 600 KB.
 - **Site files:** `public/` holds only the icons and link-preview images made by `npm run identity`, and `robots.txt`.
@@ -207,7 +208,7 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 ## Backlog
 
 - **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
-- **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
+- **Finish the redesign post.** Draft is `redesigning-this-site`: author review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
@@ -215,6 +216,7 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
 - **Image captions.** A way to caption covers and pictures in a post's text. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS). In post text, `nick-birthday` uses italic lines under its pictures for now.
 - **Explain search in the colophon.** Show how search works, from the index the build makes to the results a reader sees.
+- **Short answers on how-to posts.** Give each how-to post a short answer at the top, so a reader with a specific question sees it first.
 
 ## Can't fix
 
