@@ -8,6 +8,14 @@ tags:
 shortTitle:
 ai: human-written
 ai_note:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 Sitting in a café this week, I overheard:

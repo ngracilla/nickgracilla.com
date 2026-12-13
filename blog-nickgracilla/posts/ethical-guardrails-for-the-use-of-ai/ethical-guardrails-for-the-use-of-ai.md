@@ -5,13 +5,17 @@ tags:
   - technology/AI
 date: 2025-03-20
 draft: true
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 
 INTELLECTUAL PROPERTY: 

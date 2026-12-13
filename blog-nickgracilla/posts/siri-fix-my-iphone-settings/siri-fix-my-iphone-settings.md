@@ -6,13 +6,17 @@ tags:
   - work/user-experience
 date: 2025-09-05
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 
 I wish Apple would take advantage of its current AI crisis to reposition its AI implementation as a genuinely useful tool for users.  Consider iPhone configuration settings. When did these get so impossibly complex? 

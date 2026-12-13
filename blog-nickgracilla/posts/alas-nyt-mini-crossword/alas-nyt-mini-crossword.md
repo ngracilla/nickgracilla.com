@@ -6,13 +6,17 @@ tags:
   - work/user-experience
 date: 2025-10-30
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 
 On a morning this past August, millions of puzzlers opened the New York Times Mini Crossword puzzle as they have for for years, only to be met by a paywall that stopped their daily ritual in its tracks. The public outcry that followed is a case study in the challenges of corporate reputation management and steering change, especially when it comes to changing small joys that people have come to love for free.

@@ -7,13 +7,17 @@ tags:
   - technology/hugo
 date: 2025-10-09
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 [![Image of Map with Placemarkers](rendered-map.png)](https://www.weekendtripnotes.com/post/iceland-snæfellsnes-peninsula/)
 

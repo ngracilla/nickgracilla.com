@@ -5,13 +5,17 @@ tags:
   - technology/AI
 date: 2024-06-28
 draft: false
-image: 
-layout: 
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 Apple's approach to AI is unique in the market. It's not a product you use directly, like an app. Rather, it's a service, infused throughout its products, that helps users get things done.
 

@@ -1,23 +1,22 @@
 ---
-advanced_seo: true
-aliases: 
 canonical: ""
 date: 2021-10-10T19:46:19Z
 description: "What if there were a magic wand that could increase double your site conversions? There is: it's called performance, and it's typically ignored. Here's how to change that."
-featured_image: /v1635433192/IMG_1982.jpg
-highlight: true
-image_caption: ""
 noindex: false
-overline: Performance
-seo_title: ""
 tags:
   - technology/website-development
   - work/product-management
 title: "Speed: how modern websites double conversions"
-url_features: false
 shortTitle:
 ai: human-written
 ai_note:
+cover: IMG_1982.jpg
+draft:
+coverFocus:
+favorite:
+toc:
+excludeSearch:
+unlisted:
 ---
 Unsuccessful web projects don’t consider performance until launch — when it’s too late. Despite the fact that speed has a massive impact on market success.
 

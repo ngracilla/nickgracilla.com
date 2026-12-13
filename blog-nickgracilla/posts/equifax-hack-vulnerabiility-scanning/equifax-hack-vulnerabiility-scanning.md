@@ -1,20 +1,22 @@
 ---
-advanced_seo: true
-aliases: []
 date: "2021-10-09T19:46:19Z"
 description: More than 200 million customer records were stolen in the largest data
   breach in history. What's worse, the hack could have been avoided.
-highlight: false
-image_caption: ""
 noindex: false
-seo_title: ""
 tags:
   - technology/security
 title: Equifax paid a $425M settlement for an avoidable hack
-url_features: false
 shortTitle:
 ai: human-written
 ai_note:
+draft:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+excludeSearch:
+unlisted:
 ---
 In the fall of 2017, Equifax announced they were hacked. It was the most extensive data breach in history. More than 200 million customer records were stolen.  
 

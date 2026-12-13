@@ -9,6 +9,14 @@ title: The Clean Coder
 shortTitle:
 ai: human-written
 ai_note:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
                
 *The Clean Coder: A Code of Conduct for Professional Programmers*, by Robert C. Martin. Prentice Hall Pearson Education, 2011.

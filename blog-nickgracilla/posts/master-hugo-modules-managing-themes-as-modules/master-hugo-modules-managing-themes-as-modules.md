@@ -2,17 +2,21 @@
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/
 date: 2020-04-19T05:00:00Z
 description: ""
-mermaid: false
 tags:
   - technology/website-development
   - technology/hugo
 title: "Master Hugo modules: managing themes as modules"
 toc: true
-url-features: true
-use-cover-image: false
 shortTitle:
 ai: human-written
 ai_note:
+draft:
+cover:
+coverFocus:
+favorite:
+noindex:
+excludeSearch:
+unlisted:
 ---
 When I first encountered Hugo modules, I didn’t really understand their value. As I worked on more and more Hugo projects, I started to feel the pain of typical git submodules. I started to read, and re-read documentation both at Hugo and Go, trying to wrap my mind around modules. I also read lots of questions, problems, and approaches in the Hugo Discourse space. Thanks to a lot of experimentation and tests, and time, they became clear to me—and very, very elegant. I decided to write out what I’ve learned in a series of articles, in part to thank the Hugo community, and in part to clarify my thinking.
 

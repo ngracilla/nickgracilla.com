@@ -9,6 +9,13 @@ title: "1493: Uncovering the New World Columbus Created"
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
   _1493: Uncovering the New World Columbus Created_, by Charles C. Mann
 

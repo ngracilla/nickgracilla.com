@@ -5,13 +5,17 @@ tags:
   - work/user-experience
 date: 2026-07-24
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 ![](termination.jpeg)
 

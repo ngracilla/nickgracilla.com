@@ -5,13 +5,17 @@ tags:
   - work/knowledge-management
 date: 2025-05-31
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 [Bases](https://help.obsidian.md/bases) is a new core plugin for Obsidian that turns a any set of notes into a powerful database. It's just been released in beta and already shows amazing promise. Imagine a local version of Notion, or Airtable, except no internet connection is required, everything is offline, and all your data are in a plain text, easy-to-edit format. 
 

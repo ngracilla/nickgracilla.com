@@ -8,6 +8,14 @@ title: Indelible City
 shortTitle:
 ai: human-written
 ai_note:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 *Indelible City*, by Luisa Lim. Riverhead Books, New York, 2022.

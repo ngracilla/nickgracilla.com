@@ -5,13 +5,17 @@ tags:
   - technology/AI
 date: 2026-12-11
 draft: false
-image:
-layout:
 ai: ai-edited
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 This is a first of a series of one-on-one conversations about AI, hosted by [SEI Chicago](https://www.sei.com/locations/chicago/), a national management and technology consulting firm working across the AI landscape. In this kickoff discussion, [Nick Gracilla](https://www.linkedin.com/in/nicholasgracilla/) and [Brad Jaehn](https://www.linkedin.com/in/bradjaehn/) discuss how AI is transforming the way consultants deliver work, and how AI is impacting our clients' business challenges.
 

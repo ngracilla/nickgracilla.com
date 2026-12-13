@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: venice.jpg
 date: 2024-12-13T13:48:03.100Z
 description: My ever-evolving list of Venice favorites and recommendations
@@ -11,6 +10,13 @@ title: Venice Trip Notes
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 My ever-evolving list of Venice favorites and recommendations, last updated 10/25/2024.

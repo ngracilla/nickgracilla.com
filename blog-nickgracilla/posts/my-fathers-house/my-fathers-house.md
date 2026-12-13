@@ -1,5 +1,4 @@
 ---
-categories: ""
 cover: ""
 date: 2023-03-29T22:50:59.806Z
 description: The story of the Catholic resistance to Nazism.
@@ -10,6 +9,13 @@ title: My Father's House
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 *My Father's House*, by Joseph O'Connor. Europa Editions, New York, 2023.

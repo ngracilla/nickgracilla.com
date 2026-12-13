@@ -2,7 +2,6 @@
 canonical: https://www.hugofordevelopers.com/articles/master-hugo-modules-rapidly-develop-modules-locally/
 date: 2020-06-09T05:00:00Z
 description: With a simple configuration change, it's easy to develop modules locally, without a lot of git pulls and pushes
-mermaid: false
 tags:
   - technology/website-development
   - technology/hugo
@@ -11,6 +10,13 @@ toc: true
 shortTitle:
 ai: human-written
 ai_note:
+draft:
+cover:
+coverFocus:
+favorite:
+noindex:
+excludeSearch:
+unlisted:
 ---
 > This is the third of a series of articles on Hugo’s Modules. The first, [Managing Themes as Modules](https://www.hugofordevelopers.com/articles/master-hugo-modules-managing-themes-as-modules/), introduces modules and how to use them. The second, [Handle Content or Assets as Modules](https://www.hugofordevelopers.com/articles/master-hugo-modules-handle-content-or-assets-as-modules/), discusses handling external content libraries as modules.
 

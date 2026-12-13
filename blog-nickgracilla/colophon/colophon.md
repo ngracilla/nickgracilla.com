@@ -10,6 +10,11 @@ ai: ai-written
 ai_note:
 excludeSearch: true
 unlisted: true
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 Here's what goes into this site: the tools, techniques and design I use to make it.
 

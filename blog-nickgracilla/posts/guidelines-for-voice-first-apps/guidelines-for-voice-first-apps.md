@@ -9,6 +9,14 @@ title: Guidelines for voice-first apps
 shortTitle:
 ai: human-written
 ai_note:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 Smart devices are everywhere — and interacting with them via voice is becoming common. Here are 4 guidelines for designing great voice-first apps.
 

@@ -10,6 +10,11 @@ ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 ## Hello there.
 

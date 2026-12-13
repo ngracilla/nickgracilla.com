@@ -5,14 +5,17 @@ tags:
   - technology/AI
 date: 2025-02-22
 draft: false
-image: 
-layout: 
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
-math: "true"
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 I am upskilling on AI and machine learning on [Datacamp](https://www.datacamp.com), a learning platform for data, analytics, and AI skills. These notes help me to understand and remember what I'm learning. 
 ## Machine Learning

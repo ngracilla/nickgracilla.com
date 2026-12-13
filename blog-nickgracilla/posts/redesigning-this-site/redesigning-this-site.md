@@ -13,6 +13,11 @@ ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 I recently moved this site from Hugo to Astro. The move kept the old look on purpose: change the engine first, then the paint. Now it's time for the paint.
 

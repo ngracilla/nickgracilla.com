@@ -1,22 +1,21 @@
 ---
-advanced_seo: false
-aliases: 
 canonical: ""
 date: 2022-02-08T04:41:07Z
 description: The application architecture of legacy CMSes creates challenges.
-featured_image: /v1644295325/IMG_5111_2.jpg
-highlight: true
-image_caption: The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019.
 noindex: false
-overline: Explain the web
-seo_title: ""
 tags:
   - technology/website-development
 title: What is a legacy content management system?
-url_features: false
 shortTitle:
 ai: human-written
 ai_note:
+cover: IMG_5111_2.jpg
+draft:
+coverFocus:
+favorite:
+toc:
+excludeSearch:
+unlisted:
 ---
 > _Explain it to me like I’m 5 (ELI5) is an article series where I apply the_ [_Feynman Technique_](https://sahilbloom.substack.com/p/the-feynman-technique) _to explain technical topics in web and web application development from first principles: clear, simple, and hype-free._
 

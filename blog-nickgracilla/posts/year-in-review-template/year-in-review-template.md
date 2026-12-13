@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: img-5045.jpg
 date: 2023-12-16T16:50:59.987Z
 description: "Growth happens through reflection and change: here's my year-end template to guide my annual retrospective."
@@ -10,6 +9,13 @@ title: Year in Review Template
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 This is a personal annual retrospective. It is designed as an exercise, which you might work through over several days or weeks at the end of the year. By doing this work, you'll gain insights that can guide your year to come. Be open, mindful, and gentle — but also honest and rigorous.

@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: ""
 date: 2025-01-26T23:50:19.614Z
 description: The Qingping is small, affordable, and just works.
@@ -10,6 +9,13 @@ title: Air quality monitor for smart homes
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 This fall — thanks to some allergy issues — I spiraled out on a research topic of assessing my home air quality. And now, this winter's LA fires has many more people talking about air quality in general. Thanks to, ah, science, there's no need to guess: there are dozens if not hundreds of air quality monitors available on the market.

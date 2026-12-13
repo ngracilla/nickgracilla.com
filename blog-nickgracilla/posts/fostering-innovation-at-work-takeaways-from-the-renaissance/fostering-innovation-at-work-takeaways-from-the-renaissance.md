@@ -1,6 +1,5 @@
 ---
 favorite: 2
-categories: ""
 cover: florence-rooftops.jpg
 date: 2023-03-04T19:15:17.896Z
 description: How did the Medicis lead Florence to be the center of innovation?
@@ -11,6 +10,12 @@ title: "Fostering innovation at work: fresh takeaways inspired from the Italian 
 shortTitle: Renaissance inspired innovation
 ai: human-written
 ai_note:
+coverFocus:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 700 years ago, the Medici family led Florence into a burst of prosperity and creativity that sparked the Renaissance. It was a revolution of innovation that swept the globe and established modern western civilization. The Renaissance transformed architecture, engineering, and mathematics. It gave birth to the scientific method, established modern-day bookkeeping, and created the concept of capital. It even transformed how we understand ourselves, from the relgious paradigm of the medieval age to contemporary humanism.
 

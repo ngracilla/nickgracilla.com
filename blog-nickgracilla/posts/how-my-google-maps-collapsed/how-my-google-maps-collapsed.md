@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: googlemaps.png
 date: 2023-08-17T13:11:14.860Z
 description: Google Maps is really an ad network. It should be a temporary stopping point for personal mapping information. It can change or go away at any time.
@@ -10,6 +9,13 @@ title: How my Google Maps collapsed
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 Google Maps is terrific. 
 

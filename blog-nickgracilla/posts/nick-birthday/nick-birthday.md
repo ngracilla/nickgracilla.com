@@ -9,6 +9,13 @@ tags:
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 > **Anni, amori e bicchieri di vino, nun se contano mai. — Years, lovers, and glasses of wine: these things must not be counted**.
 

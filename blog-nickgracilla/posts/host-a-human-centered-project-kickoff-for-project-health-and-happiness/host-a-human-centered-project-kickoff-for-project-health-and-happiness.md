@@ -5,13 +5,17 @@ tags:
   - work/project-management
 date: 2025-03-05
 draft: false
-image: 
-layout: 
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 When a project kickoff starts with a focus on requirements, dates, technical specifications and “deliverables,” I get uneasy. Such a technical jump in may work if a team already knows each other well and has an established process in place—so well they walk each other’s dogs at lunch. So, _really knows each other well_. 
 

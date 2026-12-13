@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: carmo-convent.jpg
 date: 2022-08-19T19:52:29.914Z
 description: Deliver value by breaking it down.
@@ -11,6 +10,13 @@ title: "Launch in two weeks: thoughts on agile Minimum Marketable Features"
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 >A Minimum Marketable Feature is a small, self-contained feature that can be developed quickly, and delivers significant value to the user.

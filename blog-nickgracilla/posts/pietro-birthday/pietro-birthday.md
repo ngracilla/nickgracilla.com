@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: pietro-tuscany.jpg
 date: 2024-02-05T19:14:23.454Z
 description: ""
@@ -12,6 +11,11 @@ tags:
 title: Pietro's Birthday Party in Tuscany
 unlisted: true
 shortTitle:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 *Updated Friday, March 15th. Welcome!*
 

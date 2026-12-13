@@ -10,6 +10,11 @@ ai: ai-written
 ai_note:
 excludeSearch: true
 unlisted: true
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 This page shows what the site can do, in its own fonts and colors. It is in four parts: the design, writing in standard Markdown, the extras beyond it, and the properties of a note. Examples are followed by the Markdown that produces them, so it doubles as a how-to for writing in Obsidian. Switch between light and dark with the toggle at the top to check both.
 

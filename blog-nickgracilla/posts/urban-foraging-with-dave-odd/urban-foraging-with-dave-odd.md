@@ -7,13 +7,17 @@ tags:
   - food/culinary
 date: 2025-09-28
 draft: false
-image: ./odd-foraging.jpeg
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 
 ![](odd-foraging.jpeg)

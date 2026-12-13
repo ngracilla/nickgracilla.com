@@ -9,6 +9,13 @@ title: Document Notion databases With ER models in Mermaid
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 Everyone's favorite "no-code" tool, Notion, can get surprisingly complex. To understand a template, users have to click on relations, rollups, and formulae, just to get the big picture of how things relate. There's a better way. We can create a visual diagram showing all the tables, relationships, and calculations and maintain it with Notion.

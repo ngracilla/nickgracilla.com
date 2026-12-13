@@ -2,17 +2,20 @@
 date: 2019-03-26
 description: Everyone—business owners and product managers alike—should use automated site audit tools to validate and improve their websites and web applications.
 draft: false
-featured_image: ND-2020/content/articles/improve-your-website-with-these-automated-scanning-tools/gear_2.jpg
-highlight: false
-name: featured_image
-omit_header_text: true
-overline: Quality Control
 tags:
   - technology/website-development
 title: Improve your website with these automated scanning tools
 shortTitle:
 ai: human-written
 ai_note:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 

@@ -1,6 +1,5 @@
 ---
 favorite: 4
-categories:
 cover: asarum-canadense-4.jpg
 date: 2023-09-08
 description: Once established, native plants thrive without much attention.
@@ -11,6 +10,12 @@ title: Native plantings for Chicago urban parkways
 shortTitle: Native plants for urban parkways
 ai: human-written
 ai_note:
+coverFocus:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 Urban parkways: that often neglected strip of greenspace, positioned between street and sidewalk. When I first moved to Chicago I was scolded by a friend "Don't walk there! That's the dogs' toilet!" and he's not wrong. But a parkway can also be much more than that. A new urban greening movement is bringing attention to parkways, rethinking them from hazzard to benefit — or even to beautiful — through native plant landscaping.

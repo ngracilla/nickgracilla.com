@@ -11,6 +11,10 @@ ai_note:
 excludeSearch: false
 unlisted: false
 toc: false
+coverFocus:
+favorite:
+canonical:
+noindex:
 ---
 
 ## Nicholas Gracilla

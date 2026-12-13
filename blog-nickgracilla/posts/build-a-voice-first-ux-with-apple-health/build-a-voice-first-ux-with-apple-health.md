@@ -1,25 +1,21 @@
 ---
-advanced_seo: true
-aliases: 
 canonical: ""
-caption: ""
 date: 2021-03-09T15:14:38Z
 description: When designing a voice-first experience, developers must create guard rails around all the many unexpected edge cases.
-feature_image: /v1615304317/temp-cover.jpg
-featured_image: /v1615304317/temp-cover.jpg
-highlight: true
-image: /v1615304317/temp-cover.jpg
-image_caption: ""
 noindex: false
-overline: Voice Design
-seo_title: ""
 tags:
   - work/user-experience
 title: Build a voice-first UX with Shortcuts and Apple Health
-url_features: false
 shortTitle:
 ai: human-written
 ai_note:
+cover: temp-cover.jpg
+draft:
+coverFocus:
+favorite:
+toc:
+excludeSearch:
+unlisted:
 ---
 (Not interested in voice-first software development?  Skip the development story and [download the Temperature Shortcut app right away](#get-the-shortcut).)
 

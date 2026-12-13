@@ -11,6 +11,13 @@ title: How I built a Kanban writing status system inside Ulysses
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 ## The challenge: where’s that draft?
 

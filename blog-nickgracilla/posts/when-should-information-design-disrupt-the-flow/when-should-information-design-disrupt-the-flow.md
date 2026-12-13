@@ -1,21 +1,21 @@
 ---
-advanced_seo: true
-aliases: 
 canonical: ""
 date: 2021-04-02T19:46:19Z
 description: Normally, we should always present information in easily consumable ways. But sometimes, you've got to stop the train. See when disruptive design helps users, and how.
-featured_image: /v1617392872/20210402-info-design-disrupt.jpg
-highlight: true
-image_caption: ""
 noindex: false
-seo_title: ""
 tags:
   - work/user-experience
 title: When should information design disrupt the flow?
-url_features: false
 shortTitle:
 ai: human-written
 ai_note:
+cover: 20210402-info-design-disrupt.jpg
+draft:
+coverFocus:
+favorite:
+toc:
+excludeSearch:
+unlisted:
 ---
 Sometimes information design needs to stop the train, interrupt thinking, and disrupt the flow. The usual job of information design is the art and science of presenting information in usable, easily consumable ways. In disrupting this, I don't mean flashing text or modal popups — I mean presenting information in an unexpected way, one that catches the brain's attention as "that's odd, needs closer attention," and interrupts the standard behavior path.
 

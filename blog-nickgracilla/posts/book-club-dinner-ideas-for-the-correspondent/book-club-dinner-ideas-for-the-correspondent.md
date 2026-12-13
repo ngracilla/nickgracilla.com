@@ -5,13 +5,17 @@ tags:
   - food/culinary
 date: 2026-04-27
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+cover:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
 ---
 *The Correspondent* has been a wildly popular book, and it seems like everyone in my circles is in the midst of it, from running crew to work colleagues. My book club rotates homes, a light supper, and many bottles of wine, and this round came to me. As a culinary nerd, I wanted to mull over an interesting menu.
 

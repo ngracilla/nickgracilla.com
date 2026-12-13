@@ -8,13 +8,14 @@ tags:
   - garden/gardening
 date: 2026-07-10
 draft: false
-image:
-layout:
 ai: human-written
 ai_note:
 excludeSearch: false
 unlisted: false
 shortTitle:
+toc:
+canonical:
+noindex:
 ---
 *Hamnet*, directed by Chloé Zhao and starring Paul Mescal and Jessie Buckley as Will and Agnes, was my introduction to the nine herb charm in ancient Anglo-Saxon traditions. It is a healing practice and symbolic thread throughout the film, foundational to the tragedy as well as Agnes’ return from the hell of grief to the hope of the living as she, and the audience, embrace the dying Hamlet. 
 

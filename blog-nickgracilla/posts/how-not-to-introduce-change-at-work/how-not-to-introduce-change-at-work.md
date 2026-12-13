@@ -1,5 +1,4 @@
 ---
-categories: 
 cover: img-5510.jpg
 date: 2023-05-19T20:48:12.659Z
 description: Change is hard. Don't be Carmy.
@@ -10,6 +9,13 @@ title: How not to introduce change at work
 shortTitle:
 ai: human-written
 ai_note:
+coverFocus:
+favorite:
+toc:
+canonical:
+noindex:
+excludeSearch:
+unlisted:
 ---
 
 ***Carmy**: Old school brigade. You run it.*

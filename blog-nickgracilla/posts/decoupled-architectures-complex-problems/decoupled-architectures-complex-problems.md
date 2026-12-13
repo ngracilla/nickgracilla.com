@@ -1,23 +1,22 @@
 ---
-advanced_seo: true
-aliases: 
 canonical: ""
 date: 2021-10-11T19:46:19Z
 description: If you hang around technology folks long enough, you'll eventually hear about headless, which makes me think of chickens. In fact, it's an architecture design pattern that helps businesses handle new problems.
-featured_image: /v1635433362/DSC_0144.jpg
-highlight: false
-image_caption: ""
 noindex: false
-overline: Strategy
-seo_title: ""
 tags:
   - technology/website-development
   - work/product-management
 title: How decoupled architectures help manage complex business problems
-url_features: false
 shortTitle:
 ai: human-written
 ai_note:
+cover: DSC_0144.jpg
+draft:
+coverFocus:
+favorite:
+toc:
+excludeSearch:
+unlisted:
 ---
 A hallmark of modern websites and web applications is a _decoupled architecture,_ sometimes called “headless.” Let's see what that means and unpack the value it brings. 
 
