@@ -1,10 +1,13 @@
 ---
+import type { ImageMetadata } from 'astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { excerpt, formatShortDate, hasMath } from '../lib/content/format.ts';
+import { socialName } from '../lib/content/social.ts';
 import { lastUpdated } from '../lib/content/updated.ts';
 import { site } from '../site/site.config.ts';
 import AiBadge from '../theme/components/AiBadge.astro';
 import Enhancements from '../theme/components/Enhancements.astro';
+import IntroCard from '../theme/components/IntroCard.astro';
 import TocInline from '../theme/components/TocInline.astro';
 import Base from '../theme/layouts/Base.astro';
 import WithToc from '../theme/layouts/WithToc.astro';
@@ -17,6 +20,7 @@ export async function getStaticPaths() {
 const { page } = Astro.props as { page: CollectionEntry<'pages'> };
 const { Content, headings } = await render(page);
 const updated = (page.filePath ? lastUpdated(page.filePath) : undefined) ?? page.data.date;
+const photo = typeof page.data.photo === 'object' ? (page.data.photo as ImageMetadata) : undefined;
 ---
 
 <Base
@@ -32,6 +36,7 @@ const updated = (page.filePath ? lastUpdated(page.filePath) : undefined) ?? page
 		<h1 class="page-title">{page.data.title}</h1>
 		{updated && <p class="meta">Updated <time datetime={updated.toISOString()}>{formatShortDate(updated)}</time></p>}
 		{page.data.ai && <AiBadge level={page.data.ai} note={page.data.ai_note} />}
+		{page.id === 'about' && <IntroCard photo={photo} name={site.author} intro={page.data.description} links={page.data.socialLinks.map((href) => ({ label: socialName(href), href }))} />}
 		{page.data.toc && <TocInline headings={headings} />}
 		<div class="content"><Content /></div>
 	</article>

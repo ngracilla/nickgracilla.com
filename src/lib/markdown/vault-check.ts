@@ -169,7 +169,7 @@ export function tagWarnings(vaultDir: string): Problem[] {
 /** Notes with a property the site does not use, or without one it does. This only warns. */
 export function propertyWarnings(vaultDir: string): Problem[] {
 	return listNotes(vaultDir).notes.flatMap((note) => {
-		const kind = note.startsWith('home/') ? 'home' : note.startsWith('signoff/') ? 'signoff' : 'note';
+		const kind = note.startsWith('home/') ? 'home' : note.startsWith('about/') ? 'about' : note.startsWith('signoff/') ? 'signoff' : 'note';
 		return propertyProblems(readNote(vaultDir, note).data, kind).map((message) => ({ note, message }));
 	});
 }

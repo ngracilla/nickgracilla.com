@@ -1,0 +1,38 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import type { Link } from '../config.ts';
+
+interface Props {
+	photo?: ImageMetadata;
+	name: string;
+	intro?: string;
+	links: Link[];
+}
+
+const { photo, name, intro, links } = Astro.props;
+---
+
+<div class="intro-card">
+	{/* Shown at 192px (12rem); the build also makes the 2x copy for sharp screens. */}
+	{photo && <Image src={photo} alt={name} width={192} height={192} loading="eager" />}
+	<div>
+		<p class="name">{name}</p>
+		{intro && <p class="line">{intro}</p>}
+		<ul>
+			{links.map(({ label, href }) => <li><a href={href} rel="me">{label}</a></li>)}
+		</ul>
+	</div>
+</div>
+
+<style>
+	.intro-card { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin: 1.25rem 0 1.75rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+	.intro-card > div { flex: 1 1 12rem; }
+	/* The contents list brings its own lines. */
+	.intro-card:has(+ :global(details)) { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+	img { flex: none; width: 12rem; height: 12rem; object-fit: cover; border-radius: 50%; border: 4px solid var(--card); outline: 1px solid var(--border); }
+	p { margin: 0; }
+	.name { font-family: var(--font-heading); font-size: 1.35rem; color: var(--title); }
+	.line { color: var(--text-soft); }
+	ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; margin: 0.5rem 0 0; padding: 0; }
+</style>

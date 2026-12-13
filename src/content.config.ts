@@ -19,6 +19,12 @@ const tags = z
 	.nullish()
 	.transform((v) => [v ?? []].flat().filter((t): t is string => Boolean(t)));
 
+// Web addresses, one per list item; blank items are dropped.
+const links = z
+	.array(z.union([z.url({ protocol: /^https?$/, error: 'socialLinks takes web addresses, such as https://github.com/name' }), z.null()]))
+	.nullish()
+	.transform((v) => (v ?? []).filter((url): url is string => Boolean(url)));
+
 // A cover is a file beside the note (`photo.jpg`), which Astro finds and sizes. Obsidian may write it without a
 // leading ./ . Anything else (a site path or a web address) is parsed as text so the build check can say what to fix.
 const localCover = (v: unknown) =>
@@ -60,8 +66,8 @@ const posts = defineCollection({
 
 const pages = defineCollection({
 	loader: glob({ base: VAULT, pattern: `{${PAGE_NAMES.join(',')}}/*.md`, generateId: ({ entry }) => entry.split('/')[0] }),
-	// A page's `date` is shown only if git has no date for the note.
-	schema: ({ image }) => note(image).extend({ date: z.preprocess((v) => v ?? undefined, z.coerce.date().optional()) }),
+	// A page's `date` is shown only if git has no date for the note. `photo` and `socialLinks` are the About page's card.
+	schema: ({ image }) => note(image).extend({ date: z.preprocess((v) => v ?? undefined, z.coerce.date().optional()), photo: cover(image), socialLinks: links }),
 });
 
 // Pieces shown inside other pages: the home page's introduction and the sign-off.

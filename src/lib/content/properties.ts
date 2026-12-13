@@ -15,9 +15,9 @@ const OBSIDIAN = ['aliases', 'cssclasses'];
 
 const blank = (value: unknown) => value === null || value === '' || (Array.isArray(value) && value.length === 0);
 
-/** What is wrong with a note's properties, if anything. The home page also has a `photo`. */
-export function propertyProblems(data: Record<string, unknown>, kind: 'note' | 'home' | 'signoff' = 'note'): string[] {
-	const required: readonly string[] = { note: NOTE_PROPERTIES, home: [...NOTE_PROPERTIES, 'photo'], signoff: [] }[kind];
+/** What is wrong with a note's properties, if anything. The home and About pages also have a `photo`, and About has `socialLinks`. */
+export function propertyProblems(data: Record<string, unknown>, kind: 'note' | 'home' | 'about' | 'signoff' = 'note'): string[] {
+	const required: readonly string[] = { note: NOTE_PROPERTIES, home: [...NOTE_PROPERTIES, 'photo'], about: [...NOTE_PROPERTIES, 'photo', 'socialLinks'], signoff: [] }[kind];
 	const allowed: readonly string[] = kind === 'signoff' ? SIGNOFF_PROPERTIES : required;
 	const unused = Object.keys(data)
 		.filter((key) => !allowed.includes(key) && !(OBSIDIAN.includes(key) && !blank(data[key])))
