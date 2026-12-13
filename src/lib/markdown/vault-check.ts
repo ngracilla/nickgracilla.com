@@ -6,6 +6,7 @@ import { load } from 'js-yaml';
 import { markdownToMdast } from 'satteri';
 import { AI_LEVELS, isUnknownAi } from '../content/ai.ts';
 import { tagProblems } from '../content/tags.ts';
+import { colorProblems, readPalette, TOKENS } from './palette.ts';
 import { decodeReference, isRelativeReference, PAGE_NAMES, resolveNoteLink } from './references.ts';
 import { stepsProblems } from './steps-syntax.ts';
 
@@ -20,12 +21,15 @@ export interface VaultCheckOptions {
 	publicDir: string;
 	/** Production builds skip drafts and reject links to them. */
 	production: boolean;
+	/** The stylesheet that `colors` blocks draw from. */
+	tokens?: string;
 }
 
 interface MdNode {
 	type: string;
 	url?: string;
 	value?: string;
+	lang?: string | null;
 	children?: MdNode[];
 }
 
@@ -91,6 +95,8 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 	const { notes, problems } = listNotes(vaultDir);
 	const exists = (vaultPath: string) => existsSync(join(vaultDir, vaultPath));
 	const isDraft = (path: string) => readNote(vaultDir, path).data.draft === true;
+	const tokens = options.tokens ?? TOKENS;
+	const palette = readPalette(existsSync(tokens) ? readFileSync(tokens, 'utf8') : '');
 
 	for (const path of notes) {
 		const { source, tree, data } = readNote(vaultDir, path);
@@ -119,6 +125,9 @@ export function checkVault(vaultDir: string, options: VaultCheckOptions): Proble
 		for (const message of stepsProblems(source)) report(message);
 
 		walk(tree, (node) => {
+			if (node.type === 'code' && node.lang === 'colors') {
+				for (const message of colorProblems(node.value ?? '', palette)) report(message);
+			}
 			if (node.type === 'html' && node.value) {
 				for (const m of node.value.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)) checkImage(m[1]);
 				return;

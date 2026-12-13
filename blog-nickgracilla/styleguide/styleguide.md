@@ -11,40 +11,153 @@ ai_note:
 excludeSearch: true
 unlisted: true
 ---
-This page shows what the site can do, in its own fonts and colors. Each example is followed by the Markdown that produces it, so it doubles as a how-to for writing in Obsidian. Switch between light and dark with the toggle at the top to check both.
+This page shows what the site can do, in its own fonts and colors. It is in four parts: the design, writing in standard Markdown, the extras beyond it, and the properties of a note. Examples are followed by the Markdown that produces them, so it doubles as a how-to for writing in Obsidian. Switch between light and dark with the toggle at the top to check both.
 
-The page title is the first-level heading. Sections like the ones below are second-level headings.
+## Design
 
-## Headings
+### Typefaces
 
-Headings give a page its outline. The page title is level one and each section is level two, so inside a section you'll use levels three to six.
+The site serves its own fonts, so readers contact no font service.
 
-### Third-level heading, with a [link](https://example.com)
+| Typeface | Used for | Designer |
+| --- | --- | --- |
+| Fraunces | Headings | Undercase Type |
+| Source Serif 4 | Body text | Frank Grießhammer |
+| JetBrains Mono | Code | JetBrains |
 
-Third-level headings divide a section into topics.
+Fraunces is a warm, soft serif with character, for display. Source Serif 4 stays quiet through long reading. JetBrains Mono keeps similar characters, such as 1, l and I, easy to tell apart. The colophon tells [the story of each face and the type scale](../colophon/colophon.md#Typography).
 
-#### Fourth-level heading
+### Colors
 
-Fourth-level headings divide a topic.
+The site has two palettes, Prairie by day and Embers by night. Each color is shown in both, with its value and what it is for. A color that is worked out from others shows its formula. The words come from this note, and the swatches from the site's stylesheet.
 
-##### Fifth-level heading
+#### Page background
 
-###### Sixth-level heading
+Every page sits on two layers.
+
+1. **The base** is one solid color, `--bg`.
+2. **The wash** is three soft round patches of color over the base: one upper left, one upper right and one lower middle. Each fades to nothing at its edge, so they blend into the page and into each other.
+
+The wash sits behind everything and stays put while you scroll. It drifts, turns and swells very slowly, then eases back the way it came. It is drawn larger than the screen, so its edges never show. It holds still if your device asks for less motion, and it is left off printed pages. It is stronger by night than by day, so that it can be seen against the dark base.
+
+What sits on top changes how much of it shows:
+
+- **Text** sits straight on it. Tests check that body text, quieter text and links stay readable where each patch is strongest.
+- **Cards, callouts and code** have solid backgrounds, which cover it.
+- **The header bar** is mostly the page color and blurs what is behind it, so the wash shows through faintly.
+
+The three patches:
+
+```colors
+--glow-1: Upper left
+--glow-2: Upper right
+--glow-3: Lower middle
+```
+
+#### Surfaces and text
+
+```colors
+--bg: The page
+--card: Cards, callouts and dialogs
+--bg-soft: Code, form fields and small buttons
+--border: Rules and outlines
+--text: Body text
+--text-soft: Quieter text: quotes, navigation, footer, captions
+--text-faint: Dates, tags and other small details
+--title: Titles and headings
+--nav-bg: The header bar, which lets the page show through
+```
+
+#### Accents
+
+```colors
+--link: Links, section labels and the mark
+--sage: The AI label's meter
+```
+
+#### Callout colors
+
+The tip and icon callouts use the link color.
+
+```colors
+--callout-note: Note
+--callout-warning: Warning
+--callout-caution: Caution
+--callout-important: Important
+```
+
+#### Syntax colors
+
+```colors
+--astro-code-foreground: Plain code
+--astro-code-background: Behind code blocks
+--astro-code-token-keyword: Keywords
+--astro-code-token-function: Function names
+--astro-code-token-string: Strings
+--astro-code-token-string-expression: Strings inside expressions
+--astro-code-token-constant: Constants
+--astro-code-token-parameter: Parameters
+--astro-code-token-comment: Comments
+--astro-code-token-punctuation: Punctuation
+--astro-code-token-link: Links in code
+```
+
+#### Score rings
+
+Used on the statistics page.
+
+```colors
+--good: A score of 90 or more
+--ok: A score of 50 to 89
+--bad: A score below 50
+```
+
+A block lists one color a line, as its name in the stylesheet and what it is for:
+
+````markdown
+```colors
+--link: Links, section labels and the mark
+--sage: The AI label's meter
+```
+````
+
+## Writing
+
+### Headings
+
+Headings give a page its outline. The page title above is level one, and levels two to six are shown here. These examples are left out of the table of contents.
+
+<h2>Second-level heading</h2>
+
+Second-level headings divide a page into its main parts.
+
+<h3>Third-level heading, with a <a href="https://example.com">link</a></h3>
+
+Third-level headings divide a part into sections.
+
+<h4>Fourth-level heading</h4>
+
+Fourth-level headings divide a section into topics.
+
+<h5>Fifth-level heading</h5>
+
+<h6>Sixth-level heading</h6>
 
 Headings that are long enough to wrap onto several lines should still read as one heading, with comfortable space around them when they fall right after another heading.
 
-### A third-level heading that is long enough to wrap onto more than one line on a phone, to check its spacing
+<h3>A third-level heading that is long enough to wrap onto more than one line on a phone, to check its spacing</h3>
 
-#### A fourth-level heading that is also long enough to wrap onto more than one line on a phone
+<h4>A fourth-level heading that is also long enough to wrap onto more than one line on a phone</h4>
 
 ```markdown
+## Second-level heading
 ### Third-level heading
 #### Fourth-level heading
 ##### Fifth-level heading
 ###### Sixth-level heading
 ```
 
-## Text
+### Text and links
 
 Plain paragraphs are set in the body face at a comfortable measure. You can make text **bold** for strong importance, *italic* for emphasis or a title, and write `inline code` for commands and names. A [link to another site](https://example.com) is colored and underlined, and a [link to another note](../colophon/colophon.md) is written as a relative path to the note, which the build turns into the page's address.
 
@@ -53,32 +166,7 @@ Plain paragraphs are set in the body face at a comfortable measure. You can make
 A [link to another site](https://example.com) and a [link to another note](../colophon/colophon.md).
 ```
 
-### Footnotes
-
-A footnote marks a source or an aside[^source]. Another one can follow[^aside].
-
-[^source]: Footnotes collect at the bottom of the page and link back to where they were mentioned.
-[^aside]: They can hold more than a citation.
-
-```markdown
-A footnote marks a source or an aside[^source].
-
-[^source]: The note itself goes anywhere in the file, and appears at the bottom.
-```
-
-### Rules
-
-A horizontal rule marks a break, such as a change of scene or a new topic within a section.
-
-***
-
-The text above and below the line is separated by it.
-
-```markdown
-***
-```
-
-## Lists
+### Lists
 
 1. An ordered list numbers its items.
 2. This item has a nested list:
@@ -102,7 +190,7 @@ The text above and below the line is separated by it.
   - A nested bullet.
 ```
 
-## Quotes
+### Quotes
 
 > Don't communicate by sharing memory, share memory by communicating.<br>
 > — <cite>Rob Pike</cite>
@@ -114,88 +202,23 @@ The text above and below the line is separated by it.
 > — <cite>Who said it</cite>
 ```
 
-## Tables
+### Tables
 
-| Typeface | Used for | Designer |
+A table needs a header row and the line of dashes beneath it.
+
+| Plant | Light | Blooms |
 | --- | --- | --- |
-| Fraunces | Headings | Undercase Type |
-| Source Serif 4 | Body text | Frank Grießhammer |
-| JetBrains Mono | Code | JetBrains |
+| Wild ginger | Shade | April |
+| Columbine | Part shade | May |
+| Prairie dropseed | Sun | August |
 
 ```markdown
-| Typeface | Used for |
+| Plant | Light |
 | --- | --- |
-| Fraunces | Headings |
+| Wild ginger | Shade |
 ```
 
-## Callouts
-
-Callouts set a point apart. There are five kinds. Add a title after the type to name it, or leave it off to use the type's name.
-
-> [!NOTE]
-> Useful information that readers should know, even when skimming.
-
-> [!TIP]
-> Helpful advice for doing something better or more easily.
-
-> [!IMPORTANT]
-> Key information readers need to reach their goal.
-
-> [!WARNING]
-> Urgent information that helps readers avoid a problem.
-
-> [!CAUTION]
-> A risk or negative outcome of an action.
-
-```markdown
-> [!NOTE]
-> Useful information that readers should know.
-
-> [!WARNING] A title of your own
-> Callouts can have their own titles.
-```
-
-### The short answer
-
-Near the top of a how-to post, give people who searched for it the answer first.
-
-> [!TIP] The short answer
-> Uninstall Homebrew, install it again, then reinstall your tools.
-
-```markdown
-> [!TIP] The short answer
-> Uninstall Homebrew, install it again, then reinstall your tools.
-```
-
-## Numbered steps
-
-Wrap third-level headings between two marker lines to number them. Obsidian hides the markers.
-
-%% steps %%
-
-### Do the first thing
-
-Each step has a heading and the text under it.
-
-### Do the second thing
-
-Steps can hold anything a post can, such as lists, code and images.
-
-%% /steps %%
-
-````markdown
-%% steps %%
-
-### Do the first thing
-
-Each step has a heading and the text under it.
-
-### Do the second thing
-
-%% /steps %%
-````
-
-## Code
+### Code
 
 Code blocks are colored from the site's palette, in light and dark, and have a copy button. Name the language after the opening fence.
 
@@ -232,7 +255,118 @@ const answer: number = 42;
 ```
 ````
 
-## Math
+### Images
+
+An image in the post's text is rounded and has space around it. Keep every picture in the post's own folder, next to the note: the site makes it a good size for each screen. A missing picture fails the build, and so does a picture anywhere else (`public/`, or on the web).
+
+![A portrait of the author, as an example image](nick-headshot.jpg)
+
+```markdown
+![Describe the picture](photo.jpg)
+```
+
+### Footnotes
+
+A footnote marks a source or an aside[^source]. Another one can follow[^aside].
+
+[^source]: Footnotes collect at the bottom of the page and link back to where they were mentioned.
+[^aside]: They can hold more than a citation.
+
+```markdown
+A footnote marks a source or an aside[^source].
+
+[^source]: The note itself goes anywhere in the file, and appears at the bottom.
+```
+
+### Rules
+
+A horizontal rule marks a break, such as a change of scene or a new topic within a section.
+
+***
+
+The text above and below the line is separated by it.
+
+```markdown
+***
+```
+
+## Extras
+
+These go beyond standard Markdown.
+
+### Callouts
+
+Callouts set a point apart. There are five kinds. Add a title after the type to name it, or leave it off to use the type's name.
+
+> [!NOTE]
+> Useful information that readers should know, even when skimming.
+
+> [!TIP]
+> Helpful advice for doing something better or more easily.
+
+> [!IMPORTANT]
+> Key information readers need to reach their goal.
+
+> [!WARNING]
+> Urgent information that helps readers avoid a problem.
+
+> [!CAUTION]
+> A risk or negative outcome of an action.
+
+```markdown
+> [!NOTE]
+> Useful information that readers should know.
+
+> [!WARNING] A title of your own
+> Callouts can have their own titles.
+```
+
+#### The short answer
+
+Near the top of a how-to post, give people who searched for it the answer first.
+
+> [!TIP] The short answer
+> Uninstall Homebrew, install it again, then reinstall your tools.
+
+```markdown
+> [!TIP] The short answer
+> Uninstall Homebrew, install it again, then reinstall your tools.
+```
+
+### Numbered steps
+
+Wrap headings between two marker lines to number them. Obsidian hides the markers.
+
+- **Third-level headings** (`###`) are numbered. Use them in a post whose steps are its main sections.
+- **Fourth-level headings** (`####`) are numbered when the block has no third-level ones. Use them when the steps belong to a third-level section, so the table of contents shows them under it.
+
+Don't mix the two as steps: if a block has any third-level heading, only those are numbered. The example below is inside a third-level section, so it uses fourth-level headings.
+
+%% steps %%
+
+#### Do the first thing
+
+Each step has a heading and the text under it.
+
+#### Do the second thing
+
+Steps can hold anything a post can, such as lists, code and images.
+
+%% /steps %%
+
+````markdown
+%% steps %%
+
+#### Do the first thing
+
+Each step has a heading and the text under it.
+
+#### Do the second thing
+
+%% /steps %%
+````
+
+### Math
 
 Math goes between double dollar signs and is typeset with KaTeX. A single dollar sign stays plain text, so prices like $5 are safe.
 
@@ -246,7 +380,7 @@ e^{i\pi} + 1 = 0
 $$
 ```
 
-## Diagrams
+### Diagrams
 
 A code block in the `mermaid` language becomes a diagram. It loads only on pages that have one.
 
@@ -264,17 +398,9 @@ flowchart LR
 ```
 ````
 
-## Images
+## Note properties
 
-An image in the post's text is rounded and has space around it. Keep every picture in the post's own folder, next to the note: the site makes it a good size for each screen. A missing picture fails the build, and so does a picture anywhere else (`public/`, or on the web).
-
-![A portrait of the author, as an example image](nick-headshot.jpg)
-
-```markdown
-![Describe the picture](photo.jpg)
-```
-
-## Page properties
+### Page properties
 
 Properties go at the top of a note, between `---` lines. Anything not listed here is ignored.
 
@@ -310,7 +436,7 @@ excludeSearch: false
 toc: false
 ```
 
-## AI labels
+### AI labels
 
 A small label under the date says how AI was involved in the words, not the pictures. It links to the [AI disclosure](../ai/ai.md). This page's label is under its title. Read from the top; the first level that's true is the one to use.
 

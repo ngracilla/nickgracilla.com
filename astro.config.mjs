@@ -2,6 +2,8 @@
 import { satteri } from '@astrojs/markdown-satteri';
 import { defineConfig } from 'astro/config';
 import { callouts } from './src/lib/markdown/callouts.ts';
+import { colors } from './src/lib/markdown/colors.ts';
+import { TOKENS } from './src/lib/markdown/palette.ts';
 import { diagramsAndMath } from './src/lib/markdown/diagrams-and-math.ts';
 import { noteLinks } from './src/lib/markdown/note-links.ts';
 import { steps } from './src/lib/markdown/steps.ts';
@@ -23,7 +25,7 @@ export default defineConfig({
 	markdown: {
 		processor: satteri({
 			features: { math: { singleDollarTextMath: false } },
-			mdastPlugins: [noteLinks('blog-nickgracilla'), callouts, steps, diagramsAndMath],
+			mdastPlugins: [noteLinks('blog-nickgracilla'), callouts, steps, diagramsAndMath, colors(TOKENS)],
 		}),
 		// Code is colored from the theme's tokens (--astro-code-*), in light and dark.
 		shikiConfig: { theme: 'css-variables' },

@@ -35,6 +35,7 @@ export const contentFeatures: Feature[] = [
 	{ name: 'Footnote', marker: '[^' },
 	{ name: 'Math', marker: '$$' },
 	{ name: 'Diagram', marker: 'mermaid' },
+	{ name: 'Color swatches', marker: '```colors' },
 	{ name: 'Code: TypeScript', marker: '```ts' },
 	{ name: 'Code: YAML', marker: '```yaml' },
 	{ name: 'Code: shell', marker: '```bash' },

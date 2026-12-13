@@ -32,6 +32,11 @@
 	--callout-caution: #a3361f;
 	--callout-important: #7a4b7a;
 
+	/* Score rings on the statistics page. */
+	--good: #1a7f4b;
+	--ok: #a85d00;
+	--bad: #b3261e;
+
 	/* Titles are softened: warmed toward the accent, then faded into the page. */
 	--title: color-mix(in srgb, var(--bg) 10%, color-mix(in srgb, var(--link) 35%, var(--text)));
 	--title-weight: 525;
@@ -78,5 +83,9 @@
 	--callout-warning: #e5c07b;
 	--callout-caution: #ef9a85;
 	--callout-important: #d6a3d6;
+
+	--good: #5cc58a;
+	--ok: #e0a04a;
+	--bad: #ef7b72;
 	color-scheme: dark;
 }

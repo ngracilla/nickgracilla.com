@@ -73,7 +73,8 @@ Anything else is ignored.
 
 - **Math:** between `$$`. Single dollar signs are left as text.
 - **Diagrams:** a `mermaid` code block.
-- **Numbered steps:** wrap `###` headings in these markers, each on its own line with a blank line around it. Obsidian hides them.
+- **Color swatches:** a `colors` code block, one color a line as `--name: what it is for`. Swatches and values for light and dark come from `src/theme/styles/tokens.css`; the style guide must list every color there.
+- **Numbered steps:** wrap headings in these markers, each on its own line with a blank line around it. Obsidian hides them. `###` headings are numbered; a block with none numbers its `####` headings, for steps that belong under a `###` section.
 
 ```markdown
 %% steps %%
@@ -141,10 +142,11 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Redesign the primary navigation.** How the header works on desktop and phone, including where Topics belongs now that the footer is only for copyright and technical pages.
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
-- **Add the color system to the style guide.** Show the site's colors in light and dark, what each is used for, and the accent colors beyond the link rust.
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
+- **A content section for single ideas.** A new section of the site for short pieces that each hold one idea, apart from the posts.
+- **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
 
 ## Can't fix
 

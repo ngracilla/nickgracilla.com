@@ -93,6 +93,11 @@ describe('vault check', () => {
 		expect(problems.join('\n')).toContain('public/uploads/x.png');
 	});
 
+	it('names a color the stylesheet does not define', () => {
+		post('a', '```colors\n--link: Links\n--nope: Nothing\n```');
+		expect(check()).toEqual([expect.stringContaining('--nope')]);
+	});
+
 	it('reports a link to a note that does not exist', () => {
 		post('a', '[gone](../gone/gone.md)');
 		expect(check()[0]).toContain('does not exist');
