@@ -58,6 +58,8 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 | `toc: false` | No table of contents |
 | `noindex`, `canonical` | For search engines |
 
+Every post and page, the home page included, carries every property above, blank where unused; the template stamps them. The build warns about one that is missing, or one the site doesn't use.
+
 Anything else is ignored.
 
 ### Formatting
@@ -143,10 +145,11 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 - **Finish the redesign post.** Draft is `redesigning-this-site`: add final palette and type details and "after" screenshots, then review and publish.
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
-- **Clean up old post properties** left over from earlier CMSs.
 - **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
 - **A content section for single ideas.** A new section of the site for short pieces that each hold one idea, apart from the posts.
 - **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
+- **Refresh the About page.**
+- **Image captions.** A way to caption a picture in a post. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS).
 
 ## Can't fix
 

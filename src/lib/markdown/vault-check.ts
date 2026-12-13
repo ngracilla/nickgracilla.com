@@ -5,6 +5,7 @@ import { join, posix } from 'node:path';
 import { load } from 'js-yaml';
 import { markdownToMdast } from 'satteri';
 import { AI_LEVELS, isUnknownAi } from '../content/ai.ts';
+import { propertyProblems } from '../content/properties.ts';
 import { tagProblems } from '../content/tags.ts';
 import { colorProblems, readPalette, TOKENS } from './palette.ts';
 import { decodeReference, isRelativeReference, PAGE_NAMES, resolveNoteLink } from './references.ts';
@@ -163,6 +164,14 @@ export function tagWarnings(vaultDir: string): Problem[] {
 		return draft === true ? [] : [{ note, tags: [tags ?? []].flat().filter(Boolean).map(String) }];
 	});
 	return tagProblems(posts);
+}
+
+/** Notes with a property the site does not use, or without one it does. This only warns. */
+export function propertyWarnings(vaultDir: string): Problem[] {
+	return listNotes(vaultDir).notes.flatMap((note) => {
+		const kind = note.startsWith('home/') ? 'home' : note.startsWith('signoff/') ? 'signoff' : 'note';
+		return propertyProblems(readNote(vaultDir, note).data, kind).map((message) => ({ note, message }));
+	});
 }
 
 const PICTURE = /\.(jpe?g|png|gif|webp|avif|svg|heic|bmp|tiff?)$/i;
