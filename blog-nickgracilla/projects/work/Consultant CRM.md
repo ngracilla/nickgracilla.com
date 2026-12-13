@@ -5,6 +5,7 @@ status: paused
 start:
 end:
 posts:
+featured: false
 draft: false
 ---
 I use Obsidian.md for my knowledge management system, and have built a light-weight CRM to help me grow and maintain my professional relationships and business opportunities.

@@ -1,0 +1,36 @@
+---
+import { listTitle } from '../../lib/content/select.ts';
+import { postUrl, summary, type Post } from '../../lib/content/posts.ts';
+import Cover from './Cover.astro';
+
+/** One row per post: a small picture of its cover, its title and its description. */
+const { posts } = Astro.props as { posts: Post[] };
+---
+
+<ul>
+	{posts.map((post) => (
+		<li>
+			<a href={postUrl(post)}>
+				{post.data.cover && typeof post.data.cover === 'object'
+					? <Cover cover={post.data.cover} focus={post.data.coverFocus} thumb loading="lazy" />
+					: <span class="placeholder" aria-hidden="true">❦</span>}
+				<span class="words">
+					<h3>{listTitle(post)}</h3>
+					<p>{summary(post)}</p>
+				</span>
+			</a>
+		</li>
+	))}
+</ul>
+
+<style>
+	ul { list-style: none; margin: 0; padding: 0; }
+	li + li { border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+	a { display: flex; align-items: center; gap: 1rem; padding: 0.7rem 0; color: var(--text); text-decoration: none; }
+	a:hover h3 { text-decoration: underline; text-decoration-color: var(--link); }
+	img, .placeholder { flex: none; width: 6rem; height: 4rem; object-fit: cover; border-radius: 6px; }
+	.placeholder { display: grid; place-items: center; border: 1px dashed var(--border); font-size: 1.5rem; color: var(--link); }
+	.words { display: block; min-width: 0; }
+	h3 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
+	p { margin: 0.2rem 0 0; font-size: 0.925rem; font-style: italic; color: var(--link); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+</style>

@@ -5,5 +5,6 @@ status: active
 start:
 end:
 posts:
+featured: false
 draft: false
 ---

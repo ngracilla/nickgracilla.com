@@ -5,6 +5,7 @@ status: active
 start: 8/15/2026
 end:
 posts:
+featured: true
 draft: false
 ---
 

@@ -416,8 +416,8 @@ Properties go at the top of a note, between `---` lines. Anything not listed her
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `shortTitle` | A shorter title for the home page and every list. The post itself, search and feeds keep the full title |
 | `tags` | One to three, nested under a section (`technology/astro`). The post shows `#astro`, and the section is its heading on the Topics page. Posts sharing tags are listed as related |
-| `cover` | Image above the post and on its card. Name a file in the post's folder |
-| `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%` |
+| `cover` | Image above the post, and beside it under Highlights if it's a favorite. Name a file in the post's folder |
+| `coverFocus` | Where the subject is, so small pictures crop around it: `top`, `center 20%` or `30% 15%` |
 | `favorite` | A number: shown under Highlights on the home page, in that order |
 | `draft` | Not published |
 | `unlisted` | Published, but not in lists or feeds |
@@ -472,6 +472,7 @@ start: 2024-01-15
 end:
 posts:
   - "[[home-automation-part-1-requirements]]"
+featured: false
 draft: false
 ```
 
@@ -484,6 +485,7 @@ Write the description below the properties. The card shows the title, then the v
 | `status` | `idea`, `active`, `paused` or `done`, set by hand. The page lists them in the order Ideas, Active, Done, Paused. Blank or anything else counts as `idea` |
 | `start`, `end` | Optional dates, shown as month and year. They don't change the status |
 | `posts` | Posts to list on the card. Type `[[` and pick the post; keep the quotes |
+| `featured` | Tick to show the title and vision on the home page. It stays until you untick it; newest start date comes first |
 | `draft` | Not published |
 
 A few rules:

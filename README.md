@@ -33,7 +33,7 @@ The vault is `blog-nickgracilla/`, and the site reads it in place.
 - **New post:** use the Templater "post" template. It asks for a name and creates `posts/<slug>/<slug>.md` as a draft. The folder name is the URL: `/posts/<slug>/`. Keep the post's images in the same folder, one Markdown file per folder (see [Pictures](#pictures)).
 - **Pages:** `about`, `ai`, `projects`, `resume`, `colophon` and `styleguide`, each at `<name>/<name>.md`. A new page also needs its name added to `PAGE_NAMES` in `src/lib/markdown/references.ts`.
 - **Style guide:** `styleguide/styleguide.md` shows every style and writing feature, linked from the colophon. When you add a content feature (a photo gallery, say), add an example to it **and** an entry to `src/lib/content/features.ts`; a test fails if the guide lacks an example for any listed feature.
-- **Home page:** the introduction is the text of `home/home.md`, and its `photo` property is your portrait.
+- **Home page:** the introduction is the text of `home/home.md`, beside the About page's `photo`. Below it come the three newest posts, your favorite posts and your featured [projects](#projects).
 - **About page:** the card at the top shows `about/about.md`'s `photo` (cropped to a circle from its center) and `description`, and its `socialLinks`: one web address per line, shown in that order and named from the site.
 - **Projects:** one note per project under `projects/`; see [Projects](#projects).
 - **Favorites:** give a post `favorite: 1`, `2`, `3`… to show it under "Highlights" on the home page, in that order.
@@ -53,7 +53,7 @@ A post or page's "Updated" date is the date of its last saved change in git (a *
 
 Some changes never move it, so just commit them as usual:
 
-- changing only `favorite`, `shortTitle`, `cover`, `coverFocus`, `ai` or `ai_note`;
+- changing only `featured`, `favorite`, `shortTitle`, `cover`, `coverFocus`, `ai` or `ai_note`;
 - replacing a picture file with a new one of the same name.
 
 Anything else does: retagging, changing other properties, fixing layout, moving or renaming a note, adding a picture to a post. To stop one of these from moving the date, add the commit to a skip list, `src/site/updated-ignore.txt`. Every commit has an ID (its **hash**), and the site ignores the IDs in that list when it works out dates. It takes two commits, because the ID doesn't exist until the first one is saved:
@@ -92,6 +92,7 @@ start: 2024-01-15     # optional; shown as month and year
 end:
 posts:
   - "[[home-automation-part-1-requirements]]"
+featured: false       # true shows it on the home page
 draft: false
 ```
 
@@ -99,6 +100,7 @@ The text below the properties is the card's description; the card shows the titl
 
 - **Status** is set by hand, and dates don't change it. The page lists Ideas, Active, Done, then Paused. A blank or unknown value counts as `idea`, with a build warning.
 - **Posts** are listed by hand as wikilinks. A link to a post that doesn't exist fails the build; draft and unlisted posts are left off.
+- **Featured:** tick `featured` to show the project's title and vision on the home page, whatever its status, until you untick it. Newest start date comes first. With none ticked, the home page has no Projects section.
 - **File names** must differ across all folders.
 - **Text only:** a picture in a project note fails the build.
 
@@ -112,8 +114,8 @@ These are for posts and pages; projects have their own, above.
 | `shortTitle` | Optional shorter title for the home page and every list (posts list, topics, related). The post itself, search and feeds keep the full title. Every post carries it blank; adding it doesn't affect "Updated". |
 | `description` | Shown in lists and search engines; otherwise the post's opening is used |
 | `tags` | One to three, nested under a section (`technology/astro`), or bare where the tag is its own section (`travel`). Notes are the only list of tags: the Topics page takes its sections from the part before the slash and each name from the part after it (hyphens as spaces, first letter capitalized, other capitals as typed, so `technology/AI`). Addresses and post headers use the last part, lowercased (`#ai`, `/tags/ai/`). Each tag gets a page and an RSS feed; posts sharing tags are listed as "Related". The build warns about a post with no tags or more than three, and a tag filed two ways. |
-| `cover` | Image shown above the post, and on its card if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`); see [Pictures](#pictures). |
-| `coverFocus` | Where the subject is, so cards crop around it: `top`, `center 20%` or `30% 15%`. Run `npm run crops -- <post>` to compare options. |
+| `cover` | Image shown above the post, and as a small picture on the home page if it's a favorite. Name a file in the post's folder (`cover: mary.jpg`); see [Pictures](#pictures). |
+| `coverFocus` | Where the subject is, so small pictures crop around it: `top`, `center 20%` or `30% 15%`. Run `npm run crops -- <post>` to compare options. |
 | `favorite` | A number: shown on the home page, in that order |
 | `draft` | Not published |
 | `ai` | How AI was involved in the writing: `human-written`, `ai-edited`, `ai-drafted` or `ai-written`. Blank means Human-written on a post and no label on a page. An unrecognized value shows as Human-written, with a build warning. |
@@ -177,7 +179,7 @@ The build fails, naming the file, on a missing image, a link to a note that does
 
 ## Speed
 
-The build does most of the work: covers on cards are made at card size, fonts are Latin only (`src/theme/styles/fonts.css`), and the math stylesheet loads only on notes that contain `$$`.
+The build does most of the work: the home page's small pictures are made at their own size, fonts are Latin only (`src/theme/styles/fonts.css`), and the math stylesheet loads only on notes that contain `$$`.
 
 ### Measuring it: `npm run audit`
 

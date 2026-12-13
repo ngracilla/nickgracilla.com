@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { cropBox } from '../identity/preview.ts';
-import { CARD, MAX_SIDE, needsWork, targetSize } from './limits.ts';
+import { THUMB, MAX_SIDE, needsWork, targetSize, thumbWidth } from './limits.ts';
 
 describe('needsWork', () => {
 	it('shrinks a picture wider or taller than the limit', () => {
@@ -27,8 +27,16 @@ describe('targetSize', () => {
 
 describe('card crop', () => {
 	it('is 3:2 and follows the focus', () => {
-		expect(CARD.width / CARD.height).toBe(1.5);
-		expect(cropBox(1600, 1600, CARD, 'top')).toEqual({ left: 0, top: 0, width: 1600, height: 1067 });
-		expect(cropBox(1600, 1600, CARD)).toEqual({ left: 0, top: 267, width: 1600, height: 1067 });
+		expect(THUMB.width / THUMB.height).toBe(1.5);
+		expect(cropBox(1600, 1600, THUMB, 'top')).toEqual({ left: 0, top: 0, width: 1600, height: 1067 });
+		expect(cropBox(1600, 1600, THUMB)).toEqual({ left: 0, top: 267, width: 1600, height: 1067 });
+	});
+});
+
+describe('small pictures', () => {
+	it('are made whole, and big enough to fill a 3:2 box', () => {
+		expect(thumbWidth(1600, 1200)).toBe(192); // taller than the box: its width decides
+		expect(thumbWidth(900, 1200)).toBe(192);
+		expect(thumbWidth(1600, 800)).toBe(256); // wider than the box: its height decides
 	});
 });

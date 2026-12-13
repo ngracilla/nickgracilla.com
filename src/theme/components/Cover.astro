@@ -1,17 +1,17 @@
 ---
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { CARD, POST_WIDTH } from '../../lib/images/limits.ts';
+import { POST_WIDTH, thumbWidth } from '../../lib/images/limits.ts';
 
 /**
- * A post's cover: a file beside the post, sized by Astro. On a card (`card`) it is made at card size and cropped
- * around the focus; on the post page it is limited to the reading column at twice the density.
+ * A post's cover: a file beside the post, sized by Astro. As a thumbnail (`thumb`) it is made small and whole, and the
+ * page crops it around the focus; on the post page it is limited to the reading column at twice the density.
  * Every image declares its dimensions so the page does not jump as it loads.
  */
-const { cover, focus, card, ...attrs } = Astro.props as { cover: ImageMetadata; focus?: string; card?: boolean; class?: string; loading?: 'lazy' | 'eager' };
+const { cover, focus, thumb, ...attrs } = Astro.props as { cover: ImageMetadata; focus?: string; thumb?: boolean; class?: string; loading?: 'lazy' | 'eager' };
 const style = focus ? `object-position: ${focus}` : undefined;
 ---
 
-{card
-	? <Image src={cover} alt="" width={CARD.width} height={CARD.height} decoding="async" style={style} {...attrs} />
+{thumb
+	? <Image src={cover} alt="" width={thumbWidth(cover.width, cover.height)} decoding="async" style={style} {...attrs} />
 	: <Image src={cover} alt="" width={Math.min(cover.width, POST_WIDTH)} decoding="async" style={style} {...attrs} />}

@@ -1,7 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { byStart, isStatus, postLink, projectDates, projectSlug, statusOf, themeName, themeOf } from './projects.ts';
+import { byStart, featuredProjects, isFeatured, isFeaturedValue, isStatus, postLink, projectDates, projectSlug, statusOf, themeName, themeOf } from './projects.ts';
 
 describe('projects', () => {
+	it('features a project only when the box is ticked, and notices other values', () => {
+		expect([true, false, null, undefined, 'yes', 1].map(isFeatured)).toEqual([true, false, false, false, false, false]);
+		expect([true, false, null, undefined, '', 'yes', 1].map(isFeaturedValue)).toEqual([true, true, true, true, true, false, false]);
+	});
+
+	it('orders featured projects by newest start, undated last, then title', () => {
+		const project = (title: string, featured: boolean, start?: string) => ({ title, featured, start: start ? new Date(start) : undefined });
+		const all = [project('Undated B', true), project('Old', true, '2021-01-01'), project('Not featured', false, '2027-01-01'), project('New', true, '2026-11-01'), project('Undated A', true)];
+		expect(featuredProjects(all).map((p) => p.title)).toEqual(['New', 'Old', 'Undated A', 'Undated B']);
+	});
+
 	it('words the dates, saying "Starts" for one still to come', () => {
 		const today = new Date('2026-12-13');
 		expect(projectDates(new Date('2027-01-01'), undefined, today)).toBe('Starts Jan 2027');

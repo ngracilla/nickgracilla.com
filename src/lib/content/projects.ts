@@ -23,6 +23,17 @@ export const statusOf = (value: unknown): Status => find(value)?.id ?? 'idea';
 /** Whether a value is one of the statuses (the build mentions one that isn't). */
 export const isStatus = (value: unknown): boolean => find(value) !== undefined;
 
+/** A project is on the home page when `featured` is ticked, and only then. */
+export const isFeatured = (value: unknown): boolean => value === true;
+
+/** Whether `featured` is true, false or blank (the build mentions anything else). */
+export const isFeaturedValue = (value: unknown): boolean => value === undefined || value === null || value === '' || typeof value === 'boolean';
+
+/** The featured ones, newest start date first. */
+export function featuredProjects<T extends { featured: boolean; start?: Date; title: string }>(projects: T[]): T[] {
+	return projects.filter((project) => project.featured).sort(byStart);
+}
+
 const segments = (path: string) => path.replace(/\.md$/, '').split('/');
 
 /** A project's name in links and anchors, from its path under projects/: the file name, as a slug. */
@@ -57,7 +68,6 @@ export function projectDates(start?: Date, end?: Date, today = new Date()): stri
 }
 
 export interface Sortable {
-	status: Status;
 	start?: Date;
 	title: string;
 }

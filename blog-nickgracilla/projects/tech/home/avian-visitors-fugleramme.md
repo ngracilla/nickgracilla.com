@@ -5,6 +5,7 @@ status: idea
 start:
 end:
 posts:
+featured: false
 draft: false
 ---
 ... while toying around with a Raspberry PI and software in a creative way?

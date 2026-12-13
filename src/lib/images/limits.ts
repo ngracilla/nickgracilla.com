@@ -25,7 +25,12 @@ export function targetSize(width: number, height: number): { width: number; heig
 	return { width: Math.round(width * scale), height: Math.round(height * scale) };
 }
 
-/** A card's picture is 330x220 on screen; it is made at twice that for sharp screens. */
-export const CARD = { width: 660, height: 440 } as const;
+/** A row's small picture is 96x64 on screen; it is made at twice that for sharp screens. */
+export const THUMB = { width: 192, height: 128 } as const;
+/**
+ * The width to make a small picture at: wide enough to fill the box, with nothing cut off, so the page can
+ * crop around `coverFocus`. (Giving the build both sides would crop from the center.)
+ */
+export const thumbWidth = (width: number, height: number): number => Math.max(THUMB.width, Math.ceil((THUMB.height * width) / height));
 /** A cover on a post page: the reading column is 720 px wide, so twice that. */
 export const POST_WIDTH = 1440;

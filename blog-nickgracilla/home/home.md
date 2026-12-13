@@ -10,7 +10,6 @@ ai:
 ai_note:
 excludeSearch: false
 unlisted: false
-photo: nick-headshot.jpg
 coverFocus:
 favorite:
 toc:

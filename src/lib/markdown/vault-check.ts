@@ -5,7 +5,7 @@ import { join, posix } from 'node:path';
 import { load } from 'js-yaml';
 import { markdownToMdast } from 'satteri';
 import { AI_LEVELS, isUnknownAi } from '../content/ai.ts';
-import { isStatus, postLink, projectSlug, STATUSES } from '../content/projects.ts';
+import { isStatus, postLink, projectSlug, STATUSES, isFeaturedValue } from '../content/projects.ts';
 import { propertyProblems } from '../content/properties.ts';
 import { tagProblems } from '../content/tags.ts';
 import { colorProblems, readPalette, TOKENS } from './palette.ts';
@@ -201,6 +201,14 @@ export function statusWarnings(vaultDir: string): Problem[] {
 	});
 }
 
+/** A `featured` that is neither ticked nor unticked counts as unticked. This only warns. */
+export function featuredWarnings(vaultDir: string): Problem[] {
+	return projectNotes(vaultDir).flatMap((note) => {
+		const { featured } = readNote(vaultDir, note).data;
+		return isFeaturedValue(featured) ? [] : [{ note, message: `has featured: ${String(featured)}, which does not feature it. Use true or false` }];
+	});
+}
+
 /** Published posts with no tags, too many, or one filed differently from other posts. This only warns. */
 export function tagWarnings(vaultDir: string): Problem[] {
 	const posts = listNotes(vaultDir).notes.filter((path) => path.startsWith('posts/')).flatMap((note) => {
@@ -213,7 +221,7 @@ export function tagWarnings(vaultDir: string): Problem[] {
 /** Notes with a property the site does not use, or without one it does. This only warns. */
 export function propertyWarnings(vaultDir: string): Problem[] {
 	return listNotes(vaultDir).notes.flatMap((note) => {
-		const kind = isProject(note) ? 'project' : note.startsWith('home/') ? 'home' : note.startsWith('about/') ? 'about' : note.startsWith('signoff/') ? 'signoff' : 'note';
+		const kind = isProject(note) ? 'project' : note.startsWith('about/') ? 'about' : note.startsWith('signoff/') ? 'signoff' : 'note';
 		return propertyProblems(readNote(vaultDir, note).data, kind).map((message) => ({ note, message }));
 	});
 }

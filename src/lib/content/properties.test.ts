@@ -22,9 +22,7 @@ describe('note properties', () => {
 		expect(propertyProblems({ ...full, aliases: null })[0]).toContain('aliases');
 	});
 
-	it('expects a photo on the home and About pages, and nothing of the sign-off', () => {
-		expect(propertyProblems({ ...full, photo: 'me.jpg' }, 'home')).toEqual([]);
-		expect(propertyProblems(full, 'home')).toEqual(['is missing the property photo; add it, blank if unused']);
+	it('expects a photo on the About page, and nothing of the sign-off', () => {
 		expect(propertyProblems({ ...full, photo: 'me.jpg', socialLinks: [] }, 'about')).toEqual([]);
 		expect(propertyProblems({ ...full, photo: 'me.jpg' }, 'about')).toEqual(['is missing the property socialLinks; add it, blank if unused']);
 		expect(propertyProblems({}, 'signoff')).toEqual([]);

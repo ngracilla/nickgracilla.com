@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { aiLevel } from './lib/content/ai.ts';
 import { favorite } from './lib/content/favorite.ts';
-import { statusOf } from './lib/content/projects.ts';
+import { isFeatured, statusOf } from './lib/content/projects.ts';
 import { PAGE_NAMES } from './lib/markdown/references.ts';
 
 // Content lives in the Obsidian vault, read in place.
@@ -88,6 +88,8 @@ const projects = defineCollection({
 		end: optionalDate,
 		// Wikilinks to posts; the vault check fails the build for one that names no post.
 		posts: z.array(z.unknown()).nullish().transform((v) => v ?? []),
+		// On the home page.
+		featured: z.unknown().transform(isFeatured),
 		draft: flag,
 	}),
 });

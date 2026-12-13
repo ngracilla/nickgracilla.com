@@ -5,6 +5,7 @@ status: active
 start:
 end:
 posts:
+featured: false
 draft: false
 ---
 A study on data engineering, data analytics, and data visualization. In this project: Datacamp daily training; PowerBI tooling, dashboarding.

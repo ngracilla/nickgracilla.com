@@ -5,7 +5,7 @@ import sharp from 'sharp';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { pictureWarnings } from '../images/warnings.ts';
 import { resolveNoteLink } from './references.ts';
-import { checkVault, propertyWarnings, statusWarnings } from './vault-check.ts';
+import { checkVault, featuredWarnings, propertyWarnings, statusWarnings } from './vault-check.ts';
 
 let root: string;
 beforeEach(() => (root = mkdtempSync(join(tmpdir(), 'vault-'))));
@@ -181,6 +181,13 @@ describe('project notes', () => {
 		project('tech/x', '', '![](me.jpg)\n\n![[me.jpg]]');
 		const problems = check();
 		expect(problems.filter((p) => p.includes('text only'))).toHaveLength(2);
+	});
+
+	it('warns about a `featured` that is neither true nor false', () => {
+		project('a/yes', 'featured: yes\n');
+		project('a/ticked', 'featured: true\n');
+		project('a/blank', 'featured:\n');
+		expect(featuredWarnings(join(root, 'vault'))).toEqual([{ note: 'projects/a/yes.md', message: 'has featured: yes, which does not feature it. Use true or false' }]);
 	});
 
 	it('warns about an unknown status and a missing property', () => {

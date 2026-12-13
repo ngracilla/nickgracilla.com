@@ -5,5 +5,6 @@ status: idea
 start: 1/1/2027
 end:
 posts:
+featured: true
 draft: false
 ---
