@@ -2,8 +2,8 @@
 title: "Hey Siri: Log my water"
 vision:
 status: done
-start: 1/1/2021
-end: 5/21/2021
+start: 2021-01-01
+end: 2021-05-21
 posts:
 featured: false
 draft: false

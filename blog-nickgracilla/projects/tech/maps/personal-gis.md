@@ -2,7 +2,7 @@
 title: Personal GIS
 vision: How can I become less dependent on Google maps?
 status: paused
-start: 1/1/2021
+start: 2021-01-01
 end:
 posts:
   - "[[how-my-google-maps-collapsed]]"

@@ -2,7 +2,7 @@
 title: Home Automation
 vision: How can I securely implement home automation features, cross platform?
 status: done
-start: 1/1/2023
+start: 2023-01-01
 end:
 posts:
   - "[[home-automation-part-1-requirements]]"

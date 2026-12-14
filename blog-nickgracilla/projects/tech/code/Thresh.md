@@ -2,7 +2,7 @@
 title: Thresh
 vision: How might AI help me make sense of 900+ Apple Notes?
 status: active
-start: 11/1/2026
+start: 2026-11-01
 end:
 posts:
 featured: true

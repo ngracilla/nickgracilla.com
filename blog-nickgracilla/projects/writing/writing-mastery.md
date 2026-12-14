@@ -2,7 +2,7 @@
 title: Writing mastery
 vision: How can I improve my thinking, through regular writing?
 status: active
-start: 1/1/2024
+start: 2024-01-01
 end:
 posts:
 featured: false

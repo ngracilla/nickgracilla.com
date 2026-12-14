@@ -2,7 +2,7 @@
 title: Run 3 or 4 half marathons in 2027
 vision:
 status: idea
-start: 1/1/2027
+start: 2027-01-01
 end:
 posts:
 featured: true

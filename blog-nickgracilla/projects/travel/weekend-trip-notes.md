@@ -2,7 +2,7 @@
 title: Weekend Trip Notes
 vision: How might I memorialize and share my trip notes?
 status: done
-start: 8/15/2021
+start: 2021-08-15
 end:
 posts:
 featured: false

@@ -2,8 +2,8 @@
 title: Run two half marathons in 2026
 vision: Recover the joy of endurance athletics.
 status: done
-start: 3/1/2026
-end: 10/31/2026
+start: 2026-03-01
+end: 2026-10-31
 posts:
 featured: false
 draft: false

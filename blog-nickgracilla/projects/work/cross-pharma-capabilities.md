@@ -2,8 +2,8 @@
 title: Cross-pharma client capability analysis
 vision: How might we better understand the deep life science skills we have in our office?
 status: done
-start: 7/1/2026
-end: 9/1/2026
+start: 2026-07-01
+end: 2026-09-01
 posts:
 featured: false
 draft: false
