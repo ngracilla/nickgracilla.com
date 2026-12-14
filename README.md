@@ -98,6 +98,7 @@ draft: false
 
 The text below the properties is the card's description; the card shows the title, the vision, then the description.
 
+- **Start and end** are Obsidian Date properties: pick them with the date picker, which writes `YYYY-MM-DD`. A new device may need the type set once (click the icon beside `start`, then Property type → Date; the same for `end`).
 - **Status** is set by hand, and dates don't change it. The page lists Ideas, Active, Done, then Paused. A blank or unknown value counts as `idea`, with a build warning.
 - **Posts** are listed by hand as wikilinks. A link to a post that doesn't exist fails the build; draft and unlisted posts are left off.
 - **Featured:** tick `featured` to show the project's title and vision on the home page, whatever its status, until you untick it. Newest start date comes first. With none ticked, the home page has no Projects section.
