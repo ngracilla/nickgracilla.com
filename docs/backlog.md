@@ -6,6 +6,7 @@
 - **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
 - **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
 - **A content section for single ideas.** A new section of the site for short pieces that each hold one idea, apart from the posts.
+- **Photo gallery.** A series of pictures in a post that readers flip through. Decide how to mark a gallery in Obsidian so it can be made on the iPad and still shows its pictures there. Weekend Trip Notes wants one too, so it could be the first shared component.
 - **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
 - **Image captions.** A way to caption covers and pictures in a post's text. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS). In post text, `nick-birthday` uses italic lines under its pictures for now.
 - **Explain search in the colophon.** Show how search works, from the index the build makes to the results a reader sees.

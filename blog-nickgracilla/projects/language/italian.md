@@ -1,8 +1,8 @@
 ---
-title: "Italian"
+title: Italian
 vision:
 status: active
-start:
+start: 2010-01-14
 end:
 posts:
 featured: true
