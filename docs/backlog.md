@@ -22,6 +22,8 @@ Newest first, dated by the commit that finished the item. The plans behind most 
 
 ### 13 December 2026
 
+- **Refresh the home page.** Introduction, latest posts, highlights and featured projects.
+- **Easier project dates in Obsidian.** `start` and `end` are Date properties with a date picker, and the existing dates are converted to `YYYY-MM-DD`.
 - **Validate publishing from the iPad.** Changed to editing on the iPad with Obsidian Sync and publishing from the Mac; a test post with a photo arrived on the Mac. See [Editing on the iPad](editing-on-ipad.md).
 - **Finish the redesign post.** Published as `redesigning-this-site`.
 - **Projects page as a mini content library.** Now a board of project cards.
@@ -32,6 +34,7 @@ Newest first, dated by the commit that finished the item. The plans behind most 
 
 ### 12 December 2026
 
+- **Redesign the footer.** Tagline and technical pages on the reading column.
 - **Retag all content.** Topics are now built from the notes' nested tags.
 - **Fail the build on any picture outside its post's folder.**
 - **AI-use ranking for writing.** Done as the [AI disclosure](https://www.nickgracilla.com/ai/) label on each post. The blog post about it is still open.
@@ -39,6 +42,11 @@ Newest first, dated by the commit that finished the item. The plans behind most 
 
 ### 11 December 2026
 
+- **Move the site from Hugo to Astro.**
+- **Put the Astro site live** on Netlify and remove Hugo.
+- **Move the repository to GitHub.**
+- **Fix the local Hugo build** by pinning the Hugo version.
+- **Rebuild the style guide.**
 - **Move Cloudinary images into the repo.** Every picture now sits beside its post.
 - **Optimize page weight and speed.**
 - **Site statistics page.**
