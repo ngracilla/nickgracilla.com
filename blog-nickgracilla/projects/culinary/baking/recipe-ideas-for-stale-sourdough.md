@@ -1,8 +1,8 @@
 ---
-title: "Recipe ideas for stale sourdough"
-vision:
-status: paused
-start:
+title: Recipe ideas for stale sourdough
+vision: How might I assembled a recipe book that features stale bread as an ingredient?
+status: idea
+start: 2025-03-01
 end:
 posts:
 featured: false
