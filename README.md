@@ -207,19 +207,7 @@ A post's link preview is its own cover, cropped to 1200x630 around `coverFocus` 
 
 ## Backlog
 
-- **Resume as a component-driven content system.** Rebuild the resume from reusable pieces (roles, projects, skills) that produce the web page, my LinkedIn and SEI profile text, and printable PDF resumes.
-- **Write about AI and writing.** A blog post on AI writing and how it affects the writing and engineering of this site, to go with the [AI disclosure](https://www.nickgracilla.com/ai/).
-- **Sitemap and unlisted pages.** Decide the rule: the sitemap now leaves out every unlisted page, which removed the colophon as well as the style guide. Should it list only some, and should unlisted posts stay in? Then record the rule in the specs.
-- **Validate publishing from the iPad.** Point Working Copy (and any other clones) at the GitHub repository, then check that a test edit deploys.
-- **A content section for single ideas.** A new section of the site for short pieces that each hold one idea, apart from the posts.
-- **Share Astro components with weekendtripnotes.com.** Keep the components both sites use in one place, so a fix or a design change is made once.
-- **Image captions.** A way to caption covers and pictures in a post's text. The old site had captions for two pictures that are now covers: "The edge of town in Sorano, Italy." (edge cases) and "The Tomb of Tut Ankh Amun, Luxor, Egypt, by Nick Gracilla 2019." (legacy CMS). In post text, `nick-birthday` uses italic lines under its pictures for now.
-- **Explain search in the colophon.** Show how search works, from the index the build makes to the results a reader sees.
-- **Short answers on how-to posts.** Give each how-to post a short answer at the top, so a reader with a specific question sees it first.
-
-## Can't fix
-
-- **Safari shows the old favicon** to people who visited the previous site. Safari keeps its own copy, and nothing the site sends has made it fetch a new one. See [the findings](docs/safari-favicon-caching.md).
+Open work, finished work and what can't be fixed are in [docs/backlog.md](docs/backlog.md).
 
 ## OpenSpec
 
